@@ -1,0 +1,109 @@
+run,qid,intent,query,brand,brand_domains,brand_site_retrieved,domains_retrieved
+1,5,comparison,HubSpot vs Salesforce,HubSpot,hubspot.com,0,12
+1,5,comparison,HubSpot vs Salesforce,Salesforce,salesforce.com;force.com,0,12
+1,6,comparison,Notion vs Asana,Notion,notion.so;notion.com,0,13
+1,6,comparison,Notion vs Asana,Asana,asana.com,0,13
+1,7,comparison,Mailchimp vs Klaviyo,Mailchimp,mailchimp.com;intuit.com,1,15
+1,7,comparison,Mailchimp vs Klaviyo,Klaviyo,klaviyo.com,1,15
+1,10,alternatives,Salesforce alternatives,Salesforce,salesforce.com;force.com,0,14
+1,11,alternatives,cheaper alternatives to HubSpot,HubSpot,hubspot.com,0,11
+1,27,comparison,Zoom vs Microsoft Teams,Zoom,zoom.us;zoom.com,0,14
+1,27,comparison,Zoom vs Microsoft Teams,Microsoft Teams,microsoft.com;office.com,0,14
+1,28,comparison,Slack vs Microsoft Teams,Microsoft Teams,microsoft.com;office.com,0,8
+1,28,comparison,Slack vs Microsoft Teams,Slack,slack.com;slackhq.com,0,8
+1,29,comparison,QuickBooks vs Xero,QuickBooks,quickbooks.intuit.com;intuit.com,1,7
+1,29,comparison,QuickBooks vs Xero,Xero,xero.com,0,7
+1,30,comparison,Zendesk vs Freshdesk,Zendesk,zendesk.com,0,8
+1,30,comparison,Zendesk vs Freshdesk,Freshdesk,freshdesk.com;freshworks.com,1,8
+1,31,comparison,Monday vs ClickUp,Monday,monday.com,1,12
+1,31,comparison,Monday vs ClickUp,ClickUp,clickup.com,1,12
+1,32,comparison,Shopify vs WooCommerce,Shopify,shopify.com,0,9
+1,32,comparison,Shopify vs WooCommerce,WooCommerce,woocommerce.com;woo.com;wordpress.org;automattic.com,0,9
+1,33,comparison,Stripe vs PayPal for business,Stripe,stripe.com,1,19
+1,33,comparison,Stripe vs PayPal for business,PayPal,paypal.com,0,19
+1,34,comparison,Airtable vs Google Sheets for teams,Airtable,airtable.com,1,14
+1,34,comparison,Airtable vs Google Sheets for teams,Google Sheets,google.com;workspace.google.com,0,14
+1,35,comparison,DocuSign vs Dropbox Sign,DocuSign,docusign.com,0,20
+1,35,comparison,DocuSign vs Dropbox Sign,Dropbox Sign,dropbox.com;hellosign.com,1,20
+1,36,comparison,Gusto vs Rippling,Gusto,gusto.com,1,6
+1,36,comparison,Gusto vs Rippling,Rippling,rippling.com,0,6
+1,43,alternatives,Zoom alternatives for business,Zoom,zoom.us;zoom.com,0,8
+1,44,alternatives,Slack alternatives for small teams,Slack,slack.com;slackhq.com,0,14
+1,45,alternatives,QuickBooks alternatives,QuickBooks,quickbooks.intuit.com;intuit.com,1,8
+1,46,alternatives,Zendesk alternatives,Zendesk,zendesk.com,0,10
+1,47,alternatives,Notion alternatives,Notion,notion.so;notion.com,0,8
+1,48,alternatives,Mailchimp alternatives,Mailchimp,mailchimp.com;intuit.com,0,14
+1,49,alternatives,cheaper alternatives to Salesforce,Salesforce,salesforce.com;force.com,0,12
+1,50,alternatives,free alternatives to Asana,Asana,asana.com,0,6
+2,5,comparison,HubSpot vs Salesforce,HubSpot,hubspot.com,0,12
+2,5,comparison,HubSpot vs Salesforce,Salesforce,salesforce.com;force.com,0,12
+2,6,comparison,Notion vs Asana,Notion,notion.so;notion.com,0,6
+2,6,comparison,Notion vs Asana,Asana,asana.com,0,6
+2,7,comparison,Mailchimp vs Klaviyo,Mailchimp,mailchimp.com;intuit.com,0,9
+2,7,comparison,Mailchimp vs Klaviyo,Klaviyo,klaviyo.com,1,9
+2,10,alternatives,Salesforce alternatives,Salesforce,salesforce.com;force.com,0,7
+2,11,alternatives,cheaper alternatives to HubSpot,HubSpot,hubspot.com,0,10
+2,27,comparison,Zoom vs Microsoft Teams,Zoom,zoom.us;zoom.com,0,14
+2,27,comparison,Zoom vs Microsoft Teams,Microsoft Teams,microsoft.com;office.com,0,14
+2,28,comparison,Slack vs Microsoft Teams,Microsoft Teams,microsoft.com;office.com,0,7
+2,28,comparison,Slack vs Microsoft Teams,Slack,slack.com;slackhq.com,1,7
+2,29,comparison,QuickBooks vs Xero,QuickBooks,quickbooks.intuit.com;intuit.com,1,20
+2,29,comparison,QuickBooks vs Xero,Xero,xero.com,0,20
+2,30,comparison,Zendesk vs Freshdesk,Zendesk,zendesk.com,1,8
+2,30,comparison,Zendesk vs Freshdesk,Freshdesk,freshdesk.com;freshworks.com,1,8
+2,31,comparison,Monday vs ClickUp,Monday,monday.com,1,12
+2,31,comparison,Monday vs ClickUp,ClickUp,clickup.com,1,12
+2,32,comparison,Shopify vs WooCommerce,Shopify,shopify.com,0,9
+2,32,comparison,Shopify vs WooCommerce,WooCommerce,woocommerce.com;woo.com;wordpress.org;automattic.com,0,9
+2,33,comparison,Stripe vs PayPal for business,Stripe,stripe.com,0,13
+2,33,comparison,Stripe vs PayPal for business,PayPal,paypal.com,0,13
+2,34,comparison,Airtable vs Google Sheets for teams,Airtable,airtable.com,0,7
+2,34,comparison,Airtable vs Google Sheets for teams,Google Sheets,google.com;workspace.google.com,0,7
+2,35,comparison,DocuSign vs Dropbox Sign,DocuSign,docusign.com,0,20
+2,35,comparison,DocuSign vs Dropbox Sign,Dropbox Sign,dropbox.com;hellosign.com,1,20
+2,36,comparison,Gusto vs Rippling,Gusto,gusto.com,1,11
+2,36,comparison,Gusto vs Rippling,Rippling,rippling.com,1,11
+2,43,alternatives,Zoom alternatives for business,Zoom,zoom.us;zoom.com,0,9
+2,44,alternatives,Slack alternatives for small teams,Slack,slack.com;slackhq.com,0,15
+2,45,alternatives,QuickBooks alternatives,QuickBooks,quickbooks.intuit.com;intuit.com,1,12
+2,46,alternatives,Zendesk alternatives,Zendesk,zendesk.com,0,13
+2,47,alternatives,Notion alternatives,Notion,notion.so;notion.com,0,8
+2,48,alternatives,Mailchimp alternatives,Mailchimp,mailchimp.com;intuit.com,0,8
+2,49,alternatives,cheaper alternatives to Salesforce,Salesforce,salesforce.com;force.com,0,12
+2,50,alternatives,free alternatives to Asana,Asana,asana.com,0,12
+3,5,comparison,HubSpot vs Salesforce,HubSpot,hubspot.com,0,14
+3,5,comparison,HubSpot vs Salesforce,Salesforce,salesforce.com;force.com,0,14
+3,6,comparison,Notion vs Asana,Notion,notion.so;notion.com,0,13
+3,6,comparison,Notion vs Asana,Asana,asana.com,0,13
+3,7,comparison,Mailchimp vs Klaviyo,Mailchimp,mailchimp.com;intuit.com,1,10
+3,7,comparison,Mailchimp vs Klaviyo,Klaviyo,klaviyo.com,1,10
+3,10,alternatives,Salesforce alternatives,Salesforce,salesforce.com;force.com,0,11
+3,11,alternatives,cheaper alternatives to HubSpot,HubSpot,hubspot.com,0,9
+3,27,comparison,Zoom vs Microsoft Teams,Zoom,zoom.us;zoom.com,0,9
+3,27,comparison,Zoom vs Microsoft Teams,Microsoft Teams,microsoft.com;office.com,0,9
+3,28,comparison,Slack vs Microsoft Teams,Microsoft Teams,microsoft.com;office.com,0,7
+3,28,comparison,Slack vs Microsoft Teams,Slack,slack.com;slackhq.com,0,7
+3,29,comparison,QuickBooks vs Xero,QuickBooks,quickbooks.intuit.com;intuit.com,0,7
+3,29,comparison,QuickBooks vs Xero,Xero,xero.com,0,7
+3,30,comparison,Zendesk vs Freshdesk,Zendesk,zendesk.com,0,8
+3,30,comparison,Zendesk vs Freshdesk,Freshdesk,freshdesk.com;freshworks.com,1,8
+3,31,comparison,Monday vs ClickUp,Monday,monday.com,1,7
+3,31,comparison,Monday vs ClickUp,ClickUp,clickup.com,0,7
+3,32,comparison,Shopify vs WooCommerce,Shopify,shopify.com,0,6
+3,32,comparison,Shopify vs WooCommerce,WooCommerce,woocommerce.com;woo.com;wordpress.org;automattic.com,0,6
+3,33,comparison,Stripe vs PayPal for business,Stripe,stripe.com,0,17
+3,33,comparison,Stripe vs PayPal for business,PayPal,paypal.com,0,17
+3,34,comparison,Airtable vs Google Sheets for teams,Airtable,airtable.com,1,17
+3,34,comparison,Airtable vs Google Sheets for teams,Google Sheets,google.com;workspace.google.com,0,17
+3,35,comparison,DocuSign vs Dropbox Sign,DocuSign,docusign.com,0,21
+3,35,comparison,DocuSign vs Dropbox Sign,Dropbox Sign,dropbox.com;hellosign.com,1,21
+3,36,comparison,Gusto vs Rippling,Gusto,gusto.com,1,11
+3,36,comparison,Gusto vs Rippling,Rippling,rippling.com,1,11
+3,43,alternatives,Zoom alternatives for business,Zoom,zoom.us;zoom.com,0,15
+3,44,alternatives,Slack alternatives for small teams,Slack,slack.com;slackhq.com,0,7
+3,45,alternatives,QuickBooks alternatives,QuickBooks,quickbooks.intuit.com;intuit.com,1,6
+3,46,alternatives,Zendesk alternatives,Zendesk,zendesk.com,0,12
+3,47,alternatives,Notion alternatives,Notion,notion.so;notion.com,0,12
+3,48,alternatives,Mailchimp alternatives,Mailchimp,mailchimp.com;intuit.com,0,12
+3,49,alternatives,cheaper alternatives to Salesforce,Salesforce,salesforce.com;force.com,0,12
+3,50,alternatives,free alternatives to Asana,Asana,asana.com,0,11

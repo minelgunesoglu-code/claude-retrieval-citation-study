@@ -41,6 +41,30 @@ alongside the answer, so each request yields two lists:
 Keeping them apart is the method. A single overlap percentage collapses the two
 and loses the distinction the study exists to measure.
 
+## The brand-retrieval measurement
+
+Twenty-three of the fifty queries name a brand in the query text. For those, the
+brand under discussion is fixed by the query and needs no extraction from the
+answer, which removes the largest source of judgement from this measurement.
+
+Each brand was given its set of known domains, deliberately generous: Freshdesk
+maps to both `freshdesk.com` and `freshworks.com`, WooCommerce to `woocommerce.com`,
+`woo.com`, `wordpress.org` and `automattic.com`, and so on. A brand counts as
+retrieved if any retrieved host matches one of its domains or a subdomain of one.
+The generous map returns exactly the same figure as a one-domain-per-brand map,
+28.7%, which is the check that the result is not an artefact of the mapping.
+
+The per-pair rows are published in `data/brand-retrieval.csv` with the domain set
+used for each brand, so any individual mapping can be disputed and the figure
+recomputed.
+
+An earlier attempt measured this by extracting product names from the answer text
+and matching them against retrieved domains. That approach moved between 86.5%
+and 80.5% depending on how loosely names were matched, which meant the matching
+rule rather than the data was setting the number. It was abandoned in favour of
+the query-named subset above. It is described here because the discarded method
+is part of what a reader needs in order to judge the surviving one.
+
 ## What this round does not measure
 
 1. **No comparison against an underlying search index.** The top results of any

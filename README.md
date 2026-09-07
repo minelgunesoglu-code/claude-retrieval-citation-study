@@ -8,7 +8,7 @@
 | **Repository** | https://github.com/minelgunesoglu-code/claude-retrieval-citation-study |
 | **Collected** | 7 September 2026 |
 | **Runs** | 50 queries x 3 runs = 150 requests, `claude-sonnet-5`, 0 failed requests |
-| **Headline** | Across the 127 runs in which a search fired, Claude **never once** cited a domain the search had not returned. Retrieval is an absolute gate; selection is the wide one, citing **68.3%** of retrieved domains. |
+| **Headline** | When a query names a brand, that brand's own site is in what the search returns only **28.7%** of the time. Twelve of twenty-five named brands were never retrieved in any run, and the list is led by the largest: Salesforce 0/9, HubSpot 0/6, Notion 0/6, Zoom 0/6. |
 | **Licence** | CC BY 4.0 (`LICENSE`); see `LICENCE-NOTES.md` for what it does and does not cover |
 
 Each request records two lists separately: every URL the search tool returned,
@@ -26,12 +26,36 @@ about any page in this dataset.
 
 ## 1. Findings
 
-### Retrieval is a closed gate: 0 of 127
+### When a query names a brand, the brand's own site is usually not retrieved
 
-A search fired in 127 of the 150 runs. In none of them did Claude cite a domain
-the search had not returned. No exceptions.
+Twenty-three of the fifty queries name a brand in the query text itself
+(`Notion vs Asana`, `Salesforce alternatives`), so which brand is at issue is not
+a matter of interpretation and no entity extraction is involved. For each of the
+108 resulting run-brand pairs, was that brand's own site among the domains the
+search returned?
 
-### Selection is wide: 68.3% of retrieved domains
+| Intent | run-brand pairs | brand's own site retrieved |
+|---|---|---|
+| comparison | 78 | 28 (36%) |
+| alternatives | 30 | 3 (10%) |
+| **All** | **108** | **31 (28.7%)** |
+
+**Twelve of the twenty-five brands were never retrieved in any run**, and the
+list is led by the largest names: Salesforce 0/9, HubSpot 0/6, Notion 0/6,
+Asana 0/6, Zoom 0/6, Microsoft Teams 0/6, and Xero, Shopify, WooCommerce, PayPal,
+Google Sheets and DocuSign at 0/3 each.
+
+**Five were retrieved in every run**, and they are mid-market: Dropbox Sign,
+Freshdesk, Gusto, Klaviyo, Monday.
+
+Recomputing with every brand's full set of known domains rather than one gives
+the identical 28.7%, so the result is not an artefact of the domain mapping. The
+per-pair data is in `data/brand-retrieval.csv`.
+
+A plausible mechanism is that a vendor's own page does not answer a "X vs Y"
+question and comparison articles do. That was not tested here.
+
+### How much of what is retrieved gets cited
 
 | | mean | median | range |
 |---|---|---|---|
@@ -42,6 +66,12 @@ the search had not returned. No exceptions.
 The unit is the **domain**, not the page. Retrieval-to-citation rates published
 elsewhere are often measured per page or per URL and are not comparable to this
 figure without conversion.
+
+Note on how the tool works, which is not a finding: a web search citation is a
+pointer into the search results, so the cited set is a subset of the retrieved
+set by construction. All 2,090 citations in this dataset match a retrieved URL
+exactly. That is a property of the API's citation format, not a behaviour, and
+nothing in this study should be read as having discovered it.
 
 ### On how-to questions, no search happens
 
@@ -83,6 +113,7 @@ lead generation`, both 0.889.
 ```
 data/
   queries.tsv          the 50 queries, with intent and whether carried from an earlier round
+  brand-retrieval.csv  one row per run-brand pair for the 23 brand-named queries
   runs.csv             one row per run: counts, and the retrieved and cited domain lists
   urls.csv             one row per retrieved URL, flagged with whether it was cited
   claude-retrieval-citation-study-round-1.json
@@ -137,7 +168,19 @@ correction will be published saying what changed.
 
 ---
 
-## 5. Work this study builds on
+## 5. A claim that was removed before publication
+
+An earlier version of this analysis led with the observation that no cited domain
+ever fell outside the retrieved set, across 127 searching runs. An adversarial
+review before publication established that this is a property of the API rather
+than a behaviour: a web search citation carries an `encrypted_index` back into
+the search results, so citing an unretrieved URL is not possible. All 2,090
+citations match a retrieved URL exactly, which is what that structure implies.
+
+The claim was removed. It is recorded here rather than deleted quietly, for the
+same reason the failed runs in `notes/defect-record.md` are recorded.
+
+## 6. Work this study builds on
 
 - cloro (Ricardo Batista), *ChatGPT Grounding Study*, 14 January 2026.
   https://cloro.dev/blog/chatgpt-grounding-frequency-study/

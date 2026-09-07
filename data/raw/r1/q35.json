@@ -1,0 +1,358 @@
+{
+ "run": 1,
+ "qid": 35,
+ "intent": "comparison",
+ "query": "DocuSign vs Dropbox Sign",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "DocuSign vs Dropbox Sign comparison 2026",
+  "Dropbox Sign pricing plans features",
+  "DocuSign pricing plans 2026 Personal Standard Business Pro"
+ ],
+ "retrieved": [
+  {
+   "url": "https://signeasy.com/alternative/dropbox-sign-vs-docusign-vs-signeasy",
+   "title": "Dropbox Sign vs DocuSign 2026: Pricing Compared",
+   "page_age": null
+  },
+  {
+   "url": "https://www.wmtips.com/technologies/compare/docusign-vs-dropbox-sign/",
+   "title": "DocuSign vs. Dropbox Sign: 2026 Market Share & Usage Comparison",
+   "page_age": null
+  },
+  {
+   "url": "https://www.pandadoc.com/blog/docusign-vs-adobe-sign-vs-hellosign/",
+   "title": "Docusign vs. Adobe Sign vs. Dropbox Sign (2026): features, pricing, and which to choose",
+   "page_age": "June 30, 2026"
+  },
+  {
+   "url": "https://www.cuspera.com/compare/docusign-vs-dropbox-sign/1387/2037",
+   "title": "Docusign vs. Dropbox Sign: Digital Signature Solution Comparison 2026",
+   "page_age": null
+  },
+  {
+   "url": "https://www.selecthub.com/electronic-signature-software/docusign-vs-dropbox-sign/",
+   "title": "DocuSign vs Dropbox Sign | Which Electronic Signature Software Wins In 2026?",
+   "page_age": "January 19, 2026"
+  },
+  {
+   "url": "https://www.capterra.com/compare/121506-144797/Docusign-vs-HelloSign",
+   "title": "Docusign vs Dropbox Sign: Features and Cost Comparison 2026 | Capterra",
+   "page_age": null
+  },
+  {
+   "url": "https://www.softwareadvice.com/cms/docusign-profile/vs/hellosign/",
+   "title": "Dropbox Sign vs Docusign - 2026 Comparison - Software Advice",
+   "page_age": null
+  },
+  {
+   "url": "https://www.esign.co.uk/blog/dropbox-sign-vs-docusign/",
+   "title": "Dropbox Sign vs Docusign: 2026 Comparison - eSign",
+   "page_age": "July 23, 2026"
+  },
+  {
+   "url": "https://signeasy.com/blog/business/dropbox-sign-pricing",
+   "title": "Dropbox Sign pricing, plan, and features | Signeasy",
+   "page_age": "June 11, 2026"
+  },
+  {
+   "url": "https://help.dropbox.com/plans/how-much-does-the-dropbox-sign-api-cost",
+   "title": "Dropbox Sign API pricing plans - Dropbox Help",
+   "page_age": null
+  },
+  {
+   "url": "https://www.signwell.com/resources/dropbox-sign-api/",
+   "title": "Dropbox Sign API: Pricing, Features, Pros, Cons, and Alternatives - SignWell",
+   "page_age": "September 24, 2025"
+  },
+  {
+   "url": "https://www.certinal.com/blog/dropbox-sign-pricing",
+   "title": "DropBox Sign Pricing, Plan, and Features: Is it Worth It?",
+   "page_age": "January 6, 2025"
+  },
+  {
+   "url": "https://sign.dropbox.com/products/dropbox-sign/pricing",
+   "title": "Plans & Pricing | Dropbox Sign",
+   "page_age": null
+  },
+  {
+   "url": "https://www.jotform.com/products/sign/hellosign-pricing/",
+   "title": "Dropbox Sign (formerly HelloSign) pricing & plans guide | Jotform Blog",
+   "page_age": "July 6, 2026"
+  },
+  {
+   "url": "https://verdocs.com/dropbox-sign-pricing/",
+   "title": "Dropbox Sign Pricing: Complete Guide",
+   "page_age": "April 22, 2026"
+  },
+  {
+   "url": "https://eversign.com/blog/dropbox-sign-pricing-guide",
+   "title": "Dropbox Sign Pricing 2026: Plans, Limits & Team Costs",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://www.topadvisor.com/products/dropbox-sign/pricing",
+   "title": "Dropbox Sign Pricing, Plans & Packages 2026 | TopAdvisor",
+   "page_age": null
+  },
+  {
+   "url": "https://signeasy.com/blog/business/docusign-pricing",
+   "title": "Docusign Pricing: Compare Plans & Features (2026) | Signeasy",
+   "page_age": "May 27, 2026"
+  },
+  {
+   "url": "https://www.vendr.com/marketplace/docusign",
+   "title": "DocuSign Software Pricing & Plans 2026: See Your Cost",
+   "page_age": null
+  },
+  {
+   "url": "https://eversign.com/blog/docusign-pricing-plans-cost-alternatives",
+   "title": "Docusign Pricing in 2026: Plans, Costs, and Cheaper Alternatives",
+   "page_age": "March 16, 2026"
+  },
+  {
+   "url": "https://signaturely.com/docusign-pricing/",
+   "title": "DocuSign Pricing & Plans (2026): Your Tell-All Guide | Signaturely",
+   "page_age": "May 18, 2026"
+  },
+  {
+   "url": "https://verdocs.com/blog/docusign-pricing",
+   "title": "DocuSign Pricing 2026: Plans, Envelope Limits, Hidden Fees | Verdocs Blog",
+   "page_age": "April 14, 2026"
+  },
+  {
+   "url": "https://costbench.com/software/e-signature/docusign/",
+   "title": "DocuSign Pricing 2026: 4 Plans from Free–$40/user/month",
+   "page_age": "July 16, 2026"
+  },
+  {
+   "url": "https://documentesign.com/blog/docusign-pricing",
+   "title": "DocuSign Pricing 2026: Real Costs, Plans and Fees - Document eSign",
+   "page_age": "1 month ago"
+  }
+ ],
+ "retrieved_hosts": [
+  "signeasy.com",
+  "wmtips.com",
+  "pandadoc.com",
+  "cuspera.com",
+  "selecthub.com",
+  "capterra.com",
+  "softwareadvice.com",
+  "esign.co.uk",
+  "signeasy.com",
+  "help.dropbox.com",
+  "signwell.com",
+  "certinal.com",
+  "sign.dropbox.com",
+  "jotform.com",
+  "verdocs.com",
+  "eversign.com",
+  "topadvisor.com",
+  "signeasy.com",
+  "vendr.com",
+  "eversign.com",
+  "signaturely.com",
+  "verdocs.com",
+  "costbench.com",
+  "documentesign.com"
+ ],
+ "cited": [
+  {
+   "url": "https://www.wmtips.com/technologies/compare/docusign-vs-dropbox-sign/",
+   "title": "DocuSign vs. Dropbox Sign: 2026 Market Share & Usage Comparison",
+   "cited_text": "📈 DocuSign is five times more popular than Dropbox Sign. 🌎 DocuSign is more popular in the United States, the United Kingdom, and Australia. "
+  },
+  {
+   "url": "https://www.wmtips.com/technologies/compare/docusign-vs-dropbox-sign/",
+   "title": "DocuSign vs. Dropbox Sign: 2026 Market Share & Usage Comparison",
+   "cited_text": "DocuSign is more popular in the United States, the United Kingdom, and Australia, while Dropbox Sign is more popular in Canada. "
+  },
+  {
+   "url": "https://www.wmtips.com/technologies/compare/docusign-vs-dropbox-sign/",
+   "title": "DocuSign vs. Dropbox Sign: 2026 Market Share & Usage Comparison",
+   "cited_text": "DocuSign is more popular than Dropbox Sign in all market segments."
+  },
+  {
+   "url": "https://signeasy.com/alternative/dropbox-sign-vs-docusign-vs-signeasy",
+   "title": "Dropbox Sign vs DocuSign 2026: Pricing Compared",
+   "cited_text": "Dropbox Sign integrates with Dropbox for easy document storage and signing, while Docusign is a standalone solution offering extensive features and in..."
+  },
+  {
+   "url": "https://www.esign.co.uk/blog/dropbox-sign-vs-docusign/",
+   "title": "Dropbox Sign vs Docusign: 2026 Comparison - eSign",
+   "cited_text": "Dropbox Sign focuses on straightforward document signing with a clean interface and predictable pricing. Docusign offers a much broader set of agreeme..."
+  },
+  {
+   "url": "https://www.esign.co.uk/blog/dropbox-sign-vs-docusign/",
+   "title": "Dropbox Sign vs Docusign: 2026 Comparison - eSign",
+   "cited_text": "Dropbox Sign is better for most small businesses. It is easier to use, requires less setup, and offers more predictable pricing. "
+  },
+  {
+   "url": "https://www.cuspera.com/compare/docusign-vs-dropbox-sign/1387/2037",
+   "title": "Docusign vs. Dropbox Sign: Digital Signature Solution Comparison 2026",
+   "cited_text": "Dropbox Sign focuses on ease of adoption with features like integration and security, appealing to smaller businesses and the marketing sector. "
+  },
+  {
+   "url": "https://www.esign.co.uk/blog/dropbox-sign-vs-docusign/",
+   "title": "Dropbox Sign vs Docusign: 2026 Comparison - eSign",
+   "cited_text": "Docusign is built for larger organisations. It supports complex approval processes, stricter administration, and contract lifecycle management. "
+  },
+  {
+   "url": "https://www.cuspera.com/compare/docusign-vs-dropbox-sign/1387/2037",
+   "title": "Docusign vs. Dropbox Sign: Digital Signature Solution Comparison 2026",
+   "cited_text": "Docusign provides comprehensive features like sales document and contract management, making it popular with large enterprises and real estate industr..."
+  },
+  {
+   "url": "https://verdocs.com/dropbox-sign-pricing/",
+   "title": "Dropbox Sign Pricing: Complete Guide",
+   "cited_text": "What’s included over the free plan: Unlimited signature requests, 5 reusable templates, and status notifications and reminders with audit trail and si..."
+  },
+  {
+   "url": "https://signeasy.com/blog/business/dropbox-sign-pricing",
+   "title": "Dropbox Sign pricing, plan, and features | Signeasy",
+   "cited_text": "Priced at $25 per user per month, it builds on the Essentials plan and includes: 15 reusable templates, allowing broader internal standardization · Te..."
+  },
+  {
+   "url": "https://verdocs.com/dropbox-sign-pricing/",
+   "title": "Dropbox Sign Pricing: Complete Guide",
+   "cited_text": "Critical constraint: 2-user minimum. You cannot purchase the Standard plan as a solo user. Minimum billing is $50/month or $600/year. "
+  },
+  {
+   "url": "https://www.jotform.com/products/sign/hellosign-pricing/",
+   "title": "Dropbox Sign (formerly HelloSign) pricing & plans guide | Jotform Blog",
+   "cited_text": "This plan is meant for enterprises. It’s recommended for large companies with multiple teams of five or more people that will need access to Dropbox S..."
+  },
+  {
+   "url": "https://signeasy.com/blog/business/docusign-pricing",
+   "title": "Docusign Pricing: Compare Plans & Features (2026) | Signeasy",
+   "cited_text": "Docusign's eSignature plans are available at four main tiers: Personal: $10/month (billed annually) or $15/month (billed monthly). Single user, 5 enve..."
+  },
+  {
+   "url": "https://signeasy.com/blog/business/docusign-pricing",
+   "title": "Docusign Pricing: Compare Plans & Features (2026) | Signeasy",
+   "cited_text": "Standard: $25/user/month (billed annually) or $45/user/month (billed monthly). Up to 100 envelopes per user per year. "
+  },
+  {
+   "url": "https://signeasy.com/blog/business/docusign-pricing",
+   "title": "Docusign Pricing: Compare Plans & Features (2026) | Signeasy",
+   "cited_text": "Business Pro: $40/user/month (billed annually) or $65/user/month (billed monthly). Up to 100 envelopes per user per year, plus bulk send, payment coll..."
+  },
+  {
+   "url": "https://signeasy.com/blog/business/docusign-pricing",
+   "title": "Docusign Pricing: Compare Plans & Features (2026) | Signeasy",
+   "cited_text": "Standard and Business Pro annual plans are capped at 100 envelopes per user per year. Once you exceed that, Docusign may charge overage fees or requir..."
+  },
+  {
+   "url": "https://signeasy.com/blog/business/docusign-pricing",
+   "title": "Docusign Pricing: Compare Plans & Features (2026) | Signeasy",
+   "cited_text": "Hidden costs including SMS delivery ($0.40+/send), ID verification ($2.50+/attempt), and premium support upgrades can push the real cost significantly..."
+  },
+  {
+   "url": "https://www.esign.co.uk/blog/dropbox-sign-vs-docusign/",
+   "title": "Dropbox Sign vs Docusign: 2026 Comparison - eSign",
+   "cited_text": "Dropbox Sign offers better value. The paid web plans include unlimited signature requests, while Docusign limits how many envelopes users can send. "
+  },
+  {
+   "url": "https://eversign.com/blog/dropbox-sign-pricing-guide",
+   "title": "Dropbox Sign Pricing 2026: Plans, Limits & Team Costs",
+   "cited_text": "Paid Dropbox Sign web plans include unlimited signature requests. It does not include unlimited users, templates, API usage, bulk sending, integration..."
+  },
+  {
+   "url": "https://www.esign.co.uk/blog/dropbox-sign-vs-docusign/",
+   "title": "Dropbox Sign vs Docusign: 2026 Comparison - eSign",
+   "cited_text": "Docusign has stronger advanced features. It performs better for payment collection, identity verification, and complex document routing. "
+  },
+  {
+   "url": "https://www.esign.co.uk/blog/dropbox-sign-vs-docusign/",
+   "title": "Dropbox Sign vs Docusign: 2026 Comparison - eSign",
+   "cited_text": "Docusign offers more integrations. "
+  },
+  {
+   "url": "https://www.esign.co.uk/blog/dropbox-sign-vs-docusign/",
+   "title": "Dropbox Sign vs Docusign: 2026 Comparison - eSign",
+   "cited_text": "Docusign provides a better mobile experience. \n\n"
+  },
+  {
+   "url": "https://www.esign.co.uk/blog/dropbox-sign-vs-docusign/",
+   "title": "Dropbox Sign vs Docusign: 2026 Comparison - eSign",
+   "cited_text": "Dropbox retired its dedicated Sign app, which makes mobile document prepara"
+  },
+  {
+   "url": "https://www.wmtips.com/technologies/compare/docusign-vs-dropbox-sign/",
+   "title": "DocuSign vs. Dropbox Sign: 2026 Market Share & Usage Comparison",
+   "cited_text": "About this data ... \n\nDocuSign is a cloud-based electronic signature service with 900+ integrations. "
+  },
+  {
+   "url": "https://www.pandadoc.com/blog/docusign-vs-adobe-sign-vs-hellosign/",
+   "title": "Docusign vs. Adobe Sign vs. Dropbox Sign (2026): features, pricing, and which to choose",
+   "cited_text": "Dropbox Sign provides e-signing with no transaction limits and close ties to Dropbox storage solutions. "
+  },
+  {
+   "url": "https://www.selecthub.com/electronic-signature-software/docusign-vs-dropbox-sign/",
+   "title": "DocuSign vs Dropbox Sign | Which Electronic Signature Software Wins In 2026?",
+   "cited_text": "Dropbox Sign supports 78% and excels at Platform Capabilities, Signature Management and Security. "
+  },
+  {
+   "url": "https://www.pandadoc.com/blog/docusign-vs-adobe-sign-vs-hellosign/",
+   "title": "Docusign vs. Adobe Sign vs. Dropbox Sign (2026): features, pricing, and which to choose",
+   "cited_text": "When compared to Docusign, Dropbox Sign falls short on features but tends to excel in simplicity and ...\n\nDocusign is considered the industry standard..."
+  },
+  {
+   "url": "https://www.selecthub.com/electronic-signature-software/docusign-vs-dropbox-sign/",
+   "title": "DocuSign vs Dropbox Sign | Which Electronic Signature Software Wins In 2026?",
+   "cited_text": "DocuSign has an analyst rating of 83 and a user sentiment rating of 'excellent' based on 13424 reviews, while Dropbox Sign has an analyst rating of 77..."
+  },
+  {
+   "url": "https://www.capterra.com/compare/121506-144797/Docusign-vs-HelloSign",
+   "title": "Docusign vs Dropbox Sign: Features and Cost Comparison 2026 | Capterra",
+   "cited_text": "“DocuSign provides us with great documents management features which allows us to easily prepare documents awaiting to be signed making it possible fo..."
+  },
+  {
+   "url": "https://www.capterra.com/compare/121506-144797/Docusign-vs-HelloSign",
+   "title": "Docusign vs Dropbox Sign: Features and Cost Comparison 2026 | Capterra",
+   "cited_text": "... Dropbox Sign users consider it ideal for those prioritizing ease of use, affordability, and mobile-friendly signing, particularly for small busine..."
+  }
+ ],
+ "cited_hosts": [
+  "wmtips.com",
+  "wmtips.com",
+  "wmtips.com",
+  "signeasy.com",
+  "esign.co.uk",
+  "esign.co.uk",
+  "cuspera.com",
+  "esign.co.uk",
+  "cuspera.com",
+  "verdocs.com",
+  "signeasy.com",
+  "verdocs.com",
+  "jotform.com",
+  "signeasy.com",
+  "signeasy.com",
+  "signeasy.com",
+  "signeasy.com",
+  "signeasy.com",
+  "esign.co.uk",
+  "eversign.com",
+  "esign.co.uk",
+  "esign.co.uk",
+  "esign.co.uk",
+  "esign.co.uk",
+  "wmtips.com",
+  "pandadoc.com",
+  "selecthub.com",
+  "pandadoc.com",
+  "selecthub.com",
+  "capterra.com",
+  "capterra.com"
+ ],
+ "answer": "## DocuSign vs Dropbox Sign — Comparison Overview\n\n### Market Position & Popularity\nDocuSign is five times more popular than Dropbox Sign, and more popular in the United States, the United Kingdom, and Australia, though Dropbox Sign is more popular in Canada. DocuSign is more popular than Dropbox Sign in all market segments.\n\n### Overall Philosophy\nDropbox Sign integrates with Dropbox for easy document storage and signing, while Docusign is a standalone solution offering extensive features and integrations. More broadly, Dropbox Sign focuses on straightforward document signing with a clean interface and predictable pricing, while Docusign offers a much broader set of agreement management features, but its plans can be expensive, and its envelope limits may frustrate teams that send documents regularly.\n\n### Best For\n- **Dropbox Sign**: better for most small businesses — easier to use, requires less setup, and offers more predictable pricing. It focuses on ease of adoption with features like integration and security, appealing to smaller businesses and the marketing sector.\n- **DocuSign**: built for larger organisations — supports complex approval processes, stricter administration, and contract lifecycle management. It provides comprehensive features like sales document and contract management, making it popular with large enterprises and real estate industries.\n\n### Pricing\n\n**Dropbox Sign:**\n- Essentials: Unlimited signature requests, 5 reusable templates, and status notifications and reminders with audit trail and signer identity verification — but no signer attachments, team management, bulk send, advanced reporting, or API access at this tier.\n- Standard: Priced at $25 per user per month, it builds on the Essentials plan and includes 15 reusable templates, team management features like admin roles, user permissions, and usage reporting, custom branding, support for bulk sending and template links, and advanced signer fields. Note: this plan has a 2-user minimum — you cannot purchase it as a solo user, and minimum billing is $50/month or $600/year.\n- Premium: meant for enterprises, recommended for large companies with multiple teams of five or more people, with cost depending on exact needs requiring a sales conversation.\n\n**DocuSign:**\n- Personal: $10/month (billed annually) or $15/month (billed monthly), single user, 5 envelopes per month.\n- Standard: $25/user/month (billed annually) or $45/user/month (billed monthly), up to 100 envelopes per user per year.\n- Business Pro: $40/user/month (billed annually) or $65/user/month (billed monthly), up to 100 envelopes per user per year, plus bulk send, payment collection, and advanced fields.\n- Enterprise: custom pricing.\n\n⚠️ Key gotcha: Standard and Business Pro annual plans are capped at 100 envelopes per user per year — once you exceed that, DocuSign may charge overage fees or require a plan upgrade. There are also hidden costs including SMS delivery ($0.40+/send), ID verification ($2.50+/attempt), and premium support upgrades that can push the real cost significantly beyond the listed price.\n\nBy contrast, Dropbox Sign offers better value in this sense: its paid web plans include unlimited signature requests, while Docusign limits how many envelopes users can send — though Dropbox Sign's \"unlimited\" claim comes with caveats: paid Dropbox Sign web plans include unlimited signature requests, but this does not include unlimited users, templates, API usage, bulk sending, integrations, or advanced team features.\n\n### Feature Strengths\n\n**DocuSign advantages:**\n- Stronger advanced features — performs better for payment collection, identity verification, and complex document routing.\n- More integrations.\n- Better mobile experience — notably because Dropbox retired its dedicated Sign app, hurting Dropbox Sign's mobile prep capabilities.\n- DocuSign is a cloud-based electronic signature service with 900+ integrations.\n\n**Dropbox Sign advantages:**\n- Provides e-signing with no transaction limits and close ties to Dropbox storage solutions.\n- Excels at Platform Capabilities, Signature Management and Security.\n- Simplicity: compared to DocuSign, Dropbox Sign falls short on features but tends to excel in simplicity.\n\n### User Sentiment\nAccording to analyst/review aggregation: DocuSign has an analyst rating of 83 and a user sentiment rating of 'excellent' based on 13424 reviews, while Dropbox Sign has an analyst rating of 77 and a user sentiment rating of 'excellent' based on 4244 reviews.\n\nFrom Capterra reviews: Docusign users find it best for organizations needing comprehensive digital signature features, secure authentication options, and customizable workflows, especially when handling complex, multi-party agreements — though reviewers cite higher cost and some document management issues as drawbacks. Meanwhile, Dropbox Sign users consider it ideal for those prioritizing ease of use, affordability, and mobile-friendly signing, particularly for small businesses or individuals with straightforward document workflows.\n\n### Bottom Line\n- **Choose Dropbox Sign** if you're a small business/individual wanting simple, unlimited e-signing at predictable per-user pricing, and you're already in the Dropbox ecosystem.\n- **Choose DocuSign** if you need enterprise-grade features — advanced authentication, payment collection, complex routing, deep integrations (900+), and contract lifecycle management — and don't mind paying more or dealing with envelope caps.\n\nNote: Pricing details change frequently — it's worth double-checking current figures directly on DocuSign's and Dropbox Sign's official pricing pages before making a decision.",
+ "usage": {
+  "input": 43676,
+  "output": 2847,
+  "searches": 3,
+  "cost_usd": 0.0879
+ }
+}

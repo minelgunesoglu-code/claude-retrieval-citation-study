@@ -1,0 +1,20 @@
+{
+ "run": 1,
+ "qid": 40,
+ "intent": "how-to",
+ "query": "how to reduce SaaS spend",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [],
+ "retrieved": [],
+ "retrieved_hosts": [],
+ "cited": [],
+ "cited_hosts": [],
+ "answer": "Reducing SaaS (Software as a Service) spend requires a combination of visibility, governance, and strategic negotiation. Here's a comprehensive approach:\n\n## 1. Gain Full Visibility\n- **Audit all subscriptions**: Many companies don't know how many SaaS tools they actually pay for. Pull data from expense reports, credit card statements, SSO logs (Okta, Azure AD), and finance systems.\n- **Use a SaaS management platform (SMP)**: Tools like Zylo, Torii, BetterCloud, or Productiv automatically discover and track SaaS usage across the org.\n- **Map spend to owners**: Assign a business owner to every tool so accountability is clear.\n\n## 2. Eliminate Waste\n- **Kill duplicate tools**: Different teams often buy overlapping tools (e.g., three project management apps). Consolidate to one.\n- **Remove unused licenses**: Check login/activity data — inactive users for 30-90 days are prime candidates for removal.\n- **Right-size seat counts**: Many contracts are over-provisioned \"just in case.\" True up to actual usage.\n- **Downgrade tiers**: If you're not using premium features, drop to a lower plan.\n\n## 3. Optimize Contracts & Renewals\n- **Centralize procurement**: Route all new SaaS purchases through a single approval process to prevent shadow IT.\n- **Track renewal dates**: Build a calendar so you're never auto-renewed without review — negotiate 60-90 days before renewal.\n- **Negotiate multi-year deals carefully**: Longer terms can get discounts, but only commit if you're confident in long-term need.\n- **Push for usage-based or flexible pricing**: Avoid rigid per-seat models when consumption-based pricing fits better.\n- **Benchmark pricing**: Know what peers pay (via communities, procurement consultants, or tools like Vendr/Tropic) before negotiating.\n\n## 4. Improve Governance\n- **Implement an approval workflow**: Require business justification and finance/IT sign-off for new tools.\n- **Set up automatic deprovisioning**: Tie SaaS access to HR offboarding so departed employees' licenses are reclaimed immediately.\n- **Create a tool rationalization committee**: Periodically review the SaaS stack (quarterly or biannually) to prune redundant or low-value apps.\n\n## 5. Leverage Negotiation Tactics\n- **Bundle purchases**: Consolidating spend with fewer vendors can unlock volume discounts.\n- **Time purchases at vendor quarter/year-end**: Sales reps are often more flexible near their fiscal close.\n- **Ask about non-price concessions**: Extra seats, premium support, or training at no additional cost.\n- **Use competitive quotes**: Even informal alternative quotes give leverage in renewal talks.\n\n## 6. Monitor Continuously\n- **Set spend alerts**: Flag when a tool's cost grows faster than usage or headcount.\n- **Track cost-per-user and ROI**: Regularly evaluate whether tools are delivering value relative to cost.\n- **Review shadow IT**: Periodically scan expense reports and bank/card statements for unauthorized SaaS purchases.\n\n### Quick Wins to Start This Week\n1. Pull a report of all SaaS tools and their monthly/annual cost.\n2. Identify the top 10 most expensive tools and check utilization.\n3. Cancel or downgrade anything with low usage.\n4. Flag upcoming renewals in the next 90 days for renegotiation.\n\nWould you like a template for a SaaS audit spreadsheet or a renewal negotiation checklist?",
+ "usage": {
+  "input": 2811,
+  "output": 1334,
+  "searches": 0,
+  "cost_usd": 0.0095
+ }
+}

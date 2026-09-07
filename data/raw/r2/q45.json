@@ -1,0 +1,208 @@
+{
+ "run": 2,
+ "qid": 45,
+ "intent": "alternatives",
+ "query": "QuickBooks alternatives",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_01ANcxggV8vMbENZtSA5c7Sy",
+ "searched": [
+  "best QuickBooks alternatives 2026",
+  "QuickBooks alternatives for small business accounting software"
+ ],
+ "retrieved": [
+  {
+   "url": "https://quickbooks.intuit.com/compare/quickbooks-alternatives/",
+   "title": "QuickBooks Alternatives: Why QuickBooks is The Best Choice 2026",
+   "page_age": null
+  },
+  {
+   "url": "https://www.accountedge.com/quickbooks-alternative/",
+   "title": "The Best QuickBooks Alternative - AccountEdge",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://beancount.io/blog/2026/04/05/quickbooks-alternatives-best-accounting-software-for-small-business",
+   "title": "QuickBooks Alternatives: 10 Best Accounting Software Options for Small Business in 2026 | Beancount.io",
+   "page_age": "July 15, 2026"
+  },
+  {
+   "url": "https://www.xenett.com/blog/quickbooks-alternatives-2026",
+   "title": "Best QuickBooks Alternatives in 2026: Compared by Use Case",
+   "page_age": "June 4, 2026"
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/best-quickbooks-alternatives/",
+   "title": "Best QuickBooks Alternatives Of 2026 – Forbes Advisor",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.techradar.com/pro/best-alternative-to-quickbooks-accounting-software",
+   "title": "Best alternative to QuickBooks accounting software of 2026",
+   "page_age": null
+  },
+  {
+   "url": "https://www.accountingdepartment.com/blog/bid/387042/3-QuickBooks-Alternatives-For-Small-Business-Accounting-Software",
+   "title": "3 QuickBooks Alternatives For Small Business Accounting Software",
+   "page_age": null
+  },
+  {
+   "url": "https://www.onlc.com/blog/quickbooks-alternatives-small-growing-businesses/",
+   "title": "Top 7 QuickBooks Alternatives for Small and Growing Businesses - ONLC",
+   "page_age": "February 26, 2026"
+  },
+  {
+   "url": "https://www.business.com/articles/quickbooks-alternatives/",
+   "title": "10 QuickBooks Alternatives to Consider - Accounting",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://fitsmallbusiness.com/best-quickbooks-alternative/",
+   "title": "Best QuickBooks Alternatives for 2026 (Free & Paid)",
+   "page_age": "1 month ago"
+  },
+  {
+   "url": "https://beancount.io/blog/2026/04/05/quickbooks-alternatives-best-accounting-software-for-small-business",
+   "title": "QuickBooks Alternatives: 10 Best Accounting Software Options for Small Business in 2026 | Beancount.io",
+   "page_age": "July 15, 2026"
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/best-quickbooks-alternatives/",
+   "title": "Best QuickBooks Alternatives Of 2026 – Forbes Advisor",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.shopify.com/blog/quickbooks-alternatives",
+   "title": "quickbooks alternatives",
+   "page_age": null
+  },
+  {
+   "url": "https://alternativeto.net/software/zipbooks/?p=12",
+   "title": "ZipBooks Alternatives",
+   "page_age": null
+  }
+ ],
+ "retrieved_hosts": [
+  "quickbooks.intuit.com",
+  "accountedge.com",
+  "beancount.io",
+  "xenett.com",
+  "forbes.com",
+  "techradar.com",
+  "accountingdepartment.com",
+  "onlc.com",
+  "business.com",
+  "fitsmallbusiness.com",
+  "beancount.io",
+  "forbes.com",
+  "shopify.com",
+  "alternativeto.net"
+ ],
+ "search_errors": [],
+ "cited": [
+  {
+   "url": "https://beancount.io/blog/2026/04/05/quickbooks-alternatives-best-accounting-software-for-small-business",
+   "title": "QuickBooks Alternatives: 10 Best Accounting Software Options for Small Business in 2026 | Beancount.io",
+   "cited_text": "Xero is the most popular QuickBooks alternative worldwide, and for good reason. It offers a clean interface, unlimited users on every plan, and strong..."
+  },
+  {
+   "url": "https://www.xenett.com/blog/quickbooks-alternatives-2026",
+   "title": "Best QuickBooks Alternatives in 2026: Compared by Use Case",
+   "cited_text": "Xero is the most common alternative used by accounting firms. It has a strong accountant interface, good practice management integrations, and a large..."
+  },
+  {
+   "url": "https://www.xenett.com/blog/quickbooks-alternatives-2026",
+   "title": "Best QuickBooks Alternatives in 2026: Compared by Use Case",
+   "cited_text": "Xero is the strongest full-featured alternative for small businesses that need proper double-entry bookkeeping. "
+  },
+  {
+   "url": "https://www.business.com/articles/quickbooks-alternatives/",
+   "title": "10 QuickBooks Alternatives to Consider - Accounting",
+   "cited_text": "Wave Accounting offers a free starter plan, making it a great budget-friendly choice for freelancers, solopreneurs and small businesses. "
+  },
+  {
+   "url": "https://www.business.com/articles/quickbooks-alternatives/",
+   "title": "10 QuickBooks Alternatives to Consider - Accounting",
+   "cited_text": "However, you’ll need to pay for the platform’s credit card payment processing and payroll features.\n\n"
+  },
+  {
+   "url": "https://beancount.io/blog/2026/04/05/quickbooks-alternatives-best-accounting-software-for-small-business",
+   "title": "QuickBooks Alternatives: 10 Best Accounting Software Options for Small Business in 2026 | Beancount.io",
+   "cited_text": "Wave offers genuinely free accounting, invoicing, and receipt scanning. It makes money through optional payment processing and payroll services, so th..."
+  },
+  {
+   "url": "https://www.business.com/articles/quickbooks-alternatives/",
+   "title": "10 QuickBooks Alternatives to Consider - Accounting",
+   "cited_text": "FreshBooks is a well-regarded QuickBooks rival and an excellent choice for small business owners who want cloud-based accounting software with a broad..."
+  },
+  {
+   "url": "https://www.business.com/articles/quickbooks-alternatives/",
+   "title": "10 QuickBooks Alternatives to Consider - Accounting",
+   "cited_text": "FreshBooks includes specialized tools such as software integrations, time tracking, contract management and double-entry accounting. Your team can acc..."
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/best-quickbooks-alternatives/",
+   "title": "Best QuickBooks Alternatives Of 2026 – Forbes Advisor",
+   "cited_text": "Zoho Books is one of the few entirely free QuickBooks alternatives, meaning your business could save big. "
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/best-quickbooks-alternatives/",
+   "title": "Best QuickBooks Alternatives Of 2026 – Forbes Advisor",
+   "cited_text": "... \n\nZoho Books is the best QuickBooks alternative for small businesses, and it’s more affordable than QuickBooks overall.\n\n"
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/best-quickbooks-alternatives/",
+   "title": "Best QuickBooks Alternatives Of 2026 – Forbes Advisor",
+   "cited_text": "If all you need is a tool that lets you send invoices and process payments, then Square Invoices is a QuickBooks free alternative. "
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/best-quickbooks-alternatives/",
+   "title": "Best QuickBooks Alternatives Of 2026 – Forbes Advisor",
+   "cited_text": "... Square Invoices is an affordable alternative to QuickBooks that provides exactly what you need for payment processing."
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/best-quickbooks-alternatives/",
+   "title": "Best QuickBooks Alternatives Of 2026 – Forbes Advisor",
+   "cited_text": "... Sage Intacct’s streamlined reporting and dashboards, paired with AI-powered accounting, make keeping track of your business finances easier than e..."
+  },
+  {
+   "url": "https://www.accountedge.com/quickbooks-alternative/",
+   "title": "The Best QuickBooks Alternative - AccountEdge",
+   "cited_text": "AccountEdge is the best alternative to QuickBooks with plans starting at only $20/month for full featured accounting software.\n\n"
+  },
+  {
+   "url": "https://www.accountedge.com/quickbooks-alternative/",
+   "title": "The Best QuickBooks Alternative - AccountEdge",
+   "cited_text": "Not only are ten company files included with AccountEdge, your file is stored on your local computer giving you full ownership of your accounting data..."
+  },
+  {
+   "url": "https://beancount.io/blog/2026/04/05/quickbooks-alternatives-best-accounting-software-for-small-business",
+   "title": "QuickBooks Alternatives: 10 Best Accounting Software Options for Small Business in 2026 | Beancount.io",
+   "cited_text": "QuickBooks Desktop Pro Plus now costs $1,149 per year for a single user, up from $999. Premier Plus jumped to $1,609. QuickBooks Online plans range fr..."
+  }
+ ],
+ "cited_hosts": [
+  "beancount.io",
+  "xenett.com",
+  "xenett.com",
+  "business.com",
+  "business.com",
+  "beancount.io",
+  "business.com",
+  "business.com",
+  "forbes.com",
+  "forbes.com",
+  "forbes.com",
+  "forbes.com",
+  "forbes.com",
+  "accountedge.com",
+  "accountedge.com",
+  "beancount.io"
+ ],
+ "answer": "# QuickBooks Alternatives (2026)\n\nThere's no single \"best\" alternative — it depends on your business size, budget, and needs. Here's a breakdown of the top options based on current market research:\n\n## Best Overall: Xero\nXero is the most popular QuickBooks alternative worldwide, offering a clean interface, unlimited users on every plan, and strong integrations with over 1,000 third-party apps. It's particularly strong for accounting firms — it's the most common alternative used by accounting firms, with a strong accountant interface, good practice management integrations, and a large user base. For small businesses, Xero is the strongest full-featured alternative for small businesses that need proper double-entry bookkeeping.\n\n## Best Free Option: Wave Accounting\nWave Accounting offers a free starter plan, making it a great budget-friendly choice for freelancers, solopreneurs and small businesses. However, you'll need to pay for the platform's credit card payment processing and payroll features. Wave offers genuinely free accounting, invoicing, and receipt scanning, making money through optional payment processing and payroll services, so the core product stays free without feature restrictions.\n\n## Best for Freelancers/Service Businesses: FreshBooks\nFreshBooks is a well-regarded QuickBooks rival and an excellent choice for small business owners who want cloud-based accounting software with a broad range of essential financial tools. It includes specialized tools such as software integrations, time tracking, contract management and double-entry accounting, and your team can access the software from anywhere with an internet connection.\n\n## Best Entirely Free Full Platform: Zoho Books\nZoho Books is one of the few entirely free QuickBooks alternatives, meaning your business could save big. Forbes Advisor rates it as the best QuickBooks alternative for small businesses, and it's more affordable than QuickBooks overall.\n\n## Best for Simple Invoicing/Payments: Square Invoices\nIf you just need basic invoicing, Square Invoices is a QuickBooks free alternative that's an affordable alternative to QuickBooks that provides exactly what you need for payment processing.\n\n## Best for Growing/Enterprise Businesses: Sage Intacct or NetSuite\nFor more complex needs, Sage Intacct's streamlined reporting and dashboards, paired with AI-powered accounting, make keeping track of your business finances easier than ever.\n\n## On-Premise/Desktop Option: AccountEdge\nIf you prefer desktop software with full data ownership, AccountEdge is a QuickBooks alternative with plans starting at only $20/month for full featured accounting software, and your file is stored on your local computer giving you full ownership of your accounting data.\n\n## Why People Are Looking to Switch\nRising costs are a major driver: QuickBooks Desktop Pro Plus now costs $1,149 per year for a single user (up from $999), Premier Plus jumped to $1,609, and QuickBooks Online plans range from $35 to $235 per month, with many users reporting annual price increases of 20% or more at renewal.\n\n### Quick Recommendation Guide\n- **Small business needing full bookkeeping:** Xero\n- **Freelancer/solopreneur, tight budget:** Wave\n- **Service-based business, invoicing focus:** FreshBooks\n- **Want free full platform:** Zoho Books\n- **Just need payments/simple invoices:** Square Invoices\n- **Larger/scaling business:** Sage Intacct or NetSuite\n\nWould you like a deeper comparison on pricing, migration difficulty, or a specific alternative for your business type (e.g., retail, service-based, e-commerce)?",
+ "usage": {
+  "input": 18890,
+  "output": 1759,
+  "searches": 2,
+  "cost_usd": 0.0477
+ }
+}

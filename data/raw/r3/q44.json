@@ -1,0 +1,164 @@
+{
+ "run": 3,
+ "qid": 44,
+ "intent": "alternatives",
+ "query": "Slack alternatives for small teams",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best Slack alternatives for small teams 2026"
+ ],
+ "retrieved": [
+  {
+   "url": "https://zapier.com/blog/slack-alternatives/",
+   "title": "The 5 best Slack alternatives for businesses in 2026",
+   "page_age": "January 23, 2026"
+  },
+  {
+   "url": "https://www.donkey.support/blog/best-slack-alternatives-small-teams",
+   "title": "The 8 Best Slack Alternatives for Small Teams in 2026",
+   "page_age": "March 30, 2026"
+  },
+  {
+   "url": "https://marketingcasestudy.io/alternatives/slack/",
+   "title": "15 Best Slack Alternatives in 2026 (Tested and Ranked)",
+   "page_age": "April 26, 2026"
+  },
+  {
+   "url": "https://www.smashingapps.com/best-slack-alternatives-in-2026/",
+   "title": "Best Slack Alternatives in 2026 - Free and Paid Team Chat Tools Compared - SmashingApps.com",
+   "page_age": "August 3, 2026"
+  },
+  {
+   "url": "https://bknddevelopment.com/marketing/best-slack-alternatives/",
+   "title": "Best Slack Alternatives in 2026: 10 Team Chat Tools Compared | Marketing Hub | BKND Development",
+   "page_age": "March 10, 2026"
+  },
+  {
+   "url": "https://listicler.com/alternatives/slack-alternatives",
+   "title": "Slack Alternatives That Are Actually Free for Small Teams (2026) | Listicler",
+   "page_age": "May 20, 2026"
+  },
+  {
+   "url": "https://techsifted.com/comparisons/slack-alternative-2026/",
+   "title": "Best Slack Alternatives 2026: 7 Team Chat Apps Worth Switching To | TechSifted",
+   "page_age": "July 9, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "zapier.com",
+  "donkey.support",
+  "marketingcasestudy.io",
+  "smashingapps.com",
+  "bknddevelopment.com",
+  "listicler.com",
+  "techsifted.com"
+ ],
+ "cited": [
+  {
+   "url": "https://marketingcasestudy.io/alternatives/slack/",
+   "title": "15 Best Slack Alternatives in 2026 (Tested and Ranked)",
+   "cited_text": "The best free option is Pumble. It gives unlimited users, unlimited message history, and video calling on the free tier. \n\n"
+  },
+  {
+   "url": "https://www.donkey.support/blog/best-slack-alternatives-small-teams",
+   "title": "The 8 Best Slack Alternatives for Small Teams in 2026",
+   "cited_text": "What is the cheapest Slack alternative for small teams?+ Pumble is among the most affordable, with paid plans starting around $2.49/user/month and a g..."
+  },
+  {
+   "url": "https://www.smashingapps.com/best-slack-alternatives-in-2026/",
+   "title": "Best Slack Alternatives in 2026 - Free and Paid Team Chat Tools Compared - SmashingApps.com",
+   "cited_text": "Discord’s free tier is the most generous of any team communication tool in 2026 — what Slack charges $7.25/user/month for, Discord provides at no cost..."
+  },
+  {
+   "url": "https://www.smashingapps.com/best-slack-alternatives-in-2026/",
+   "title": "Best Slack Alternatives in 2026 - Free and Paid Team Chat Tools Compared - SmashingApps.com",
+   "cited_text": "The trade-offs: Discord lacks enterprise features (SSO, audit logs, compliance exports), the interface is optimised for community management rather th..."
+  },
+  {
+   "url": "https://www.smashingapps.com/best-slack-alternatives-in-2026/",
+   "title": "Best Slack Alternatives in 2026 - Free and Paid Team Chat Tools Compared - SmashingApps.com",
+   "cited_text": "Best for: startups, small teams, developer communities, and any team where cost is the primary constraint and enterprise compliance is not required. \n..."
+  },
+  {
+   "url": "https://bknddevelopment.com/marketing/best-slack-alternatives/",
+   "title": "Best Slack Alternatives in 2026: 10 Team Chat Tools Compared | Marketing Hub | BKND Development",
+   "cited_text": "Chanty is a lightweight Slack alternative that focuses on simplicity. It combines messaging with a built-in task manager, which means you can turn any..."
+  },
+  {
+   "url": "https://bknddevelopment.com/marketing/best-slack-alternatives/",
+   "title": "Best Slack Alternatives in 2026: 10 Team Chat Tools Compared | Marketing Hub | BKND Development",
+   "cited_text": "Pricing: Free plan for up to 5 users with unlimited message history. Business plan at $4 per user per month billed annually. "
+  },
+  {
+   "url": "https://bknddevelopment.com/marketing/best-slack-alternatives/",
+   "title": "Best Slack Alternatives in 2026: 10 Team Chat Tools Compared | Marketing Hub | BKND Development",
+   "cited_text": "Who it is for: Small teams under 20 people who want straightforward chat with basic task management. Budget-conscious businesses. \n\n"
+  },
+  {
+   "url": "https://zapier.com/blog/slack-alternatives/",
+   "title": "The 5 best Slack alternatives for businesses in 2026",
+   "cited_text": "If you're a Microsoft-focused organization, let me save you from having to scroll any further: the best Slack alternative for you is Microsoft Teams. ..."
+  },
+  {
+   "url": "https://marketingcasestudy.io/alternatives/slack/",
+   "title": "15 Best Slack Alternatives in 2026 (Tested and Ranked)",
+   "cited_text": "A 25-person team on Slack Pro pays ~$2,175/year. The same team on Microsoft 365 Business Basic pays ~$1,800/year and gets email, OneDrive, SharePoint,..."
+  },
+  {
+   "url": "https://marketingcasestudy.io/alternatives/slack/",
+   "title": "15 Best Slack Alternatives in 2026 (Tested and Ranked)",
+   "cited_text": "... What it is: Google Chat is Google’s team messaging platform, fully integrated into Google Workspace. \n\nIt replaced Hangouts for business users and..."
+  },
+  {
+   "url": "https://www.donkey.support/blog/best-slack-alternatives-small-teams",
+   "title": "The 8 Best Slack Alternatives for Small Teams in 2026",
+   "cited_text": "What&#x27;s the best Slack alternative for privacy-conscious teams?+ Mattermost self-hosted gives you the most control: open source code, no third-par..."
+  },
+  {
+   "url": "https://www.donkey.support/blog/best-slack-alternatives-small-teams",
+   "title": "The 8 Best Slack Alternatives for Small Teams in 2026",
+   "cited_text": "For self-hosted options, Mattermost and Rocket.Chat are free to run on your own server. "
+  },
+  {
+   "url": "https://www.donkey.support/blog/best-slack-alternatives-small-teams",
+   "title": "The 8 Best Slack Alternatives for Small Teams in 2026",
+   "cited_text": "Mattermost and Rocket.Chat both have import tools for Slack exports. "
+  },
+  {
+   "url": "https://www.donkey.support/blog/best-slack-alternatives-small-teams",
+   "title": "The 8 Best Slack Alternatives for Small Teams in 2026",
+   "cited_text": "For small teams, solopreneurs, and indie hackers, Slack can feel like renting a stadium for a five-person game. The core pain points come up again and..."
+  },
+  {
+   "url": "https://www.donkey.support/blog/best-slack-alternatives-small-teams",
+   "title": "The 8 Best Slack Alternatives for Small Teams in 2026",
+   "cited_text": "If you're running a team of 1 to 15 people, there are lighter, cheaper, and often more focused tools that fit better.\n\n"
+  }
+ ],
+ "cited_hosts": [
+  "marketingcasestudy.io",
+  "donkey.support",
+  "smashingapps.com",
+  "smashingapps.com",
+  "smashingapps.com",
+  "bknddevelopment.com",
+  "bknddevelopment.com",
+  "bknddevelopment.com",
+  "zapier.com",
+  "marketingcasestudy.io",
+  "marketingcasestudy.io",
+  "donkey.support",
+  "donkey.support",
+  "donkey.support",
+  "donkey.support",
+  "donkey.support"
+ ],
+ "answer": "## Best Slack Alternatives for Small Teams (2026)\n\nHere's a breakdown based on team size, budget, and existing tools:\n\n### 🆓 Best Free Options\n\n**Pumble** – Widely recommended as the top free choice. The best free option is Pumble. It gives unlimited users, unlimited message history, and video calling on the free tier. Paid plans are also very affordable, starting around $2.49/user/month with a generous free tier.\n\n**Discord** – Great if cost is the top priority. Discord's free tier is the most generous of any team communication tool in 2026 — what Slack charges $7.25/user/month for, Discord provides at no cost. However, Discord lacks enterprise features like SSO, audit logs, and compliance exports, and the interface is optimized for community management rather than business workflows. It's best for startups, small teams, and developer communities where cost is the primary constraint and enterprise compliance isn't required.\n\n**Chanty** – Ideal for very small teams. Chanty is a lightweight Slack alternative that focuses on simplicity, combining messaging with a built-in task manager so you can turn any message into a task without leaving the app, with a clean, easy-to-learn interface. It offers a free plan for up to 5 users with unlimited message history, and a Business plan at $4/user/month billed annually. It's best suited for small teams under 20 people who want straightforward chat with basic task management, and budget-conscious businesses.\n\n### 💼 If You're Already Paying for Other Tools\n\n**Microsoft Teams** – The obvious choice if you use Microsoft 365. The best Slack alternative for Microsoft-focused organizations is Microsoft Teams — with a Microsoft 365 Business Basics package and above, you get Teams plus cloud versions of Word, Excel, and OneDrive, with live collaboration via video or audio calls. The cost savings can be significant: a 25-person team on Slack Pro pays ~$2,175/year, while the same team on Microsoft 365 Business Basic pays ~$1,800/year and gets email, OneDrive, SharePoint, Teams, and web Office apps.\n\n**Google Chat** – Best if you're on Google Workspace. Google Chat is Google's team messaging platform, fully integrated into Google Workspace, replacing Hangouts and now living as a persistent tab inside Gmail, making it zero-friction.\n\n### 🔒 For Privacy/Security-Conscious Teams\n\n**Mattermost** – Best self-hosted option. Mattermost self-hosted gives you the most control: open source code, no third-party cloud, and full data ownership. It's also free to run on your own server, and migration is straightforward since Mattermost and Rocket.Chat both have import tools for Slack exports.\n\n### The Bottom Line for Small Teams\n\nFor small teams, solopreneurs, and indie hackers, Slack can feel like renting a stadium for a five-person game — per-seat pricing adds up fast, the free plan cuts off message history at 90 days, and the sheer number of features can make onboarding feel like IT work. If you're a small team, running 1 to 15 people, there are lighter, cheaper, and often more focused tools that fit better than Slack.\n\n**Quick recommendation matrix:**\n- Already on **Google Workspace** → Google Chat\n- Already on **Microsoft 365** → Microsoft Teams\n- Want **max free features** → Pumble\n- **Casual/informal culture, need voice channels** → Discord\n- Team of **under 5-20 people**, want task management built in → Chanty\n- **Privacy/compliance matters**, have IT resources → Mattermost (self-hosted)\n\nWant me to dig deeper into pricing specifics or migration steps for any of these?",
+ "usage": {
+  "input": 12333,
+  "output": 1702,
+  "searches": 1,
+  "cost_usd": 0.0308
+ }
+}

@@ -1,0 +1,51 @@
+qid	intent	query	from_august
+1	recommendation	best CRM for startups	yes
+2	recommendation	best project management software for small teams	yes
+3	recommendation	best email marketing platform	yes
+4	recommendation	best AI writing tools	yes
+5	comparison	HubSpot vs Salesforce	yes
+6	comparison	Notion vs Asana	yes
+7	comparison	Mailchimp vs Klaviyo	yes
+8	how-to	how to choose a CRM	yes
+9	how-to	how to reduce customer churn	yes
+10	alternatives	Salesforce alternatives	yes
+11	alternatives	cheaper alternatives to HubSpot	yes
+12	recommendation	best free project management tools	yes
+13	recommendation	best help desk software for small business	no
+14	recommendation	best accounting software for freelancers	no
+15	recommendation	best payroll software for small business	no
+16	recommendation	best e-signature software	no
+17	recommendation	best password manager for teams	no
+18	recommendation	best video conferencing software for business	no
+19	recommendation	best form builder for lead generation	no
+20	recommendation	best scheduling software for consultants	no
+21	recommendation	best invoicing software for agencies	no
+22	recommendation	best social media management tools	no
+23	recommendation	best applicant tracking system for small companies	no
+24	recommendation	best live chat software for websites	no
+25	recommendation	best knowledge base software	no
+26	recommendation	best expense management software	no
+27	comparison	Zoom vs Microsoft Teams	no
+28	comparison	Slack vs Microsoft Teams	no
+29	comparison	QuickBooks vs Xero	no
+30	comparison	Zendesk vs Freshdesk	no
+31	comparison	Monday vs ClickUp	no
+32	comparison	Shopify vs WooCommerce	no
+33	comparison	Stripe vs PayPal for business	no
+34	comparison	Airtable vs Google Sheets for teams	no
+35	comparison	DocuSign vs Dropbox Sign	no
+36	comparison	Gusto vs Rippling	no
+37	how-to	how to choose project management software	no
+38	how-to	how to pick an email marketing platform	no
+39	how-to	how to evaluate a help desk tool	no
+40	how-to	how to reduce SaaS spend	no
+41	how-to	how to migrate from one CRM to another	no
+42	how-to	how to measure marketing attribution	no
+43	alternatives	Zoom alternatives for business	no
+44	alternatives	Slack alternatives for small teams	no
+45	alternatives	QuickBooks alternatives	no
+46	alternatives	Zendesk alternatives	no
+47	alternatives	Notion alternatives	no
+48	alternatives	Mailchimp alternatives	no
+49	alternatives	cheaper alternatives to Salesforce	no
+50	alternatives	free alternatives to Asana	no

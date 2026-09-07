@@ -1,0 +1,159 @@
+{
+ "run": 1,
+ "qid": 46,
+ "intent": "alternatives",
+ "query": "Zendesk alternatives",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best Zendesk alternatives 2026",
+  "Zendesk alternatives customer support software comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://missiveapp.com/blog/zendesk-alternatives",
+   "title": "9 best Zendesk alternatives and competitors for 2026 · Missive Blog",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.bluetweak.com/blog/best-zendesk-alternatives",
+   "title": "25 Best Zendesk Alternatives in 2026: Compared & Reviewed",
+   "page_age": "July 29, 2026"
+  },
+  {
+   "url": "https://www.salesforce.com/compare/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026: Competitors Compared | Salesforce",
+   "page_age": "June 30, 2026"
+  },
+  {
+   "url": "https://kayako.com/tools/zendesk-alternatives/",
+   "title": "12 Best Zendesk Alternatives for 2026 (by Use Case) — Kayako",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://hiverhq.com/blog/zendesk-alternatives",
+   "title": "We Tested and Reviewed 15 Best Zendesk Alternatives (2026)",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://thecxlead.com/tools/best-zendesk-alternative/",
+   "title": "10 Best Zendesk Alternatives Reviewed in 2026",
+   "page_age": "July 23, 2026"
+  },
+  {
+   "url": "https://www.solarwinds.com/blog/best-zendesk-competitors-and-alternatives",
+   "title": "Best Zendesk Competitors and Alternatives in 2026 - SolarWinds Blog",
+   "page_age": "January 28, 2026"
+  },
+  {
+   "url": "https://www.proprofsdesk.com/blog/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026 (Updated List)",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.usepylon.com/blog/zendesk-competitors-2026",
+   "title": "Zendesk Competitors: Best 7 Alternatives Compared 2026 | Pylon",
+   "page_age": "January 14, 2026"
+  },
+  {
+   "url": "https://www.ringly.io/blog/zendesk-alternatives",
+   "title": "Zendesk Alternatives: 7 Best Help Desk Options Compared (2026)",
+   "page_age": "July 7, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "missiveapp.com",
+  "bluetweak.com",
+  "salesforce.com",
+  "kayako.com",
+  "hiverhq.com",
+  "thecxlead.com",
+  "solarwinds.com",
+  "proprofsdesk.com",
+  "usepylon.com",
+  "ringly.io"
+ ],
+ "cited": [
+  {
+   "url": "https://www.salesforce.com/compare/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026: Competitors Compared | Salesforce",
+   "cited_text": "Several factors are driving businesses to reconsider Zendesk in 2026. Complexity is one of the most frequently cited challenges, with many teams repor..."
+  },
+  {
+   "url": "https://www.usepylon.com/blog/zendesk-competitors-2026",
+   "title": "Zendesk Competitors: Best 7 Alternatives Compared 2026 | Pylon",
+   "cited_text": "B2B teams are switching from Zendesk because of clunky automation workflows, limited native support for channels like Slack and Microsoft Teams, and o..."
+  },
+  {
+   "url": "https://kayako.com/tools/zendesk-alternatives/",
+   "title": "12 Best Zendesk Alternatives for 2026 (by Use Case) — Kayako",
+   "cited_text": "Versus Zendesk: Freshdesk delivers most of the Suite for less money and less configuration. It shares the same core model, so agents still touch most ..."
+  },
+  {
+   "url": "https://kayako.com/tools/zendesk-alternatives/",
+   "title": "12 Best Zendesk Alternatives for 2026 (by Use Case) — Kayako",
+   "cited_text": "Intercom pairs a polished support inbox with in-app messaging and the Fin AI agent. SaaS companies that guide users through onboarding inside the prod..."
+  },
+  {
+   "url": "https://kayako.com/tools/zendesk-alternatives/",
+   "title": "12 Best Zendesk Alternatives for 2026 (by Use Case) — Kayako",
+   "cited_text": "Cons: Seat fees plus per-resolution Fin fees stack quickly. Costs are hard to forecast at volume. "
+  },
+  {
+   "url": "https://kayako.com/tools/zendesk-alternatives/",
+   "title": "12 Best Zendesk Alternatives for 2026 (by Use Case) — Kayako",
+   "cited_text": "Versus Zendesk: Intercom feels modern where Zendesk feels administrative, and its AI is further ahead. However, the pricing model trades one cost prob..."
+  },
+  {
+   "url": "https://www.usepylon.com/blog/zendesk-competitors-2026",
+   "title": "Zendesk Competitors: Best 7 Alternatives Compared 2026 | Pylon",
+   "cited_text": "Zendesk competitors include Pylon, Intercom, Freshdesk, Front, Salesforce, Help Scout, and Zoho. "
+  },
+  {
+   "url": "https://www.salesforce.com/compare/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026: Competitors Compared | Salesforce",
+   "cited_text": "Agentforce for Service has emerged as one of the strongest alternatives to Zendesk for organizations that want a deeply integrated, AI‑driven service ..."
+  },
+  {
+   "url": "https://www.salesforce.com/compare/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026: Competitors Compared | Salesforce",
+   "cited_text": "Agentforce for Service goes further with autonomous AI agents that work directly with your business data. Agentforce is built on the Salesforce Custom..."
+  },
+  {
+   "url": "https://www.salesforce.com/compare/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026: Competitors Compared | Salesforce",
+   "cited_text": "Its AI agents aren't siloed chatbots — they access the same CRM data your sales, service, and support teams use. This deep integration gives them a fu..."
+  },
+  {
+   "url": "https://hiverhq.com/blog/zendesk-alternatives",
+   "title": "We Tested and Reviewed 15 Best Zendesk Alternatives (2026)",
+   "cited_text": "At Bynder, a Revenue Operations Manager put it plainly: “Zendesk never fit our team’s needs. We needed a system built for relationships, not requests...."
+  },
+  {
+   "url": "https://www.ringly.io/blog/zendesk-alternatives",
+   "title": "Zendesk Alternatives: 7 Best Help Desk Options Compared (2026)",
+   "cited_text": "Zendesk's own Suite starts at $55/agent/month (Suite Team) and $115 (Professional), with AI and QA as paid add-ons. Alternatives like Gorgias (from $1..."
+  }
+ ],
+ "cited_hosts": [
+  "salesforce.com",
+  "usepylon.com",
+  "kayako.com",
+  "kayako.com",
+  "kayako.com",
+  "kayako.com",
+  "usepylon.com",
+  "salesforce.com",
+  "salesforce.com",
+  "salesforce.com",
+  "hiverhq.com",
+  "ringly.io"
+ ],
+ "answer": "## Top Zendesk Alternatives\n\nZendesk remains a dominant customer support platform, but many teams look elsewhere due to common concerns. Several factors are driving businesses to reconsider Zendesk, with complexity being one of the most frequently cited challenges — many teams report that setup, customization, and optimization require significant technical expertise and extended implementation timelines. B2B teams are also switching from Zendesk because of clunky automation workflows, limited native support for channels like Slack and Microsoft Teams, and overly complex implementation.\n\nHere's a breakdown of popular alternatives depending on your needs:\n\n### For General Small-to-Mid-Sized Teams\n- **Freshdesk** – delivers most of the same functionality as Zendesk Suite for less money and less configuration, sharing the same core model where agents still handle most tickets.\n- **Help Scout** – Known for shared inbox simplicity, with pricing starting around $25/seat.\n- **Zoho Desk** – Often cited as a strong free/affordable option.\n\n### For SaaS/Product-Led Companies\n- **Intercom** – Pairs a polished support inbox with in-app messaging and the Fin AI agent, making it ideal for SaaS companies that guide users through onboarding inside the product. However, seat fees plus per-resolution Fin fees can stack quickly, making costs hard to forecast at volume. Intercom feels modern where Zendesk feels administrative, and its AI is further ahead, though the pricing model trades one cost problem for another.\n\n### For E-commerce\n- **Gorgias** – Popular for online stores, with pricing noted as starting around $10/month according to one source.\n- **Tidio** – Frequently recommended for Shopify integration.\n\n### For B2B Support Teams\n- Zendesk competitors in this space include Pylon, Intercom, Freshdesk, Front, Salesforce, Help Scout, and Zoho.\n\n### For Enterprise/CRM-Integrated Needs\n- **Salesforce (Agentforce for Service)** – Considered one of the strongest alternatives for organizations wanting a deeply integrated, AI-driven service platform, especially if already committed to Salesforce's ecosystem — it goes further than Zendesk with autonomous AI agents built on the Salesforce Customer 360 platform. Its AI agents aren't siloed chatbots — they access the same CRM data your sales, service, and support teams use, giving a full view of customer history.\n\n### For Collaborative/Shared Inboxes\n- **Missive** and **Hiver** – Good for teams that need email-based collaboration rather than a full ticketing system.\n- **Hiver** specifically: one customer noted \"Zendesk never fit our team's needs. We needed a system built for relationships, not requests,\" after switching to Hiver and automating 2,500 workflows while saving 198 hours a month.\n\n### Pricing Context\nFor comparison, Zendesk's own Suite starts at $55/agent/month (Suite Team) and $115 (Professional), with AI and QA as paid add-ons, while alternatives like Gorgias (from $10/month) and Help Scout (from $25/seat) cost less.\n\n### Other Notable Mentions\nAdditional tools worth exploring depending on use case: **Zoho Desk**, **HelpCrunch**, **Helpshift**, **Tidio**, **Desk365**, **TeamSupport**, **HappyFox**, **Vision Helpdesk**, **monday service**, and **Front**.\n\n**Recommendation approach:** The right choice depends on your team size, channels used, and budget for add-ons like AI and voice support. If you tell me more about your team size, industry (e.g., e-commerce, SaaS, B2B), and must-have features, I can help narrow down the best fit for you.",
+ "usage": {
+  "input": 14418,
+  "output": 1676,
+  "searches": 1,
+  "cost_usd": 0.0328
+ }
+}

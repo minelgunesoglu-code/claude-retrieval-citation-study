@@ -1,0 +1,117 @@
+{
+ "run": 3,
+ "qid": 32,
+ "intent": "comparison",
+ "query": "Shopify vs WooCommerce",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "Shopify vs WooCommerce 2026 comparison",
+  "Shopify pricing plans 2026"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.blackbeltcommerce.com/discover-shopifys-pricing-plans-comprehensive-breakdown-of-features-in-each-option/",
+   "title": "Shopify Pricing Plans 2026: Real Costs & Fees for Every Tier",
+   "page_age": "4 weeks ago"
+  },
+  {
+   "url": "https://sherocommerce.com/blogs/insights/shopify-pricing",
+   "title": "Shopify Pricing (2026): Plans, Fees & Real Costs",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://wearepresta.com/shopify-pricing-plans-2026/",
+   "title": "Shopify Pricing Plans 2026: Full Cost Breakdown – Presta",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://www.demandsage.com/shopify-pricing/",
+   "title": "Shopify Pricing (2026) – Plans, Fees & Cost Breakdown",
+   "page_age": "June 20, 2026"
+  },
+  {
+   "url": "https://arslanemre.com/blog/shopify-plus-pricing-2026-guide",
+   "title": "Shopify Pricing Plans 2026: Plus Fees & Hidden Costs",
+   "page_age": "April 17, 2026"
+  },
+  {
+   "url": "https://dropshippingchampions.com/blog/shopify-pricing",
+   "title": "Shopify Pricing Explained (2026): Plans, Fees & Real Costs",
+   "page_age": "May 31, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "blackbeltcommerce.com",
+  "sherocommerce.com",
+  "wearepresta.com",
+  "demandsage.com",
+  "arslanemre.com",
+  "dropshippingchampions.com"
+ ],
+ "cited": [
+  {
+   "url": "https://sherocommerce.com/blogs/insights/shopify-pricing",
+   "title": "Shopify Pricing (2026): Plans, Fees & Real Costs",
+   "cited_text": "Basic: $39/month: The entry-level plan for a full online store (best for solo entrepreneurs). Grow (formerly called &#x27;Shopify&#x27; plan in many g..."
+  },
+  {
+   "url": "https://sherocommerce.com/blogs/insights/shopify-pricing",
+   "title": "Shopify Pricing (2026): Plans, Fees & Real Costs",
+   "cited_text": "Grow (formerly called 'Shopify' plan in many guides): $105/month: Built for growing businesses and small teams that need stronger reporting and more o..."
+  },
+  {
+   "url": "https://dropshippingchampions.com/blog/shopify-pricing",
+   "title": "Shopify Pricing Explained (2026): Plans, Fees & Real Costs",
+   "cited_text": "There's also a $5/month Starter plan and a free trial to test everything first. "
+  },
+  {
+   "url": "https://sherocommerce.com/blogs/insights/shopify-pricing",
+   "title": "Shopify Pricing (2026): Plans, Fees & Real Costs",
+   "cited_text": "Shopify Plus: from $2,300+/month: Enterprise plan; listed as $2,300/month (3-year term) or $2,500/month (1-year term) for standard setups, with variab..."
+  },
+  {
+   "url": "https://wearepresta.com/shopify-pricing-plans-2026/",
+   "title": "Shopify Pricing Plans 2026: Full Cost Breakdown – Presta",
+   "cited_text": "First, annual billing cuts roughly 25 percent off Basic, Grow, and Advanced. "
+  },
+  {
+   "url": "https://www.demandsage.com/shopify-pricing/",
+   "title": "Shopify Pricing (2026) – Plans, Fees & Cost Breakdown",
+   "cited_text": "Priced at $39 per month, this Shopify plan also offers the Shopify POS Lite, inventory for 10 locations, and shipping discounts of up to 77% At 2%, th..."
+  },
+  {
+   "url": "https://sherocommerce.com/blogs/insights/shopify-pricing",
+   "title": "Shopify Pricing (2026): Plans, Fees & Real Costs",
+   "cited_text": "Shopify Basic costs you 75 cents more per $100 sale than Shopify Plus. Small per order difference but large at volume. "
+  },
+  {
+   "url": "https://wearepresta.com/shopify-pricing-plans-2026/",
+   "title": "Shopify Pricing Plans 2026: Full Cost Breakdown – Presta",
+   "cited_text": "Checkout extensibility, Shopify Functions, and native B2B price lists are Plus-only. If your growth plan depends on custom checkout logic or wholesale..."
+  },
+  {
+   "url": "https://wearepresta.com/shopify-pricing-plans-2026/",
+   "title": "Shopify Pricing Plans 2026: Full Cost Breakdown – Presta",
+   "cited_text": "If you want the short answer: most stores under roughly $10,000 in monthly revenue belong on Basic, growing stores with a small team belong on Grow, s..."
+  }
+ ],
+ "cited_hosts": [
+  "sherocommerce.com",
+  "sherocommerce.com",
+  "dropshippingchampions.com",
+  "sherocommerce.com",
+  "wearepresta.com",
+  "demandsage.com",
+  "sherocommerce.com",
+  "wearepresta.com",
+  "wearepresta.com"
+ ],
+ "answer": "Here's a breakdown of how Shopify and WooCommerce compare across the factors that matter most when choosing an ecommerce platform:\n\n## 1. Hosting & Setup\n\n**Shopify** is a fully hosted SaaS platform — everything (servers, security, backups, updates) is managed for you. You just sign up and start building.\n\n**WooCommerce** is a free WordPress plugin, meaning you need your own WordPress installation, hosting provider, SSL certificate, and you're responsible for updates, backups, and security yourself. This gives more control but requires more technical involvement.\n\n## 2. Pricing\n\nShopify's pricing has shifted in 2026. Basic is $39/month for solo entrepreneurs, Grow (formerly the \"Shopify\" plan) is $105/month for growing businesses, and Advanced is $399/month for scaling brands needing deeper reporting and automation. There's also a $5/month Starter plan for very light selling, and enterprise-level Shopify Plus starting around $2,300–$2,500/month for standard setups, with variable platform fees for higher-volume businesses. Annual billing cuts roughly 25 percent off Basic, Grow, and Advanced plans.\n\nWooCommerce itself is free, but real costs come from hosting (~$5–$30/month), a domain, a premium theme, and paid extensions (payment gateways, shipping, SEO tools, etc.) — which can add up to a similar or sometimes lower total cost than Shopify, depending on your needs.\n\n## 3. Transaction Fees\n\nShopify only waives transaction fees if you use Shopify Payments; otherwise it charges extra on top of your payment gateway's rate. The Basic plan has the highest percentage of third-party transaction fees at 2% if you don't use Shopify Payments, with online credit card rates at 2.9% + 30¢ USD. Notably, Shopify Basic costs 75 cents more per $100 sale than Shopify Plus — a small per-order difference but a large one at volume.\n\nWooCommerce doesn't charge its own transaction fees — you only pay whatever your chosen payment gateway (Stripe, PayPal, etc.) charges, which is often a competitive advantage for high-volume stores.\n\n## 4. Ease of Use\n\nShopify wins clearly here — intuitive drag-and-drop store builder, guided setup, and no coding needed for a functional store out of the box.\n\nWooCommerce has a steeper learning curve since it requires familiarity with WordPress, plugin management, and sometimes basic troubleshooting when plugins conflict.\n\n## 5. Customization & Flexibility\n\nWooCommerce is generally considered more flexible long-term because it's open-source — you can modify core code, choose any hosting environment, and tap into WordPress's massive plugin/theme ecosystem for virtually unlimited customization.\n\nShopify is more locked-down; deep customization (like custom checkout logic) is often gated behind higher tiers. Checkout extensibility, Shopify Functions, and native B2B price lists are Plus-only, so if your growth plan depends on custom checkout logic or wholesale, no amount of volume math keeps you on the Advanced plan.\n\n## 6. Apps & Extensions\n\nBoth have large ecosystems — Shopify's App Store and WooCommerce's WordPress plugin directory. Shopify's apps tend to be more polished and tightly integrated; WooCommerce's are more numerous and varied but quality/compatibility can be inconsistent.\n\n## 7. SEO & Content\n\nWooCommerce, riding on WordPress, is often favored for content-heavy sites and blogging-driven SEO strategies, since WordPress is the industry standard for content management.\n\nShopify's SEO has improved significantly and is solid out of the box, though it historically had some URL structure limitations compared to WordPress's flexibility.\n\n## 8. Scalability\n\nShopify scales smoothly since infrastructure is managed for you — from small stores to Shopify Plus for large enterprises. Stores where payment volume makes processing rates the biggest line item belong on Advanced, and Plus starts to pay for itself somewhere north of $1 million in annual sales.\n\nWooCommerce can scale too, but performance depends heavily on your hosting choice and how well the site is optimized — it requires more active management as traffic/sales grow.\n\n## 9. Support\n\nShopify offers 24/7 official support (chat, email, phone depending on plan).\n\nWooCommerce has no centralized official support — you rely on community forums, documentation, or your hosting/plugin providers.\n\n## Bottom Line\n\n- **Choose Shopify** if you want a fast, hassle-free setup, predictable costs, strong built-in support, and don't need deep customization.\n- **Choose WooCommerce** if you already use WordPress, want maximum control and customization, plan to blend heavy content/blogging with ecommerce, or want to avoid platform transaction fees.\n\nWould you like me to go deeper into any specific angle — like total cost of ownership, migration considerations, or which is better for a particular business type (dropshipping, subscriptions, digital products, etc.)?",
+ "usage": {
+  "input": 12124,
+  "output": 2113,
+  "searches": 1,
+  "cost_usd": 0.0327
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "run": 3,
+ "qid": 33,
+ "intent": "comparison",
+ "query": "Stripe vs PayPal for business",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_01ANcxggV8vMbENZtSA5c7Sy",
+ "searched": [
+  "Stripe vs PayPal for business 2026 fees comparison",
+  "Stripe vs PayPal business features pros cons"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.plutio.com/compare/stripe-vs-paypal",
+   "title": "Stripe vs PayPal: Features & Pricing Compared (2026)",
+   "page_age": "March 1, 2026"
+  },
+  {
+   "url": "https://www.outseta.com/posts/stripe-vs-paypal",
+   "title": "Stripe vs PayPal: Which Payment Platform to Use in 2026? | Outseta",
+   "page_age": "April 9, 2026"
+  },
+  {
+   "url": "https://tech-insider.org/stripe-vs-paypal-2026/",
+   "title": "Stripe vs PayPal 2026: 5.4x Currency Gap and $12K Fee Divide",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://navfuse.com/blog/articles/stripe-vs-paypal-fees-2026/",
+   "title": "Stripe vs PayPal Fees 2026: Which Payment Processor is Cheaper? | Navfuse",
+   "page_age": "March 18, 2026"
+  },
+  {
+   "url": "https://ecomcalctools.com/blog/stripe-vs-paypal/",
+   "title": "Stripe vs PayPal Fees 2026: Which Is Cheaper for Your Business? — EcomCalcTools Blog",
+   "page_age": "June 10, 2026"
+  },
+  {
+   "url": "https://www.feecalcpro.com/compare/stripe-vs-paypal/",
+   "title": "Stripe vs PayPal Fees 2026 — Full Comparison by Country",
+   "page_age": null
+  },
+  {
+   "url": "https://0xprocessing.com/blog/processing-fees-in-2026/",
+   "title": "Stripe vs PayPal vs Crypto Fees in 2026. - Blog 0xProcessing",
+   "page_age": "March 26, 2026"
+  },
+  {
+   "url": "https://transferfees.io/guides/stripe-vs-paypal-fees/",
+   "title": "Stripe vs PayPal Fees: Which Is Cheaper in 2026?",
+   "page_age": "June 4, 2026"
+  },
+  {
+   "url": "https://globalfeecalculator.com/blog/stripe-vs-paypal-fees/",
+   "title": "Stripe vs PayPal Fees 2026: Which Is Cheaper?",
+   "page_age": "March 21, 2026"
+  },
+  {
+   "url": "https://www.bluehost.com/blog/stripe-vs-paypal/",
+   "title": "Stripe vs PayPal: Choosing the Best Payment Processor",
+   "page_age": "March 28, 2025"
+  },
+  {
+   "url": "https://www.merchantmaverick.com/paypal-vs-stripe/",
+   "title": "Stripe VS PayPal Comparison | Merchant Maverick",
+   "page_age": "April 10, 2026"
+  },
+  {
+   "url": "https://zapier.com/blog/stripe-vs-paypal/",
+   "title": "Stripe vs. PayPal: Which is best? | Zapier",
+   "page_age": "July 18, 2025"
+  },
+  {
+   "url": "https://technologyadvice.com/blog/sales/stripe-vs-paypal/",
+   "title": "Stripe vs PayPal: Which Is Best for Your Business in 2026?",
+   "page_age": "February 5, 2026"
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/paypal-vs-stripe/",
+   "title": "PayPal vs. Stripe (Comparison) – Forbes Advisor",
+   "page_age": "October 1, 2025"
+  },
+  {
+   "url": "https://www.nerdwallet.com/business/software/learn/stripe-vs-paypal",
+   "title": "Stripe vs. PayPal: Which Is Right for Your Business in 2026?",
+   "page_age": null
+  },
+  {
+   "url": "https://www.g2.com/compare/paypal-vs-stripe-stripe-payments",
+   "title": "Introducing G2.ai, the future of software buying.Try now",
+   "page_age": null
+  },
+  {
+   "url": "https://wise.com/us/blog/stripe-vs-paypal",
+   "title": "Stripe vs PayPal: Top features, pricing (and more!) compared",
+   "page_age": null
+  }
+ ],
+ "retrieved_hosts": [
+  "plutio.com",
+  "outseta.com",
+  "tech-insider.org",
+  "navfuse.com",
+  "ecomcalctools.com",
+  "feecalcpro.com",
+  "0xprocessing.com",
+  "transferfees.io",
+  "globalfeecalculator.com",
+  "bluehost.com",
+  "merchantmaverick.com",
+  "zapier.com",
+  "technologyadvice.com",
+  "forbes.com",
+  "nerdwallet.com",
+  "g2.com",
+  "wise.com"
+ ],
+ "search_errors": [],
+ "cited": [
+  {
+   "url": "https://transferfees.io/guides/stripe-vs-paypal-fees/",
+   "title": "Stripe vs PayPal Fees: Which Is Cheaper in 2026?",
+   "cited_text": "If you take card payments online, Stripe is cheaper: 2.9% + $0.30 versus PayPal Checkout&#x27;s 3.49% + $0.49. "
+  },
+  {
+   "url": "https://transferfees.io/guides/stripe-vs-paypal-fees/",
+   "title": "Stripe vs PayPal Fees: Which Is Cheaper in 2026?",
+   "cited_text": "On a $100 sale that&#x27;s $3.20 with Stripe against $3.98 with PayPal — and the gap only widens as your volume grows.\n\n"
+  },
+  {
+   "url": "https://tech-insider.org/stripe-vs-paypal-2026/",
+   "title": "Stripe vs PayPal 2026: 5.4x Currency Gap and $12K Fee Divide",
+   "cited_text": "PayPal wins for in-person transactions at 2.29% + $0.09 versus Stripe’s 2.7% + $0.05.\n\n"
+  },
+  {
+   "url": "https://www.plutio.com/compare/stripe-vs-paypal",
+   "title": "Stripe vs PayPal: Features & Pricing Compared (2026)",
+   "cited_text": "High-volume businesses processing over $100,000 monthly can negotiate rates as low as 2.2% plus 30 cents. "
+  },
+  {
+   "url": "https://wise.com/us/blog/stripe-vs-paypal",
+   "title": "Stripe vs PayPal: Top features, pricing (and more!) compared",
+   "cited_text": "Stripe vs PayPal differences\n\nStripe vs PayPal: Top factors to compare\n\n\n\nWith PayPal, you can trade between 25 currencies, and the service is availab..."
+  },
+  {
+   "url": "https://globalfeecalculator.com/blog/stripe-vs-paypal-fees/",
+   "title": "Stripe vs PayPal Fees 2026: Which Is Cheaper?",
+   "cited_text": "When comparing Stripe vs PayPal fees for online businesses: Stripe generally has lower and more predictable processing costs for standard ecommerce tr..."
+  },
+  {
+   "url": "https://www.feecalcpro.com/compare/stripe-vs-paypal/",
+   "title": "Stripe vs PayPal Fees 2026 — Full Comparison by Country",
+   "cited_text": "Stripe wins for subscription billing. Stripe Billing offers native proration, dunning, trial management, and cancellation flows. PayPal subscriptions ..."
+  },
+  {
+   "url": "https://0xprocessing.com/blog/processing-fees-in-2026/",
+   "title": "Stripe vs PayPal vs Crypto Fees in 2026. - Blog 0xProcessing",
+   "cited_text": "Stripe Billing – for subscriptions, 0.7% of the total recurring payments is added. "
+  },
+  {
+   "url": "https://www.outseta.com/posts/stripe-vs-paypal",
+   "title": "Stripe vs PayPal: Which Payment Platform to Use in 2026? | Outseta",
+   "cited_text": "PayPal charges monthly fees for advanced recurring features. Legacy plans like Enhanced Recurring Payments cost $19.99/month, though basic subscriptio..."
+  },
+  {
+   "url": "https://technologyadvice.com/blog/sales/stripe-vs-paypal/",
+   "title": "Stripe vs PayPal: Which Is Best for Your Business in 2026?",
+   "cited_text": "... Stripe is a developer-first payment platform designed to support businesses as they scale. Its modular ecosystem includes products such as Stripe ..."
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/paypal-vs-stripe/",
+   "title": "PayPal vs. Stripe (Comparison) – Forbes Advisor",
+   "cited_text": "I believe Stripe’s biggest drawback is how difficult it is to set up.\n\n"
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/paypal-vs-stripe/",
+   "title": "PayPal vs. Stripe (Comparison) – Forbes Advisor",
+   "cited_text": "I believe Stripe’s biggest drawback is how difficult it is to set up. You need to have a good grasp of coding to use its features. "
+  },
+  {
+   "url": "https://technologyadvice.com/blog/sales/stripe-vs-paypal/",
+   "title": "Stripe vs PayPal: Which Is Best for Your Business in 2026?",
+   "cited_text": "... \n\nPayPal is one of the most recognizable payment brands in the world and is widely trusted by online consumers. For businesses, PayPal provides an..."
+  },
+  {
+   "url": "https://tech-insider.org/stripe-vs-paypal-2026/",
+   "title": "Stripe vs PayPal 2026: 5.4x Currency Gap and $12K Fee Divide",
+   "cited_text": "PayPal takes the opposite approach: consumer-first with a massive brand moat. With 439 million active accounts and operations in 200+ countries, PayPa..."
+  },
+  {
+   "url": "https://www.feecalcpro.com/compare/stripe-vs-paypal/",
+   "title": "Stripe vs PayPal Fees 2026 — Full Comparison by Country",
+   "cited_text": "... \n\nPayPal is better when buyer recognition matters — PayPal's one-click checkout can increase conversion rates significantly for B2C goods. "
+  },
+  {
+   "url": "https://www.feecalcpro.com/compare/stripe-vs-paypal/",
+   "title": "Stripe vs PayPal Fees 2026 — Full Comparison by Country",
+   "cited_text": "Which has better fraud protection — Stripe or PayPal?+ Stripe Radar uses machine learning trained on billions of transactions to block fraud. PayPal's..."
+  },
+  {
+   "url": "https://www.nerdwallet.com/business/software/learn/stripe-vs-paypal",
+   "title": "Stripe vs. PayPal: Which Is Right for Your Business in 2026?",
+   "cited_text": "PayPal is an ideal fit for brick-and-mortar businesses that need a full POS system setup. Stripe is better for online businesses that sell globally. "
+  },
+  {
+   "url": "https://www.nerdwallet.com/business/software/learn/stripe-vs-paypal",
+   "title": "Stripe vs. PayPal: Which Is Right for Your Business in 2026?",
+   "cited_text": "PayPal pros and cons at a glance\n\nPayPal\nPayPal PayPal\n4.9\nNerdWallet rating\nStarting At\n2.29% + 9¢\n\non PayPal's website\n\nPros\n\nMore hardware options ..."
+  },
+  {
+   "url": "https://0xprocessing.com/blog/processing-fees-in-2026/",
+   "title": "Stripe vs PayPal vs Crypto Fees in 2026. - Blog 0xProcessing",
+   "cited_text": "Having compared the fees charged by Stripe, PayPal and modern crypto gateways, we can give a clear answer: Stripe is ideal for SaaS and subscriptions ..."
+  },
+  {
+   "url": "https://www.feecalcpro.com/compare/stripe-vs-paypal/",
+   "title": "Stripe vs PayPal Fees 2026 — Full Comparison by Country",
+   "cited_text": "... \n\nPayPal is better when buyer recognition matters — PayPal's one-click checkout can increase conversion rates significantly for B2C goods. It's al..."
+  },
+  {
+   "url": "https://www.feecalcpro.com/compare/stripe-vs-paypal/",
+   "title": "Stripe vs PayPal Fees 2026 — Full Comparison by Country",
+   "cited_text": "Yes — and many successful e-commerce businesses do exactly this.\n\n"
+  }
+ ],
+ "cited_hosts": [
+  "transferfees.io",
+  "transferfees.io",
+  "tech-insider.org",
+  "plutio.com",
+  "wise.com",
+  "globalfeecalculator.com",
+  "feecalcpro.com",
+  "0xprocessing.com",
+  "outseta.com",
+  "technologyadvice.com",
+  "forbes.com",
+  "forbes.com",
+  "technologyadvice.com",
+  "tech-insider.org",
+  "feecalcpro.com",
+  "feecalcpro.com",
+  "nerdwallet.com",
+  "nerdwallet.com",
+  "0xprocessing.com",
+  "feecalcpro.com",
+  "feecalcpro.com"
+ ],
+ "answer": "Here's a practical breakdown of Stripe vs. PayPal for business use, based on current 2026 data:\n\n## Pricing (US Standard Rates)\n\nIf you take card payments online, Stripe is cheaper: 2.9% + $0.30 versus PayPal Checkout's 3.49% + $0.49. On a $100 sale that's $3.20 with Stripe against $3.98 with PayPal — and the gap only widens as your volume grows.\n\nHowever, the picture flips for in-person sales: PayPal wins for in-person transactions at 2.29% + $0.09 versus Stripe's 2.7% + $0.05.\n\nFor high-volume businesses, high-volume businesses processing over $100,000 monthly can negotiate rates as low as 2.2% plus 30 cents with Stripe.\n\n## International Sales\nThis is where the gap widens significantly. With PayPal, you can trade between 25 currencies, and the service is available in more than 200 countries. Stripe has fewer countries available, at 39, but it supports an impressive 135 currencies. Overall, Stripe generally has lower and more predictable processing costs for standard ecommerce transactions (especially with international sales) and subscription billing.\n\n## Subscriptions/Recurring Billing\nStripe wins for subscription billing. Stripe Billing offers native proration, dunning, trial management, and cancellation flows. PayPal subscriptions are more basic. If recurring revenue is core to your business, Stripe is the clear choice. Note that Stripe Billing adds 0.7% of the total recurring payments for subscriptions, while PayPal charges monthly fees for advanced recurring features — legacy plans like Enhanced Recurring Payments cost $19.99/month, though basic subscriptions are available for $0/month at the higher 3.49% transaction rate.\n\n## Developer Experience & Customization\nStripe is a developer-first payment platform designed to support businesses as they scale, with a modular ecosystem including products such as Stripe Payments, Billing, Connect, and Terminal, allowing businesses to build highly customized payment workflows across online, mobile, and in-person channels. On the flip side, Stripe's biggest drawback is how difficult it is to set up — you need to have a good grasp of coding to use its features.\n\nPayPal is much simpler out of the box: PayPal is one of the most recognizable payment brands in the world and is widely trusted by online consumers. For businesses, PayPal provides an easy way to accept payments online, in person, or through invoices, often with little to no technical setup.\n\n## Brand Trust & Conversion\nPayPal's biggest asset is consumer familiarity. PayPal takes a consumer-first approach with a massive brand moat — with 439 million active accounts and operations in 200+ countries, PayPal is the payment method that buyers already trust. Similarly, PayPal is better when buyer recognition matters — PayPal's one-click checkout can increase conversion rates significantly for B2C goods.\n\n## Fraud Protection\nStripe Radar uses machine learning trained on billions of transactions to block fraud, while PayPal's fraud protection is solid but less customisable — for high-risk categories or custom rules, Stripe Radar gives you more control.\n\n## In-Person/Retail\nPayPal is an ideal fit for brick-and-mortar businesses that need a full POS system setup, while Stripe is better for online businesses that sell globally. Specifically, PayPal offers more hardware options for brick-and-mortar businesses than Stripe, with low payment processing rates (2.29% plus 9 cents) for in-person transactions.\n\n## Bottom Line: Which Should You Choose?\n\n**Choose Stripe if you:**\n- Run an online/SaaS business, especially with international customers\n- Need custom checkout flows or have developers on staff\n- Rely heavily on subscriptions/recurring billing\n- Want granular fraud control\n\n**Choose PayPal if you:**\n- Run a brick-and-mortar or hybrid business needing POS hardware\n- Want minimal technical setup\n- Sell to consumers who value recognizable, trusted checkout (higher conversion)\n- Need person-to-person payment capabilities\n\nAs one analysis puts it: Stripe is ideal for SaaS and subscriptions with international customers, PayPal is best for ease of integration and user trust. Many businesses actually use both — Stripe for online sales and PayPal as an additional checkout option to capture PayPal-loyal customers, since PayPal's one-click checkout can increase conversion rates significantly for B2C goods, and many successful e-commerce businesses do exactly this (run both simultaneously).\n\nWould you like me to dig deeper into any specific aspect — like a particular industry use case, exact fee calculations for your expected volume, or how each handles disputes/chargebacks?",
+ "usage": {
+  "input": 22602,
+  "output": 2205,
+  "searches": 2,
+  "cost_usd": 0.0536
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "run": 3,
+ "qid": 48,
+ "intent": "alternatives",
+ "query": "Mailchimp alternatives",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best Mailchimp alternatives 2026",
+  "Mailchimp alternatives comparison pricing features"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.constantcontact.com/blog/mailchimp-alternatives/",
+   "title": "The 10 Best Mailchimp Alternatives in 2026",
+   "page_age": "August 3, 2026"
+  },
+  {
+   "url": "https://www.wpbeginner.com/showcase/best-mailchimp-alternatives/",
+   "title": "7 Best Mailchimp Alternatives of 2026 (Better Features + Free)",
+   "page_age": "July 15, 2026"
+  },
+  {
+   "url": "https://www.activecampaign.com/blog/best-mailchimp-alternatives",
+   "title": "The 9 Best Mailchimp Alternatives in 2026 | ActiveCampaign",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://zapier.com/blog/mailchimp-alternatives/",
+   "title": "The 10 best Mailchimp alternatives (free and paid) in 2026",
+   "page_age": "March 17, 2026"
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/best-mailchimp-alternatives",
+   "title": "10 Best Mailchimp Alternatives in 2026 (Tested & Priced)",
+   "page_age": "1 month ago"
+  },
+  {
+   "url": "https://www.emailvendorselection.com/mailchimp-alternatives/",
+   "title": "The 9 Best Mailchimp Alternatives in 2026",
+   "page_age": "July 14, 2026"
+  },
+  {
+   "url": "https://thecmo.com/tools/best-mailchimp-alternatives/",
+   "title": "10 Best Mailchimp Alternatives Reviewed In 2026",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://technologyadvice.com/blog/information-technology/mailchimp-alternatives/",
+   "title": "Best Mailchimp Alternatives for Email Marketing in 2026",
+   "page_age": "June 30, 2026"
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/best-mailchimp-alternatives",
+   "title": "10 Best Mailchimp Alternatives in 2026 (Tested & Priced)",
+   "page_age": "1 month ago"
+  },
+  {
+   "url": "https://www.constantcontact.com/blog/mailchimp-alternatives/",
+   "title": "The 10 Best Mailchimp Alternatives in 2026",
+   "page_age": "August 3, 2026"
+  },
+  {
+   "url": "https://www.wpbeginner.com/showcase/best-mailchimp-alternatives/",
+   "title": "7 Best Mailchimp Alternatives of 2026 (Better Features + Free)",
+   "page_age": "July 15, 2026"
+  },
+  {
+   "url": "https://www.emailtooltester.com/en/blog/mailchimp-alternatives/",
+   "title": "15 Mailchimp Alternatives (2026): Better & Cheaper Options for Small Businesses - EmailTooltester.com",
+   "page_age": "August 5, 2026"
+  },
+  {
+   "url": "https://www.emailvendorselection.com/mailchimp-alternatives/",
+   "title": "The 9 Best Mailchimp Alternatives in 2026",
+   "page_age": "July 14, 2026"
+  },
+  {
+   "url": "https://mailsoftly.com/blog/mailchimp-alternatives/",
+   "title": "Top 15 Mailchimp Alternatives for 2026 | Mailsoftly",
+   "page_age": "June 9, 2026"
+  },
+  {
+   "url": "https://www.mailerlite.com/blog/mailchimp-alternatives",
+   "title": "10 Mailchimp Alternatives: A Detailed 2026 Guide - MailerLite",
+   "page_age": "June 17, 2026"
+  },
+  {
+   "url": "https://technologyadvice.com/blog/information-technology/mailchimp-alternatives/",
+   "title": "Best Mailchimp Alternatives for Email Marketing in 2026",
+   "page_age": "June 30, 2026"
+  },
+  {
+   "url": "https://www.lead4pro.com/alternatives/mailchimp-alternatives.html",
+   "title": "10 Best Mailchimp Alternatives in 2026 (Free & Paid) | Lead4Pro",
+   "page_age": "April 11, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "constantcontact.com",
+  "wpbeginner.com",
+  "activecampaign.com",
+  "zapier.com",
+  "mailercloud.com",
+  "emailvendorselection.com",
+  "thecmo.com",
+  "technologyadvice.com",
+  "mailercloud.com",
+  "constantcontact.com",
+  "wpbeginner.com",
+  "emailtooltester.com",
+  "emailvendorselection.com",
+  "mailsoftly.com",
+  "mailerlite.com",
+  "technologyadvice.com",
+  "lead4pro.com"
+ ],
+ "cited": [
+  {
+   "url": "https://www.lead4pro.com/alternatives/mailchimp-alternatives.html",
+   "title": "10 Best Mailchimp Alternatives in 2026 (Free & Paid) | Lead4Pro",
+   "cited_text": "Mailchimp's 2019 pricing restructure and subsequent increases made it one of the more expensive email platforms for growing lists. At 50,000 contacts,..."
+  },
+  {
+   "url": "https://www.wpbeginner.com/showcase/best-mailchimp-alternatives/",
+   "title": "7 Best Mailchimp Alternatives of 2026 (Better Features + Free)",
+   "cited_text": "To make matter worse, their recent pricing changes are not user friendly because they’re now charging businesses for unsubscribed users in their accou..."
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/best-mailchimp-alternatives",
+   "title": "10 Best Mailchimp Alternatives in 2026 (Tested & Priced)",
+   "cited_text": "Automation locked behind premium tiers: Features like send-time optimization, comparative reporting, and advanced segmentation require Mailchimp’s Pre..."
+  },
+  {
+   "url": "https://www.emailvendorselection.com/mailchimp-alternatives/",
+   "title": "The 9 Best Mailchimp Alternatives in 2026",
+   "cited_text": "Brevo is another real MailChimp alternative, if you would be considering MailChimp, you should have a look at Brevo. It is much cheaper and has way mo..."
+  },
+  {
+   "url": "https://www.constantcontact.com/blog/mailchimp-alternatives/",
+   "title": "The 10 Best Mailchimp Alternatives in 2026",
+   "cited_text": "Paid plans start at $9/month and include 500 contacts, 5K emails per month, basic reporting, and email support. For more advanced features, you need t..."
+  },
+  {
+   "url": "https://www.constantcontact.com/blog/mailchimp-alternatives/",
+   "title": "The 10 Best Mailchimp Alternatives in 2026",
+   "cited_text": "MailerLite: A beginner-friendly email tool with easy automation and useful tools for creators and smaller brands.\n\n"
+  },
+  {
+   "url": "https://www.mailerlite.com/blog/mailchimp-alternatives",
+   "title": "10 Mailchimp Alternatives: A Detailed 2026 Guide - MailerLite",
+   "cited_text": "What's more, the free plan is available for up to 250 subscribers or 2,500 monthly emails, equaling the 250 free monthly emails offered by Mailchimp. "
+  },
+  {
+   "url": "https://www.constantcontact.com/blog/mailchimp-alternatives/",
+   "title": "The 10 Best Mailchimp Alternatives in 2026",
+   "cited_text": "It combines email, SMS, social media, automation, event management, and list-building tools into a single platform, though its automation features are..."
+  },
+  {
+   "url": "https://www.wpbeginner.com/showcase/best-mailchimp-alternatives/",
+   "title": "7 Best Mailchimp Alternatives of 2026 (Better Features + Free)",
+   "cited_text": "The best part about Constant Contact is their unmatched customer service with live chat support, phone support, email, community support, and a vast l..."
+  },
+  {
+   "url": "https://zapier.com/blog/mailchimp-alternatives/",
+   "title": "The 10 best Mailchimp alternatives (free and paid) in 2026",
+   "cited_text": "If Mailchimp feels limiting because you want deeper automation and smarter segmentation, ActiveCampaign is the most natural upgrade. "
+  },
+  {
+   "url": "https://zapier.com/blog/mailchimp-alternatives/",
+   "title": "The 10 best Mailchimp alternatives (free and paid) in 2026",
+   "cited_text": "Klaviyo is purpose-built for eCommerce, with segmentation and automation tied directly to shopping behavior. "
+  },
+  {
+   "url": "https://www.emailtooltester.com/en/blog/mailchimp-alternatives/",
+   "title": "15 Mailchimp Alternatives (2026): Better & Cheaper Options for Small Businesses - EmailTooltester.com",
+   "cited_text": "Prices (determined by number of contacts and number of emails) are roughly the same, but crucially, advanced ecommerce features are only available on ..."
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/best-mailchimp-alternatives",
+   "title": "10 Best Mailchimp Alternatives in 2026 (Tested & Priced)",
+   "cited_text": "Kit (formerly ConvertKit) has the largest free tier at 10,000 subscribers with unlimited emails, making it the best choice for creators building an au..."
+  },
+  {
+   "url": "https://www.emailtooltester.com/en/blog/mailchimp-alternatives/",
+   "title": "15 Mailchimp Alternatives (2026): Better & Cheaper Options for Small Businesses - EmailTooltester.com",
+   "cited_text": "Unlike Mailchimp, Beehiiv is specifically designed for bloggers and content creators and focuses on helping you build, grow, and monetize your content..."
+  },
+  {
+   "url": "https://www.activecampaign.com/blog/best-mailchimp-alternatives",
+   "title": "The 9 Best Mailchimp Alternatives in 2026 | ActiveCampaign",
+   "cited_text": "Better value for small teams with growing lists: Moosend’s pricing is one of its biggest advantages, with a low-cost entry point ($7/month) and billin..."
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/best-mailchimp-alternatives",
+   "title": "10 Best Mailchimp Alternatives in 2026 (Tested & Priced)",
+   "cited_text": "Sender is the strongest free plan for small businesses — 2,500 subscribers and 15,000 emails/month with full automation included.\n\n\n\n"
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/best-mailchimp-alternatives",
+   "title": "10 Best Mailchimp Alternatives in 2026 (Tested & Priced)",
+   "cited_text": "Deliverability concerns: Several independent tests have shown Mailchimp’s deliverability hovering around 86–90%, below tools like Mailercloud (99.4%) ..."
+  },
+  {
+   "url": "https://www.constantcontact.com/blog/mailchimp-alternatives/",
+   "title": "The 10 Best Mailchimp Alternatives in 2026",
+   "cited_text": "Some brands switch because of pricing, others need better automation, stronger ecommerce functionality, simpler workflows, or more flexibility as they..."
+  }
+ ],
+ "cited_hosts": [
+  "lead4pro.com",
+  "wpbeginner.com",
+  "mailercloud.com",
+  "emailvendorselection.com",
+  "constantcontact.com",
+  "constantcontact.com",
+  "mailerlite.com",
+  "constantcontact.com",
+  "wpbeginner.com",
+  "zapier.com",
+  "zapier.com",
+  "emailtooltester.com",
+  "mailercloud.com",
+  "emailtooltester.com",
+  "activecampaign.com",
+  "mailercloud.com",
+  "mailercloud.com",
+  "constantcontact.com"
+ ],
+ "answer": "Here's a rundown of the top Mailchimp alternatives in 2026, based on what different businesses tend to need:\n\n## Why people look for alternatives\nMailchimp's 2019 pricing restructure and subsequent increases made it one of the more expensive email platforms for growing lists, with Mailchimp Standard costing $350/month at 50,000 contacts—double or triple what competitors charge for equivalent features. Additionally, recent pricing changes charge businesses for unsubscribed users in their account, and automation features like send-time optimization and advanced segmentation are locked behind Mailchimp's Premium plan at $350+/month, while most alternatives include these on mid-tier plans at a fraction of the cost.\n\n## Top All-Around Alternatives\n\n**Brevo** – A real MailChimp alternative that's much cheaper and has way more functionality. Paid plans start at $9/month and include 500 contacts, 5K emails per month, basic reporting, and email support, with the free plan offering 300 emails/day and multi-channel automation limited to 2,000 contacts.\n\n**MailerLite** – A beginner-friendly email tool with easy automation and useful tools for creators and smaller brands. The free plan is available for up to 250 subscribers or 2,500 monthly emails.\n\n**Constant Contact** – Combines email, SMS, social media, automation, event management, and list-building tools into a single platform, though its automation features are less advanced than some competitors. It's known for unmatched customer service with live chat support, phone support, email, and community support.\n\n**ActiveCampaign** – If Mailchimp feels limiting because you want deeper automation and smarter segmentation, ActiveCampaign is the most natural upgrade.\n\n## By Use Case\n\n**For E-commerce:**\n- **Klaviyo** – Purpose-built for eCommerce, with segmentation and automation tied directly to shopping behavior.\n- **Omnisend** – Prices are roughly the same as Mailchimp, but crucially, advanced ecommerce features are only available on Mailchimp's higher tiers, whereas they are available on all the Omnisend tiers.\n\n**For Creators/Bloggers:**\n- **Kit (formerly ConvertKit)** – Has the largest free tier at 10,000 subscribers with unlimited emails, making it the best choice for creators building an audience.\n- **Beehiiv** – Specifically designed for bloggers and content creators, focusing on helping you build, grow, and monetize your content, with features like podcasts, webinars, digital products, and subscriptions that Mailchimp doesn't offer.\n\n**Budget-Friendly Options:**\n- **Moosend** – Pricing is one of its biggest advantages, with a low-cost entry point ($7/month) and billing based on unique active subscribers rather than total stored contacts.\n- **Sender** – The strongest free plan for small businesses — 2,500 subscribers and 15,000 emails/month with full automation included.\n\n**For Full CRM Integration:**\n- **HubSpot** – Best if you want marketing bundled with a complete CRM system (though pricier).\n\n## Key Deliverability Note\nIf sending performance matters, it's worth noting that several independent tests have shown Mailchimp's deliverability hovering around 86–90%, below tools like MailerLite (95.2%) that invest heavily in sender reputation infrastructure.\n\n## Bottom Line\nThere's no universal \"best\" pick — some brands switch because of pricing, others need better automation, stronger ecommerce functionality, simpler workflows, or more flexibility as they grow. Your best move is to identify your primary pain point (cost, automation depth, ecommerce needs, or creator tools) and test the 2-3 platforms that best match it, since most offer free trials or free tiers to evaluate before switching.",
+ "usage": {
+  "input": 21343,
+  "output": 1740,
+  "searches": 2,
+  "cost_usd": 0.05
+ }
+}

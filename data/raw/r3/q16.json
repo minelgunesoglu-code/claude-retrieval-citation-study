@@ -1,0 +1,207 @@
+{
+ "run": 3,
+ "qid": 16,
+ "intent": "recommendation",
+ "query": "best e-signature software",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best e-signature software 2026",
+  "best electronic signature software comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://yousign.com/blog/best-e-signature-software-business-2025",
+   "title": "Best E-signature Software for Your Business in 2026",
+   "page_age": "March 13, 2026"
+  },
+  {
+   "url": "https://boldsign.com/best-esignature-software/",
+   "title": "Best eSignature Software 2026 | Unlimited Envelopes | Top 5",
+   "page_age": "July 10, 2026"
+  },
+  {
+   "url": "https://www.getaccept.com/blog/best-electronic-signature-software",
+   "title": "8 best electronic signature software in 2026 (Tested & Compared)",
+   "page_age": "April 10, 2026"
+  },
+  {
+   "url": "https://thedigitalprojectmanager.com/tools/best-e-signature-software/",
+   "title": "10 Best E-signature Software Reviewed For 2026",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://www.techradar.com/best/best-esign-software-solutions",
+   "title": "Best eSign software solution of 2026 | TechRadar",
+   "page_age": "February 27, 2026"
+  },
+  {
+   "url": "https://www.proposify.com/blog/best-e-signature-software",
+   "title": "10 Best E-Signature Software for Sales Teams in 2026",
+   "page_age": "March 20, 2026"
+  },
+  {
+   "url": "https://wesignature.com/blog/best-electronic-signature-software-2026/",
+   "title": "Best Electronic Signature Software in 2026",
+   "page_age": "March 5, 2026"
+  },
+  {
+   "url": "https://www.signwell.com/resources/best-electronic-signature-software/",
+   "title": "16 Best Electronic Signature Software in 2026",
+   "page_age": "1 month ago"
+  },
+  {
+   "url": "https://www.pandadoc.com/blog/best-electronic-signature-software/",
+   "title": "Best electronic signature software in 2026: tested and compared | PandaDoc",
+   "page_age": "July 2, 2026"
+  },
+  {
+   "url": "https://www.getaccept.com/blog/best-electronic-signature-software",
+   "title": "8 best electronic signature software in 2026 (Tested & Compared)",
+   "page_age": "April 10, 2026"
+  },
+  {
+   "url": "https://thedigitalprojectmanager.com/tools/best-e-signature-software/",
+   "title": "10 Best E-signature Software Reviewed For 2026",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://www.tomsguide.com/buying-guide/best-e-signature-software",
+   "title": "Best e-signature software | Tom's Guide",
+   "page_age": "March 23, 2026"
+  },
+  {
+   "url": "https://www.techradar.com/best/best-esign-software-solutions",
+   "title": "Best eSign software solution of 2026 | TechRadar",
+   "page_age": "February 27, 2026"
+  },
+  {
+   "url": "https://www.g2.com/categories/e-signature",
+   "title": "Best E-Signature Software: User Reviews from September 2026",
+   "page_age": "June 3, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "yousign.com",
+  "boldsign.com",
+  "getaccept.com",
+  "thedigitalprojectmanager.com",
+  "techradar.com",
+  "proposify.com",
+  "wesignature.com",
+  "signwell.com",
+  "pandadoc.com",
+  "getaccept.com",
+  "thedigitalprojectmanager.com",
+  "tomsguide.com",
+  "techradar.com",
+  "g2.com"
+ ],
+ "cited": [
+  {
+   "url": "https://www.techradar.com/best/best-esign-software-solutions",
+   "title": "Best eSign software solution of 2026 | TechRadar",
+   "cited_text": "Adobe Acrobat Sign is our pick for best electronic signature software for most people and general users. Built into Acrobat, the company’s stellar PDF..."
+  },
+  {
+   "url": "https://www.tomsguide.com/buying-guide/best-e-signature-software",
+   "title": "Best e-signature software | Tom's Guide",
+   "cited_text": "After extensive testing, Adobe Acrobat Sign came out on top. It excels in functionality, offering a powerful yet intuitive platform suitable for indiv..."
+  },
+  {
+   "url": "https://www.pandadoc.com/blog/best-electronic-signature-software/",
+   "title": "Best electronic signature software in 2026: tested and compared | PandaDoc",
+   "cited_text": "Docusign is an industry-leading e-signature platform focused on security, reliability, and compliance. This platform is a great fit for businesses acr..."
+  },
+  {
+   "url": "https://www.getaccept.com/blog/best-electronic-signature-software",
+   "title": "8 best electronic signature software in 2026 (Tested & Compared)",
+   "cited_text": "GetAccept is ideal for sales teams that need engagement tracking, while DocuSign excels at enterprise compliance, and Dropbox Sign is great for simple..."
+  },
+  {
+   "url": "https://www.signwell.com/resources/best-electronic-signature-software/",
+   "title": "16 Best Electronic Signature Software in 2026",
+   "cited_text": "Our Verdict: SignWell is the best overall electronic signature software for SMBs and mid-market teams that want legally binding eSignatures without en..."
+  },
+  {
+   "url": "https://www.pandadoc.com/blog/best-electronic-signature-software/",
+   "title": "Best electronic signature software in 2026: tested and compared | PandaDoc",
+   "cited_text": "Best value for teams: signNow and Xodo Sign offer strong core e-signing features and compliance at the lowest price points in this comparison without ..."
+  },
+  {
+   "url": "https://www.pandadoc.com/blog/best-electronic-signature-software/",
+   "title": "Best electronic signature software in 2026: tested and compared | PandaDoc",
+   "cited_text": "signNow is great for cost-conscious teams needing pure e-signing without Docusign’s envelope limits. "
+  },
+  {
+   "url": "https://boldsign.com/best-esignature-software/",
+   "title": "Best eSignature Software 2026 | Unlimited Envelopes | Top 5",
+   "cited_text": "BoldSign is an excellent choice, offering affordable plans with robust features such as custom branding, unlimited envelopes, unlimited templates, and..."
+  },
+  {
+   "url": "https://www.pandadoc.com/blog/best-electronic-signature-software/",
+   "title": "Best electronic signature software in 2026: tested and compared | PandaDoc",
+   "cited_text": "PandaDoc (5 docs/month), Dropbox Sign, and Xodo Sign (both 3 docs/month) give you the most functional free tiers. "
+  },
+  {
+   "url": "https://www.pandadoc.com/blog/best-electronic-signature-software/",
+   "title": "Best electronic signature software in 2026: tested and compared | PandaDoc",
+   "cited_text": "Docusign’s free account is effectively a trial. "
+  },
+  {
+   "url": "https://www.g2.com/categories/e-signature",
+   "title": "Best E-Signature Software: User Reviews from September 2026",
+   "cited_text": "DocuSeal: A free, open-source e-signature tool that reviewers rate among the highest in the category for ease of setup and everyday signing. "
+  },
+  {
+   "url": "https://www.pandadoc.com/blog/best-electronic-signature-software/",
+   "title": "Best electronic signature software in 2026: tested and compared | PandaDoc",
+   "cited_text": "... PandaDoc is the best alternative for teams needing document creation alongside signing. "
+  },
+  {
+   "url": "https://www.getaccept.com/blog/best-electronic-signature-software",
+   "title": "8 best electronic signature software in 2026 (Tested & Compared)",
+   "cited_text": "GetAccept is ideal for sales teams that need engagement tracking, while DocuSign excels at enterprise compliance, and Dropbox Sign is great for simple..."
+  },
+  {
+   "url": "https://www.tomsguide.com/buying-guide/best-e-signature-software",
+   "title": "Best e-signature software | Tom's Guide",
+   "cited_text": "For individual users, we recommend going with an app like eSignatures.io or Dropbox Sign, both of which offer great plans for personal use. "
+  },
+  {
+   "url": "https://yousign.com/blog/best-e-signature-software-business-2025",
+   "title": "Best E-signature Software for Your Business in 2026",
+   "cited_text": "Choosing the right e-signature software requires evaluating integrations with existing tools, regulatory compliance, scalability, user experience, and..."
+  },
+  {
+   "url": "https://www.pandadoc.com/blog/best-electronic-signature-software/",
+   "title": "Best electronic signature software in 2026: tested and compared | PandaDoc",
+   "cited_text": "Yes. In the US under the ESIGN Act and UETA, and in the EU under eIDAS, electronic signature software is legally binding. Most platforms create court-..."
+  }
+ ],
+ "cited_hosts": [
+  "techradar.com",
+  "tomsguide.com",
+  "pandadoc.com",
+  "getaccept.com",
+  "signwell.com",
+  "pandadoc.com",
+  "pandadoc.com",
+  "boldsign.com",
+  "pandadoc.com",
+  "pandadoc.com",
+  "g2.com",
+  "pandadoc.com",
+  "getaccept.com",
+  "tomsguide.com",
+  "yousign.com",
+  "pandadoc.com"
+ ],
+ "answer": "## Best E-Signature Software (2026)\n\nThere's no single \"best\" tool—it depends on your business size, budget, and workflow needs. Here's how top reviewers rank the leading options:\n\n### Top Picks by Category\n\n**Best Overall / Most Popular**\n- **Adobe Acrobat Sign** — TechRadar and Tom's Guide both name this their top pick. Adobe Acrobat Sign is the pick for best electronic signature software for most people and general users, built into Acrobat and available on subscription for personal and commercial use. After extensive testing, Adobe Acrobat Sign came out on top, excelling in functionality with a powerful yet intuitive platform suitable for individual users and large enterprises alike.\n\n**Best for Enterprise/Compliance**\n- **DocuSign** — Docusign is an industry-leading e-signature platform focused on security, reliability, and compliance, making it a great fit for businesses across various sectors, especially those operating in highly regulated environments. DocuSign excels at enterprise compliance.\n\n**Best for SMBs / Affordability**\n- **SignWell** — SignWell is considered the best overall electronic signature software for SMBs and mid-market teams that want legally binding eSignatures without enterprise-level complexity or pricing, standing out for its intuitive interface, transparent plans, and strong automation and API capabilities.\n- **signNow** — signNow and Xodo Sign offer strong core e-signing features and compliance at the lowest price points without sacrificing compliance, and signNow is great for cost-conscious teams needing pure e-signing without Docusign's envelope limits.\n- **BoldSign** — offers affordable plans with robust features such as custom branding, unlimited envelopes, unlimited templates, and support for 1 sender all for just $15/month.\n\n**Best Free Options**\nPandaDoc (5 docs/month), Dropbox Sign, and Xodo Sign (both 3 docs/month) give you the most functional free tiers, while Docusign's free account is effectively a trial. **DocuSeal** is also notable as a free, open-source e-signature tool that reviewers rate among the highest in the category for ease of setup and everyday signing.\n\n**Best for Sales Teams / Proposals**\n- **PandaDoc** — the best alternative for teams needing document creation alongside signing.\n- **GetAccept** — ideal for sales teams that need engagement tracking.\n\n**Best for Individuals**\nFor individual users, eSignatures.io or Dropbox Sign both offer great plans for personal use.\n\n### How to Choose\nKey factors to weigh according to reviewers: evaluating integrations with existing tools, regulatory compliance, scalability, user experience, and total cost of ownership. Also confirm legal validity for your region — in the US under the ESIGN Act and UETA, and in the EU under eIDAS, electronic signature software is legally binding, with most platforms creating court-admissible audit trails.\n\n**Quick recommendation:** If you want an all-around safe choice, go with **Adobe Acrobat Sign** or **DocuSign**. If you're a small business watching costs, **SignWell**, **signNow**, or **BoldSign** are excellent value picks. If you need proposal/sales workflow integration, **PandaDoc** or **GetAccept** are strong choices.",
+ "usage": {
+  "input": 18340,
+  "output": 1580,
+  "searches": 2,
+  "cost_usd": 0.0462
+ }
+}

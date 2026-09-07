@@ -1,0 +1,159 @@
+{
+ "run": 3,
+ "qid": 23,
+ "intent": "recommendation",
+ "query": "best applicant tracking system for small companies",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best applicant tracking system for small businesses 2026",
+  "top ATS software small companies pricing comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://gusto.com/resources/guides/best-ats-software",
+   "title": "8 Best ATS Software for Small Business in 2026",
+   "page_age": null
+  },
+  {
+   "url": "https://www.uschamber.com/co/run/human-resources/best-small-business-applicant-tracking-systems",
+   "title": "4 Best Applicant Tracking Systems for Small Businesses | CO- by US Chamber of Commerce",
+   "page_age": "April 10, 2026"
+  },
+  {
+   "url": "https://peoplemanagingpeople.com/tools/best-applicant-tracking-system-for-small-business/",
+   "title": "10 Best ATS For Small Businesses In 2026",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://theundercoverrecruiter.com/best-applicant-tracking-systems-ats-in-2026-compared-ranked/",
+   "title": "Best Applicant Tracking Systems (ATS) in 2026: Compared & Ranked",
+   "page_age": "July 15, 2026"
+  },
+  {
+   "url": "https://jugglehire.com/blog/ats/ats-software-guide",
+   "title": "15 Best ATS Software in 2026: Tested, Compared & Ranked (From $79/mo) - JuggleHire App",
+   "page_age": "July 22, 2026"
+  },
+  {
+   "url": "https://www.selectsoftwarereviews.com/buyer-guide/applicant-tracking-systems",
+   "title": "25 Best Applicant Tracking Systems (ATS): Full Comparison 2026",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://jugglehire.com/blog/ats/best-applicant-tracking-systems-for-small-businesses",
+   "title": "7 Best ATS for Small Businesses in 2026 — Affordable & Easy to Set Up - JuggleHire App",
+   "page_age": "July 22, 2026"
+  },
+  {
+   "url": "https://www.leonar.app/blog/best-ats-recruitment/",
+   "title": "12 Best Applicant Tracking Systems (ATS) 2026 | Leonar",
+   "page_age": "1 week ago"
+  }
+ ],
+ "retrieved_hosts": [
+  "gusto.com",
+  "uschamber.com",
+  "peoplemanagingpeople.com",
+  "theundercoverrecruiter.com",
+  "jugglehire.com",
+  "selectsoftwarereviews.com",
+  "jugglehire.com",
+  "leonar.app"
+ ],
+ "cited": [
+  {
+   "url": "https://www.uschamber.com/co/run/human-resources/best-small-business-applicant-tracking-systems",
+   "title": "4 Best Applicant Tracking Systems for Small Businesses | CO- by US Chamber of Commerce",
+   "cited_text": "BambooHR is a complete HR platform. Pricing starts at $10 per employee per month for companies with more than 25 employees, or $250 monthly for small ..."
+  },
+  {
+   "url": "https://gusto.com/resources/guides/best-ats-software",
+   "title": "8 Best ATS Software for Small Business in 2026",
+   "cited_text": "Gusto is the top pick for small businesses that want hiring, onboarding, and payroll in one platform starting at $80 per month + $12 per person per mo..."
+  },
+  {
+   "url": "https://gusto.com/resources/guides/best-ats-software",
+   "title": "8 Best ATS Software for Small Business in 2026",
+   "cited_text": "Gusto is a top choice as the best ATS software for small businesses that want to combine hiring, onboarding, payroll, and compliance in one user-frien..."
+  },
+  {
+   "url": "https://theundercoverrecruiter.com/best-applicant-tracking-systems-ats-in-2026-compared-ranked/",
+   "title": "Best Applicant Tracking Systems (ATS) in 2026: Compared & Ranked",
+   "cited_text": "Affordable entry point: Starting from $39 per month, it is among the most accessible ATS options on the market. Core functionality: Job posting, resum..."
+  },
+  {
+   "url": "https://jugglehire.com/blog/ats/ats-software-guide",
+   "title": "15 Best ATS Software in 2026: Tested, Compared & Ranked (From $79/mo) - JuggleHire App",
+   "cited_text": "JuggleHire is built specifically for small businesses and startups upgrading from spreadsheets or Google Forms. It's the simplest ATS on the market, w..."
+  },
+  {
+   "url": "https://www.uschamber.com/co/run/human-resources/best-small-business-applicant-tracking-systems",
+   "title": "4 Best Applicant Tracking Systems for Small Businesses | CO- by US Chamber of Commerce",
+   "cited_text": "100Hires is recruitment software for small and medium-sized businesses. Pricing starts at $99 monthly or $49 with annual billing. It is highly customi..."
+  },
+  {
+   "url": "https://www.uschamber.com/co/run/human-resources/best-small-business-applicant-tracking-systems",
+   "title": "4 Best Applicant Tracking Systems for Small Businesses | CO- by US Chamber of Commerce",
+   "cited_text": "However, only one user can access tools on the base plan, while some alternatives support unlimited team members. "
+  },
+  {
+   "url": "https://jugglehire.com/blog/ats/ats-software-guide",
+   "title": "15 Best ATS Software in 2026: Tested, Compared & Ranked (From $79/mo) - JuggleHire App",
+   "cited_text": "Workable balances ease of use with more advanced features, making it ideal for companies outgrowing basic tools but not ready for enterprise platforms..."
+  },
+  {
+   "url": "https://peoplemanagingpeople.com/tools/best-applicant-tracking-system-for-small-business/",
+   "title": "10 Best ATS For Small Businesses In 2026",
+   "cited_text": "Workable is a recruitment software platform designed to improve the hiring process for businesses of all sizes. "
+  },
+  {
+   "url": "https://peoplemanagingpeople.com/tools/best-applicant-tracking-system-for-small-business/",
+   "title": "10 Best ATS For Small Businesses In 2026",
+   "cited_text": "Workable allows users to post job listings to hundreds of job boards and social media platforms with just a few clicks, which is useful for small busi..."
+  },
+  {
+   "url": "https://www.selectsoftwarereviews.com/buyer-guide/applicant-tracking-systems",
+   "title": "25 Best Applicant Tracking Systems (ATS): Full Comparison 2026",
+   "cited_text": "Workable is better suited for larger companies due to its price and extensive features. "
+  },
+  {
+   "url": "https://www.selectsoftwarereviews.com/buyer-guide/applicant-tracking-systems",
+   "title": "25 Best Applicant Tracking Systems (ATS): Full Comparison 2026",
+   "cited_text": "Smaller agencies may find it cost-ineffective and may not need all the features. "
+  },
+  {
+   "url": "https://peoplemanagingpeople.com/tools/best-applicant-tracking-system-for-small-business/",
+   "title": "10 Best ATS For Small Businesses In 2026",
+   "cited_text": "The system also includes integrations with LinkedIn, Gmail, Outlook, Mailchimp and other platforms. Access to their API and Zapier integration are ava..."
+  },
+  {
+   "url": "https://jugglehire.com/blog/ats/ats-software-guide",
+   "title": "15 Best ATS Software in 2026: Tested, Compared & Ranked (From $79/mo) - JuggleHire App",
+   "cited_text": "Most ATS offer free trials (typically 14 days). "
+  }
+ ],
+ "cited_hosts": [
+  "uschamber.com",
+  "gusto.com",
+  "gusto.com",
+  "theundercoverrecruiter.com",
+  "jugglehire.com",
+  "uschamber.com",
+  "uschamber.com",
+  "jugglehire.com",
+  "peoplemanagingpeople.com",
+  "peoplemanagingpeople.com",
+  "selectsoftwarereviews.com",
+  "selectsoftwarereviews.com",
+  "peoplemanagingpeople.com",
+  "jugglehire.com"
+ ],
+ "answer": "Based on current reviews and comparisons, here are the top applicant tracking systems (ATS) for small companies in 2026, depending on your specific needs:\n\n## Best Overall Picks\n\n**BambooHR** – A complete HR platform where BambooHR is a complete HR platform, with pricing starting at $10 per employee per month for companies with more than 25 employees, or $250 monthly for small businesses with 25 or fewer employees. Great if you want ATS bundled with broader HR tools.\n\n**Gusto** – Ideal for small businesses wanting hiring, onboarding, and payroll combined. Gusto is the top pick for small businesses that want hiring, onboarding, and payroll in one platform starting at $80 per month + $12 per person per month (includes ATS + onboarding). It's a top choice for small businesses that want to combine hiring, onboarding, payroll, and compliance in one user-friendly platform, and while its ATS isn't as robust as standalone systems, it's included in the Plus plan—making it cost-effective for teams that want integrated hiring without juggling multiple tools.\n\n## Best Budget/Simple Options\n\n**JazzHR** – One of the most affordable dedicated ATS tools. Starting from $39 per month, it is among the most accessible ATS options on the market, with core functionality like job posting, resume management, pipeline tracking, interview scheduling, and basic reporting covering the needs of most small businesses, and quick setup with teams live within days.\n\n**JuggleHire** – Built specifically for very small teams. It's built specifically for small businesses and startups upgrading from spreadsheets or Google Forms, marketed as the simplest ATS on the market with a learning curve of about 10 minutes, aimed at businesses (1-50 employees) making their first 1-25 hires per year who want simplicity over feature bloat.\n\n**100Hires** – Another budget-friendly, customizable option. It is recruitment software for small and medium-sized businesses with pricing starting at $99 monthly or $49 with annual billing, and it's highly customizable, allowing small business owners to personalize hiring workflows, including pipeline stages and interview scorecards. Note: only one user can access tools on the base plan, while some alternatives support unlimited team members.\n\n## Best for Growing/Scaling Teams\n\n**Workable** – A good step up when you outgrow basic tools. Workable balances ease of use with more advanced features, making it ideal for companies outgrowing basic tools but not ready for enterprise platforms. It's designed to improve the hiring process for businesses of all sizes, allowing users to post job listings to hundreds of job boards and social media platforms with just a few clicks — useful for small businesses with limited time for manual effort. However, Workable is better suited for larger companies due to its price and extensive features, and smaller agencies may find it cost-ineffective and may not need all the features.\n\n**Manatal** – Affordable per-user pricing with strong integrations. The system includes integrations with LinkedIn, Gmail, Outlook, Mailchimp, and other platforms, plus API and Zapier access for customized configurations, with pricing starting at $15 USD/user/month.\n\n## Quick Recommendation Summary\n\n- **Simplest/cheapest for tiny teams (1-25 employees):** JuggleHire or JazzHR\n- **Want ATS + payroll/HR in one:** Gusto or BambooHR\n- **Growing fast and need more sourcing/automation:** Workable\n- **Best integrations for the price:** Manatal\n\nSince pricing and features shift frequently, it's worth taking advantage of free trials (most ATS offer free trials, typically 14 days) to test the interface with your actual hiring workflow before committing.",
+ "usage": {
+  "input": 13416,
+  "output": 1669,
+  "searches": 1,
+  "cost_usd": 0.0318
+ }
+}

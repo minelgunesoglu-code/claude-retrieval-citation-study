@@ -1,0 +1,231 @@
+{
+ "run": 2,
+ "qid": 24,
+ "intent": "recommendation",
+ "query": "best live chat software for websites",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best live chat software for websites 2026",
+  "top live chat software comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.capterra.com/live-chat-software/",
+   "title": "Best Live Chat Software 2026 | Capterra",
+   "page_age": "July 22, 2026"
+  },
+  {
+   "url": "https://www.crazyegg.com/blog/live-chat-software-solutions/",
+   "title": "Top 10 Best Live Chat Software in 2026",
+   "page_age": "August 6, 2026"
+  },
+  {
+   "url": "https://www.brevo.com/blog/best-live-chat-software-comparison/",
+   "title": "The 12 Best Live Chat Software Compared (2026) Free and Affordable",
+   "page_age": "January 13, 2026"
+  },
+  {
+   "url": "https://www.tooltester.com/en/best-livechat-software/",
+   "title": "Best Live Chat Software for Business 2026: Our 19 Favorite Tools",
+   "page_age": "February 3, 2026"
+  },
+  {
+   "url": "https://thecxlead.com/tools/best-live-chat-software-for-websites/",
+   "title": "10 Best Live Chat Software For Websites In 2026",
+   "page_age": "1 month ago"
+  },
+  {
+   "url": "https://www.bolddesk.com/blogs/best-live-chat-software",
+   "title": "14 Best Live Chat Software for Businesses in 2026 | BoldDesk",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.temok.com/blog/best-live-chat-software",
+   "title": "Best Live Chat Software: 10 Powerful Tools For Customer Support",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://www.livechat.com/comparison/",
+   "title": "Live Chat Comparison: Compare the Best Live Chat Software in 2026 | LiveChat.com",
+   "page_age": null
+  },
+  {
+   "url": "https://www.proprofschat.com/blog/best-live-chat-software/",
+   "title": "10 Live Chat Software to Improve Customer Support (2026)",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://www.brevo.com/blog/best-live-chat-software-comparison/",
+   "title": "The 12 Best Live Chat Software Compared (2026) Free and Affordable",
+   "page_age": "January 13, 2026"
+  },
+  {
+   "url": "https://kayako.com/blog/best-live-chat-software/",
+   "title": "Best Live Chat Software in 2026: 9 Tools Reviewed (Features, Pros, Cons & Pricing)",
+   "page_age": "July 14, 2026"
+  },
+  {
+   "url": "https://www.bolddesk.com/blogs/best-live-chat-software",
+   "title": "14 Best Live Chat Software for Businesses in 2026 | BoldDesk",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.g2.com/categories/live-chat",
+   "title": "Best Live Chat Software: User Reviews from September 2026",
+   "page_age": "June 3, 2026"
+  },
+  {
+   "url": "https://hiverhq.com/blog/best-live-chat-software",
+   "title": "10 Best Live Chat Software Ranked by Features (2026)",
+   "page_age": "April 28, 2026"
+  },
+  {
+   "url": "https://www.ringly.io/blog/top-11-live-chat-apps-for-instant-customer-support-2025-comparison",
+   "title": "Best Live Chat App: 11 Top Tools for Customer Support (2026)",
+   "page_age": "June 15, 2026"
+  },
+  {
+   "url": "https://www.tooltester.com/en/best-livechat-software/",
+   "title": "Best Live Chat Software for Business 2026: Our 19 Favorite Tools",
+   "page_age": "February 3, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "capterra.com",
+  "crazyegg.com",
+  "brevo.com",
+  "tooltester.com",
+  "thecxlead.com",
+  "bolddesk.com",
+  "temok.com",
+  "livechat.com",
+  "proprofschat.com",
+  "brevo.com",
+  "kayako.com",
+  "bolddesk.com",
+  "g2.com",
+  "hiverhq.com",
+  "ringly.io",
+  "tooltester.com"
+ ],
+ "cited": [
+  {
+   "url": "https://www.temok.com/blog/best-live-chat-software",
+   "title": "Best Live Chat Software: 10 Powerful Tools For Customer Support",
+   "cited_text": "The best live chat software in 2026 is LiveChat for general customer service, Tidio for AI chatbot automation on a modest budget, HubSpot Live Chat fo..."
+  },
+  {
+   "url": "https://www.livechat.com/comparison/",
+   "title": "Live Chat Comparison: Compare the Best Live Chat Software in 2026 | LiveChat.com",
+   "cited_text": "LiveChat offers a free 14-day trial with no credit card required. \n\nDuring the trial, you get access to our Team plan, which includes all the tools yo..."
+  },
+  {
+   "url": "https://www.capterra.com/live-chat-software/",
+   "title": "Best Live Chat Software 2026 | Capterra",
+   "cited_text": "Tidio&#x27;s live chat software integrates multiple channels into one. Use it for social media, your website or store, even do video calls. "
+  },
+  {
+   "url": "https://thecxlead.com/tools/best-live-chat-software-for-websites/",
+   "title": "10 Best Live Chat Software For Websites In 2026",
+   "cited_text": "Why I Picked Tidio: The platform&#x27;s standout feature, the Lyro AI Chatbot, can resolve customer inquiries autonomously and in multiple languages.\n..."
+  },
+  {
+   "url": "https://www.ringly.io/blog/top-11-live-chat-apps-for-instant-customer-support-2025-comparison",
+   "title": "Best Live Chat App: 11 Top Tools for Customer Support (2026)",
+   "cited_text": "Crisp has a genuine free plan and per-workspace pricing, Intercom starts at $29/seat with its Fin AI agent, and Zendesk bundles chat into its $55/agen..."
+  },
+  {
+   "url": "https://www.ringly.io/blog/top-11-live-chat-apps-for-instant-customer-support-2025-comparison",
+   "title": "Best Live Chat App: 11 Top Tools for Customer Support (2026)",
+   "cited_text": "If you are a larger business, I would recommend Zendesk. "
+  },
+  {
+   "url": "https://hiverhq.com/blog/best-live-chat-software",
+   "title": "10 Best Live Chat Software Ranked by Features (2026)",
+   "cited_text": "Intercom is the right call for product-led SaaS. "
+  },
+  {
+   "url": "https://www.ringly.io/blog/top-11-live-chat-apps-for-instant-customer-support-2025-comparison",
+   "title": "Best Live Chat App: 11 Top Tools for Customer Support (2026)",
+   "cited_text": "Crisp has a genuine free plan and per-workspace pricing, Intercom starts at $29/seat with its Fin AI agent, and Zendesk bundles chat into its $55/agen..."
+  },
+  {
+   "url": "https://thecxlead.com/tools/best-live-chat-software-for-websites/",
+   "title": "10 Best Live Chat Software For Websites In 2026",
+   "cited_text": "Comm100 is an AI-powered live chat software platform that offers robust capabilities for enhancing website customer support. "
+  },
+  {
+   "url": "https://thecxlead.com/tools/best-live-chat-software-for-websites/",
+   "title": "10 Best Live Chat Software For Websites In 2026",
+   "cited_text": "With omnichannel support and AI integration, Comm100 addresses the need for efficient, personalized service, helping businesses manage customer inquir..."
+  },
+  {
+   "url": "https://www.tooltester.com/en/best-livechat-software/",
+   "title": "Best Live Chat Software for Business 2026: Our 19 Favorite Tools",
+   "cited_text": "JivoChat is a fully international live chat software and almost 300,000 websites use it currently. Their whole appearance is very modern, with a clean..."
+  },
+  {
+   "url": "https://www.tooltester.com/en/best-livechat-software/",
+   "title": "Best Live Chat Software for Business 2026: Our 19 Favorite Tools",
+   "cited_text": "JivoChat also works well if you have a multilingual site – the chat widget can be offered in up to 25 languages, and there’s even a way to enable auto..."
+  },
+  {
+   "url": "https://www.ringly.io/blog/top-11-live-chat-apps-for-instant-customer-support-2025-comparison",
+   "title": "Best Live Chat App: 11 Top Tools for Customer Support (2026)",
+   "cited_text": "Crisp has a genuine free plan and per-workspace pricing, Intercom starts at $29/seat with its Fin AI agent, and Zendesk bundles chat into its $55/agen..."
+  },
+  {
+   "url": "https://www.brevo.com/blog/best-live-chat-software-comparison/",
+   "title": "The 12 Best Live Chat Software Compared (2026) Free and Affordable",
+   "cited_text": "Olark is a live chat software with a friendly appeal. It provides team management tools like shared canned responses and chat distribution to help sma..."
+  },
+  {
+   "url": "https://hiverhq.com/blog/best-live-chat-software",
+   "title": "10 Best Live Chat Software Ranked by Features (2026)",
+   "cited_text": "Gorgias is purpose-built for ecommerce. "
+  },
+  {
+   "url": "https://hiverhq.com/blog/best-live-chat-software",
+   "title": "10 Best Live Chat Software Ranked by Features (2026)",
+   "cited_text": "If you want live chat, AI, and email support in one place without paying separately for each capability, Hiver is worth a close look. AI Agents and Co..."
+  },
+  {
+   "url": "https://www.livechat.com/comparison/",
+   "title": "Live Chat Comparison: Compare the Best Live Chat Software in 2026 | LiveChat.com",
+   "cited_text": "Essential live chat features include real‑time support, canned responses for fast replies, chat routing to connect customers with the right agent, and..."
+  },
+  {
+   "url": "https://www.tooltester.com/en/best-livechat-software/",
+   "title": "Best Live Chat Software for Business 2026: Our 19 Favorite Tools",
+   "cited_text": "The best live chat software apps usually let you try out their platform before you commit to buying. This is great news, as there’s no better way to f..."
+  }
+ ],
+ "cited_hosts": [
+  "temok.com",
+  "livechat.com",
+  "capterra.com",
+  "thecxlead.com",
+  "ringly.io",
+  "ringly.io",
+  "hiverhq.com",
+  "ringly.io",
+  "thecxlead.com",
+  "thecxlead.com",
+  "tooltester.com",
+  "tooltester.com",
+  "ringly.io",
+  "brevo.com",
+  "hiverhq.com",
+  "hiverhq.com",
+  "livechat.com",
+  "tooltester.com"
+ ],
+ "answer": "## Best Live Chat Software for Websites (2026)\n\nBased on multiple current comparisons, here are the top options depending on your needs:\n\n### Top Overall Picks\n\n**LiveChat** — The best live chat software in 2026 is LiveChat for general customer service, Tidio for AI chatbot automation on a modest budget, HubSpot Live Chat for free CRM-native chat, Intercom for SaaS teams, and Zendesk for enterprise-scale assistance. LiveChat also offers a free 14-day trial with no credit card required, giving access to the Team plan, which includes chat widget customization, automation, and chat routing.\n\n**Tidio** — Great for small teams and budget-conscious businesses. Tidio's live chat software integrates multiple channels into one, including social media, your website or store, and even video calls. Its standout feature is the Lyro AI Chatbot, which can resolve customer inquiries autonomously and in multiple languages.\n\n**Zendesk** — Best for enterprise-scale support. Zendesk bundles chat into its $55/agent Suite, and is recommended as the choice for larger businesses.\n\n**Intercom** — Ideal for SaaS/product-led companies. Intercom is the right call for product-led SaaS, though note that Intercom starts at $29/seat with its Fin AI agent.\n\n### Other Strong Contenders\n\n- **Comm100** — An AI-powered live chat platform with robust capabilities for enhancing website customer support, offering omnichannel support and AI integration to help businesses manage customer inquiries across channels.\n\n- **JivoChat** — A fully international live chat software used by almost 300,000 websites, with a modern, clean and easy-to-navigate chat console. It also works well for multilingual sites, offering the chat widget in up to 25 languages with automatic translation options.\n\n- **Crisp** — Budget-friendly option: Crisp has a genuine free plan and per-workspace pricing.\n\n- **Olark** — Good for small teams: A live chat software with a friendly appeal that provides team management tools like shared canned responses and chat distribution to help small teams manage the customer support load.\n\n- **Gorgias** — Purpose-built for ecommerce.\n\n- **Hiver** — Good if you want live chat, AI, and email support in one place without paying separately for each capability — AI Agents and Copilot are included in paid plans, setup is fast, and there's a free plan to test it first.\n\n### How to Choose\nWhen comparing options, focus on: real-time support, canned responses for fast replies, chat routing, a built-in knowledge base, AI features, customer insights, ticket management, file sharing, chat ratings, and mobile chat apps for agents.\n\n**Quick recommendation guide:**\n- **Solo/small business, budget-friendly** → Tidio or Crisp\n- **General customer service** → LiveChat or Olark\n- **SaaS/tech company** → Intercom\n- **Ecommerce** → Gorgias or Chatra\n- **Enterprise** → Zendesk or Comm100\n- **All-in-one (chat + email + AI)** → Hiver\n\nMost platforms offer free trials, so it's worth testing the platform before committing, since there's no better way to figure out whether a live chat tool is really right for you.",
+ "usage": {
+  "input": 19849,
+  "output": 1604,
+  "searches": 2,
+  "cost_usd": 0.0479
+ }
+}

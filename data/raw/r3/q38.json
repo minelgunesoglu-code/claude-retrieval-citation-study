@@ -1,0 +1,20 @@
+{
+ "run": 3,
+ "qid": 38,
+ "intent": "how-to",
+ "query": "how to pick an email marketing platform",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [],
+ "retrieved": [],
+ "retrieved_hosts": [],
+ "cited": [],
+ "cited_hosts": [],
+ "answer": "Choosing the right email marketing platform depends on your specific business needs, but here's a practical framework to guide your decision:\n\n## 1. Define Your Core Needs First\n\n- **List size & growth stage**: Are you a solo creator with 500 subscribers or a company with 50,000+? Pricing tiers scale dramatically.\n- **Primary use case**: Newsletters, e-commerce promotions, transactional emails, or complex automated funnels?\n- **Technical comfort level**: Do you need drag-and-drop simplicity or are you comfortable with HTML/CSS customization?\n\n## 2. Key Features to Compare\n\n**Essential features:**\n- Email design/template editor (drag-and-drop vs. code-based)\n- List segmentation and tagging\n- Automation/workflow builder (welcome series, abandoned cart, etc.)\n- A/B testing capabilities\n- Analytics and reporting depth\n\n**Integration requirements:**\n- Does it connect natively with your CRM, e-commerce platform (Shopify, WooCommerce), or website builder?\n- API availability if you need custom connections\n- Zapier/Make compatibility for indirect integrations\n\n## 3. Deliverability Matters More Than Features\n\nA platform with beautiful templates is useless if your emails land in spam. Look for:\n- Sender reputation management tools\n- SPF/DKIM/DMARC setup support\n- Dedicated IP options (for larger senders)\n- Published deliverability rates or third-party audits\n\n## 4. Pricing Structure\n\n- **Subscriber-based pricing**: Most common; costs rise as your list grows (even with inactive contacts on some platforms)\n- **Send-based pricing**: Better if you have a large list but send infrequently\n- **Free tier limitations**: Check what's actually usable vs. a stripped-down trial\n\n## 5. Common Platform Categories\n\n- **Beginner-friendly/all-in-one**: Mailchimp, Constant Contact — good for simple needs\n- **E-commerce focused**: Klaviyo, Omnisend — deep Shopify/product integrations\n- **Advanced automation/CRM-adjacent**: ActiveCampaign, HubSpot — complex behavioral triggers\n- **Developer-friendly/transactional**: SendGrid, Postmark — API-first, great for app notifications\n- **Budget-conscious with strong features**: MailerLite, Brevo (formerly Sendinblue)\n\n## 6. Test Before Committing\n\n- Use free trials to send actual test campaigns to yourself\n- Check how templates render on mobile vs. desktop\n- Evaluate customer support responsiveness (chat vs. email-only vs. phone)\n- Look for contract flexibility — avoid long-term lock-in until you're confident\n\n## 7. Red Flags to Watch For\n\n- Difficult data export processes (vendor lock-in tactics)\n- Hidden fees for features like automation or advanced segmentation\n- Poor documentation or sparse knowledge base\n- Recent negative reviews about deliverability issues\n\n**Quick recommendation path**: If you're just starting out, pick something with a generous free tier (Mailchimp, Brevo) to learn the ropes. If you're e-commerce-focused, prioritize Klaviyo or Omnisend for their native store integrations. If you need sophisticated automation and have some budget, ActiveCampaign or HubSpot offer more powerful workflow logic.\n\nWould you like me to help narrow this down based on your specific use case, budget, or list size?",
+ "usage": {
+  "input": 2811,
+  "output": 1301,
+  "searches": 0,
+  "cost_usd": 0.0093
+ }
+}

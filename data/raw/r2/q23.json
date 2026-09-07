@@ -1,0 +1,136 @@
+{
+ "run": 2,
+ "qid": 23,
+ "intent": "recommendation",
+ "query": "best applicant tracking system for small companies",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best applicant tracking system for small companies 2026",
+  "top ATS small business affordable",
+  "best applicant tracking system for small companies 2026"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.sparkhire.com/guides/the-best-applicant-tracking-system-for-small-business/",
+   "title": "The Best Applicant Tracking System for Small Business in 2026 | Spark Hire",
+   "page_age": "4 weeks ago"
+  },
+  {
+   "url": "https://www.mokahr.io/articles/en/the-best-applicant-tracking-system-for-small-business",
+   "title": "Ultimate Guide – The Best Applicant Tracking System for Small Business of 2026",
+   "page_age": null
+  },
+  {
+   "url": "https://peoplemanagingpeople.com/tools/best-applicant-tracking-systems/",
+   "title": "10 Best Applicant Tracking Systems (ATS) of 2026 - People Managing People",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://www.selectsoftwarereviews.com/buyer-guide/best-applicant-tracking-system-for-small-business",
+   "title": "17 Best Applicant Tracking Systems for Small Businesses (2026)",
+   "page_age": "July 2, 2026"
+  },
+  {
+   "url": "https://jugglehire.com/blog/ats/best-applicant-tracking-systems-for-small-businesses",
+   "title": "7 Best ATS for Small Businesses in 2026 — Affordable & Easy to Set Up - JuggleHire App",
+   "page_age": "July 22, 2026"
+  },
+  {
+   "url": "https://www.leonar.app/blog/best-ats-recruitment/",
+   "title": "12 Best Applicant Tracking Systems (ATS) 2026 | Leonar",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://juicebox.ai/blog/applicant-tracking-system-for-small-business",
+   "title": "back to blog",
+   "page_age": null
+  }
+ ],
+ "retrieved_hosts": [
+  "sparkhire.com",
+  "mokahr.io",
+  "peoplemanagingpeople.com",
+  "selectsoftwarereviews.com",
+  "jugglehire.com",
+  "leonar.app",
+  "juicebox.ai"
+ ],
+ "cited": [
+  {
+   "url": "https://www.sparkhire.com/guides/the-best-applicant-tracking-system-for-small-business/",
+   "title": "The Best Applicant Tracking System for Small Business in 2026 | Spark Hire",
+   "cited_text": "Spark Hire is the best overall applicant tracking system for small businesses in 2026, designed for lean teams that require structured hiring without ..."
+  },
+  {
+   "url": "https://www.sparkhire.com/guides/the-best-applicant-tracking-system-for-small-business/",
+   "title": "The Best Applicant Tracking System for Small Business in 2026 | Spark Hire",
+   "cited_text": "The Best Applicant Tracking System Software in 2026, The Applicant Tracking System Health Check, The Best Applicant Tracking System for Startups in 20..."
+  },
+  {
+   "url": "https://www.sparkhire.com/guides/the-best-applicant-tracking-system-for-small-business/",
+   "title": "The Best Applicant Tracking System for Small Business in 2026 | Spark Hire",
+   "cited_text": "It manages job postings, candidate pipelines, hiring manager collaboration, structured evaluations, and offer letters in a single system, and it’s rat..."
+  },
+  {
+   "url": "https://www.sparkhire.com/guides/the-best-applicant-tracking-system-for-small-business/",
+   "title": "The Best Applicant Tracking System for Small Business in 2026 | Spark Hire",
+   "cited_text": "Teamtailor is the strongest pick if employer branding and candidate experience are the priority, and Breezy HR is the lowest-cost entry point for a co..."
+  },
+  {
+   "url": "https://www.leonar.app/blog/best-ats-recruitment/",
+   "title": "12 Best Applicant Tracking Systems (ATS) 2026 | Leonar",
+   "cited_text": "BambooHR is primarily an HRIS (Human Resource Information System) with a built-in ATS module. If you need a single platform for both HR management and..."
+  },
+  {
+   "url": "https://www.leonar.app/blog/best-ats-recruitment/",
+   "title": "12 Best Applicant Tracking Systems (ATS) 2026 | Leonar",
+   "cited_text": "... Pricing: Per the BambooHR pricing page (checked August 31, 2026), the Core plan starts at $10 per employee per month and the Pro plan at $17 (the ..."
+  },
+  {
+   "url": "https://www.leonar.app/blog/best-ats-recruitment/",
+   "title": "12 Best Applicant Tracking Systems (ATS) 2026 | Leonar",
+   "cited_text": "Manatal is an AI-native ATS that delivers surprisingly powerful features at a fraction of the price of competitors.\n\n"
+  },
+  {
+   "url": "https://peoplemanagingpeople.com/tools/best-applicant-tracking-systems/",
+   "title": "10 Best Applicant Tracking Systems (ATS) of 2026 - People Managing People",
+   "cited_text": "Factorial is an all-in-one HR software platform that delivers applicant tracking, recruitment pipeline automation, onboarding, and integrated HR manag..."
+  },
+  {
+   "url": "https://peoplemanagingpeople.com/tools/best-applicant-tracking-systems/",
+   "title": "10 Best Applicant Tracking Systems (ATS) of 2026 - People Managing People",
+   "cited_text": "HR teams at small to midsize companies looking for unified hiring, automation, and core people management in one platform. "
+  },
+  {
+   "url": "https://www.selectsoftwarereviews.com/buyer-guide/best-applicant-tracking-system-for-small-business",
+   "title": "17 Best Applicant Tracking Systems for Small Businesses (2026)",
+   "cited_text": "Based on our research and experience, the best ATS platforms for small businesses tend to excel in resume parsing, job posting, pipeline management/us..."
+  },
+  {
+   "url": "https://www.selectsoftwarereviews.com/buyer-guide/best-applicant-tracking-system-for-small-business",
+   "title": "17 Best Applicant Tracking Systems for Small Businesses (2026)",
+   "cited_text": "Resume Parsing: The ability to reliably parse resumes and provide meaningful analytics is a core feature of any ATS, but for small businesses, it’s es..."
+  }
+ ],
+ "cited_hosts": [
+  "sparkhire.com",
+  "sparkhire.com",
+  "sparkhire.com",
+  "sparkhire.com",
+  "leonar.app",
+  "leonar.app",
+  "leonar.app",
+  "peoplemanagingpeople.com",
+  "peoplemanagingpeople.com",
+  "selectsoftwarereviews.com",
+  "selectsoftwarereviews.com"
+ ],
+ "answer": "Based on current reviews, there's no single \"best\" ATS for every small company—the right pick depends on your team size, budget, and priorities. Here's a breakdown of the top contenders for 2026:\n\n## Top Overall Picks\n\n**Breezy HR** – Frequently cited as the best low-cost entry point for a company running its first structured hiring process, with easy setup and solid core ATS features.\n\n**Spark Hire** – One review names it the best overall applicant tracking system for small businesses in 2026, designed for lean teams that require structured hiring without the overhead of enterprise solutions. It's built specifically for organizations with 50 to 500 employees, the range most small businesses grow into within their first few years of structured hiring, and manages job postings, candidate pipelines, hiring manager collaboration, structured evaluations, and offer letters in a single system, and it's rated 4.7/5 on G2 from over 700 reviews.\n\n**Workable** – Consistently appears across multiple \"best of\" lists as a strong mid-market option, especially praised for AI-powered screening at a reasonable price point.\n\n**JazzHR** – Popular for small teams wanting transparent, predictable pricing without hidden enterprise fees.\n\n## Specialized Picks by Use Case\n\n- **Best for employer branding:** Teamtailor is the strongest pick if employer branding and candidate experience are the priority\n- **Best if you want HR + hiring combined:** BambooHR — primarily an HRIS with a built-in ATS module, hard to beat for small and mid-sized businesses if you need a single platform for both HR management and recruitment. Pricing runs starting at $10 per employee per month for Core, $17 for Pro ($25 for Elite), though companies with 25 or fewer employees pay a flat monthly minimum starting at $250/month instead.\n- **Best budget AI-native option:** Manatal — described as an AI-native ATS that delivers surprisingly powerful features at a fraction of the price of competitors\n- **Best all-in-one HR + recruiting suite:** Factorial — an all-in-one HR software platform that delivers applicant tracking, recruitment pipeline automation, onboarding, and integrated HR management tools for hiring teams, well suited for HR teams at small to midsize companies looking for unified hiring, automation, and core people management in one platform\n\n## What to Look For\n\nWhen evaluating options, focus on: resume parsing, job posting, pipeline management/user experience, and integration capacity — these are the areas where small-business-focused ATS platforms tend to differentiate themselves. Resume parsing matters especially because it's a core feature that's especially critical for small businesses due to their often modest human resources, since a small business can't afford a bad hire but also can't spend countless hours going through hundreds of resumes.\n\n**My practical recommendation:** If you're hiring your very first employees and want something dead-simple and cheap, start with **Breezy HR**. If you're a growing small business (20–100 employees) that wants a more robust, scalable system, **Spark Hire** or **Workable** are strong choices. If you'd rather have HR and hiring in one tool, look at **BambooHR** or **Factorial**.\n\nWould you like me to narrow this down based on your team size, budget, or specific must-have features (e.g., job board integrations, AI screening, or free-plan availability)?",
+ "usage": {
+  "input": 15220,
+  "output": 1577,
+  "searches": 1,
+  "cost_usd": 0.0331
+ }
+}

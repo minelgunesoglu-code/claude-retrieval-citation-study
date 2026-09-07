@@ -1,0 +1,20 @@
+{
+ "run": 2,
+ "qid": 8,
+ "intent": "how-to",
+ "query": "how to choose a CRM",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [],
+ "retrieved": [],
+ "retrieved_hosts": [],
+ "cited": [],
+ "cited_hosts": [],
+ "answer": "# Choosing a CRM: Key Factors to Consider\n\nSelecting the right Customer Relationship Management (CRM) system is a significant decision that affects sales, marketing, and customer service operations. Here's a structured approach to making the right choice:\n\n## 1. Define Your Business Needs First\n\nBefore looking at any software, identify:\n- **What problems you're trying to solve** (disorganized contacts, lost leads, poor follow-up, lack of reporting, etc.)\n- **Which teams will use it** (sales, marketing, support, or all three)\n- **Your sales process** — map out your current pipeline stages\n- **Must-have vs. nice-to-have features**\n\n## 2. Consider Your Company Size & Growth Stage\n\n- **Solopreneurs/small teams**: Look for simple, affordable tools (e.g., HubSpot Free, Zoho CRM, Pipedrive)\n- **Growing mid-size businesses**: Need more automation, customization, and integrations (e.g., HubSpot, Salesforce Essentials, Freshsales)\n- **Enterprise**: Require robust scalability, advanced security, and deep customization (e.g., Salesforce, Microsoft Dynamics 365, SAP)\n\n## 3. Key Features to Evaluate\n\n| Feature | Why It Matters |\n|---|---|\n| **Contact & lead management** | Core function — how well it organizes and tracks people |\n| **Sales pipeline visualization** | Helps track deals through stages |\n| **Automation** | Saves time on repetitive tasks (follow-ups, data entry) |\n| **Reporting & analytics** | Insight into performance and forecasting |\n| **Email integration** | Syncs with Gmail/Outlook for seamless communication |\n| **Mobile access** | Important for field sales teams |\n| **Customization** | Ability to adapt fields, workflows, and dashboards to your process |\n| **Third-party integrations** | Connects with tools you already use (marketing, accounting, support) |\n\n## 4. Usability & Adoption\n\n- **Ease of use**: A powerful CRM is useless if your team won't adopt it. Prioritize intuitive interfaces.\n- **Onboarding & training**: Check what resources the vendor provides.\n- **Customer support**: Look at support channels, response times, and available documentation.\n\n## 5. Pricing Structure\n\n- Understand **per-user vs. flat pricing** models\n- Watch for **hidden costs** (add-ons, premium support, extra storage, advanced automation tiers)\n- Consider **free trials or freemium plans** to test before committing\n- Factor in **implementation and migration costs**, especially for larger systems\n\n## 6. Scalability\n\nChoose a CRM that can grow with you — check if it offers:\n- Higher-tier plans with more advanced features\n- Ability to add users without major disruption\n- API access for custom integrations as needs evolve\n\n## 7. Security & Compliance\n\n- Data encryption and backup protocols\n- Compliance with regulations relevant to your industry (GDPR, HIPAA, etc.)\n- User permission controls\n\n## 8. Test Before You Commit\n\n- **Request demos** from 2-3 shortlisted vendors\n- **Run a pilot** with a small team before full rollout\n- **Check reviews** on sites like G2, Capterra, or TrustRadius for real user feedback\n- **Ask about data migration** support from your current system (spreadsheets, another CRM, etc.)\n\n## Popular CRM Options by Use Case\n\n- **All-around/small-medium business**: HubSpot, Zoho CRM\n- **Sales-focused/simple pipeline**: Pipedrive, Close\n- **Enterprise/complex needs**: Salesforce, Microsoft Dynamics 365\n- **Marketing-heavy**: HubSpot, ActiveCampaign\n- **Real estate/niche industries**: Industry-specific CRMs (e.g., Follow Up Boss, kvCORE)\n\n---\n\nWould you like me to help you narrow down options based on your specific industry, team size, or budget? I can also look up current pricing or feature comparisons for specific CRMs if that would help.",
+ "usage": {
+  "input": 2808,
+  "output": 1373,
+  "searches": 0,
+  "cost_usd": 0.0097
+ }
+}

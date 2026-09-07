@@ -1,0 +1,201 @@
+{
+ "run": 2,
+ "qid": 11,
+ "intent": "alternatives",
+ "query": "cheaper alternatives to HubSpot",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "cheaper alternatives to HubSpot 2026",
+  "best affordable HubSpot alternatives pricing comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.emailvendorselection.com/hubspot-alternatives/",
+   "title": "13 Best HubSpot Alternatives and Competitors Reviewed in 2026",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.emailtooltester.com/en/blog/hubspot-alternatives/",
+   "title": "15 HubSpot Alternatives That Won’t Break the Bank in 2026",
+   "page_age": "5 days ago"
+  },
+  {
+   "url": "https://blog.ahsuite.com/hubspot-alternatives/",
+   "title": "12 Best HubSpot Alternatives in 2026 (Cheaper & Simpler Options) - Ahsuite Blog",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.hellyeahai.com/blog/hubspot-alternatives",
+   "title": "9 Best HubSpot Alternatives in 2026 (Cheaper & More Powerful) · Hellyeah",
+   "page_age": "June 4, 2026"
+  },
+  {
+   "url": "https://blog.salesflare.com/best-hubspot-alternative",
+   "title": "​7 Best HubSpot CRM Alternatives in 2026",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://www.emailvendorselection.com/hubspot-alternatives/",
+   "title": "13 Best HubSpot Alternatives and Competitors Reviewed in 2026",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.engagebay.com/blog/hubspot-alternatives/",
+   "title": "18 Best HubSpot Alternatives in 2026: Honest Comparison for SMBs (With Pricing)",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://moosend.com/blog/hubspot-alternatives/",
+   "title": "10 HubSpot Alternatives For 2026 [Free & Paid]",
+   "page_age": "June 16, 2026"
+  },
+  {
+   "url": "https://www.nutshell.com/blog/best-hubspot-alternatives",
+   "title": "8 Powerful HubSpot Alternatives That Fit Your Budget - Nutshell",
+   "page_age": "July 1, 2026"
+  },
+  {
+   "url": "https://blog.ahsuite.com/hubspot-alternatives/",
+   "title": "12 Best HubSpot Alternatives in 2026 (Cheaper & Simpler Options) - Ahsuite Blog",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.bigcontacts.com/blog/hubspot-alternatives/",
+   "title": "11 Best HubSpot Alternatives (Free & Cost‑Effective CRMs) | 2026",
+   "page_age": "August 4, 2026"
+  },
+  {
+   "url": "https://saleoid.com/blog/hubspot-alternatives-for-small-business/",
+   "title": "10 Best HubSpot Alternatives for Small Businesses in 2026",
+   "page_age": "June 24, 2026"
+  },
+  {
+   "url": "https://blog.salesflare.com/best-hubspot-alternative",
+   "title": "​7 Best HubSpot CRM Alternatives in 2026",
+   "page_age": "1 week ago"
+  }
+ ],
+ "retrieved_hosts": [
+  "emailvendorselection.com",
+  "emailtooltester.com",
+  "blog.ahsuite.com",
+  "hellyeahai.com",
+  "blog.salesflare.com",
+  "emailvendorselection.com",
+  "engagebay.com",
+  "moosend.com",
+  "nutshell.com",
+  "blog.ahsuite.com",
+  "bigcontacts.com",
+  "saleoid.com",
+  "blog.salesflare.com"
+ ],
+ "cited": [
+  {
+   "url": "https://www.hellyeahai.com/blog/hubspot-alternatives",
+   "title": "9 Best HubSpot Alternatives in 2026 (Cheaper & More Powerful) · Hellyeah",
+   "cited_text": "The single most common reason businesses leave HubSpot is the pricing cliff. You can start on a free or $45/month Starter plan, then face an $800/mont..."
+  },
+  {
+   "url": "https://www.hellyeahai.com/blog/hubspot-alternatives",
+   "title": "9 Best HubSpot Alternatives in 2026 (Cheaper & More Powerful) · Hellyeah",
+   "cited_text": "Feature lock-in: Multi-step workflows, predictive lead scoring, and custom reporting are gated behind Professional and Enterprise tiers costing $800-$..."
+  },
+  {
+   "url": "https://www.nutshell.com/blog/best-hubspot-alternatives",
+   "title": "8 Powerful HubSpot Alternatives That Fit Your Budget - Nutshell",
+   "cited_text": "EngageBay offers the most affordable pricing, starting at $13.79 per user per month with unlimited contacts and no additional fees as your database gr..."
+  },
+  {
+   "url": "https://www.emailvendorselection.com/hubspot-alternatives/",
+   "title": "13 Best HubSpot Alternatives and Competitors Reviewed in 2026",
+   "cited_text": "EngageBay is a strong alternative for anyone looking for a cheaper alternative to HubSpot. It’s super affordable, all-in-one CRM software. "
+  },
+  {
+   "url": "https://saleoid.com/blog/hubspot-alternatives-for-small-business/",
+   "title": "10 Best HubSpot Alternatives for Small Businesses in 2026",
+   "cited_text": "... Brevo presents itself as an all-in-one customer engagement platform with email, SMS marketing, automation, CRM, live chat, and transactional messa..."
+  },
+  {
+   "url": "https://blog.salesflare.com/best-hubspot-alternative",
+   "title": "​7 Best HubSpot CRM Alternatives in 2026",
+   "cited_text": "The pinnacle of its offering is Zoho One, which gives you access to 40+ of its “business apps” for $105/user/month (or $45 if you get it for ALL your ..."
+  },
+  {
+   "url": "https://blog.salesflare.com/best-hubspot-alternative",
+   "title": "​7 Best HubSpot CRM Alternatives in 2026",
+   "cited_text": "It launched a small business CRM product in 2005, which has historically been positioning itself as a cheaper alternative to Salesforce (and now also ..."
+  },
+  {
+   "url": "https://moosend.com/blog/hubspot-alternatives/",
+   "title": "10 HubSpot Alternatives For 2026 [Free & Paid]",
+   "cited_text": "For example, Moosend delivers an affordable yet robust marketing platform, Pipedrive focuses on providing a powerful sales CRM, ActiveCampaign has sop..."
+  },
+  {
+   "url": "https://moosend.com/blog/hubspot-alternatives/",
+   "title": "10 HubSpot Alternatives For 2026 [Free & Paid]",
+   "cited_text": "You get many customization options and dashboard features, while the tool also has great reporting capabilities. "
+  },
+  {
+   "url": "https://www.emailvendorselection.com/hubspot-alternatives/",
+   "title": "13 Best HubSpot Alternatives and Competitors Reviewed in 2026",
+   "cited_text": "Freshsales prices start from $11/user/month with visual sales pipelines, 20 workflows, AI-powered contact scoring, 2000 bot sessions, and WhatsApp bus..."
+  },
+  {
+   "url": "https://www.emailvendorselection.com/hubspot-alternatives/",
+   "title": "13 Best HubSpot Alternatives and Competitors Reviewed in 2026",
+   "cited_text": "HubSpot’s Starter plan is $20/month. You get similar functionality at Freshsales for half the price. "
+  },
+  {
+   "url": "https://blog.ahsuite.com/hubspot-alternatives/",
+   "title": "12 Best HubSpot Alternatives in 2026 (Cheaper & Simpler Options) - Ahsuite Blog",
+   "cited_text": "Salesmate is a dedicated sales CRM that aims to accelerate sales cycles with focused features like built-in calling and texting, positioning it as a r..."
+  },
+  {
+   "url": "https://www.engagebay.com/blog/hubspot-alternatives/",
+   "title": "18 Best HubSpot Alternatives in 2026: Honest Comparison for SMBs (With Pricing)",
+   "cited_text": "A marketing automation service with small business CRM and email marketing, ActiveCampaign is the gold standard for email marketing automation. If sop..."
+  },
+  {
+   "url": "https://www.engagebay.com/blog/hubspot-alternatives/",
+   "title": "18 Best HubSpot Alternatives in 2026: Honest Comparison for SMBs (With Pricing)",
+   "cited_text": "EngageBay vs ActiveCampaign vs Mailchimp: A comparison ... GetResponse combines email marketing, marketing automation, landing pages, and webinar host..."
+  },
+  {
+   "url": "https://blog.ahsuite.com/hubspot-alternatives/",
+   "title": "12 Best HubSpot Alternatives in 2026 (Cheaper & Simpler Options) - Ahsuite Blog",
+   "cited_text": "Transparent Flat-Rate Pricing: $15/user/month with no hidden fees or tiers. "
+  },
+  {
+   "url": "https://www.nutshell.com/blog/best-hubspot-alternatives",
+   "title": "8 Powerful HubSpot Alternatives That Fit Your Budget - Nutshell",
+   "cited_text": "The best HubSpot alternatives deliver comparable CRM and marketing features at 40–60% lower cost for small teams. "
+  }
+ ],
+ "cited_hosts": [
+  "hellyeahai.com",
+  "hellyeahai.com",
+  "nutshell.com",
+  "emailvendorselection.com",
+  "saleoid.com",
+  "blog.salesflare.com",
+  "blog.salesflare.com",
+  "moosend.com",
+  "moosend.com",
+  "emailvendorselection.com",
+  "emailvendorselection.com",
+  "blog.ahsuite.com",
+  "engagebay.com",
+  "engagebay.com",
+  "blog.ahsuite.com",
+  "nutshell.com"
+ ],
+ "answer": "## Cheaper Alternatives to HubSpot\n\nHubSpot's pricing can escalate quickly — the single most common reason businesses leave HubSpot is the pricing cliff, where you start on a free or $45/month Starter plan, then face an $800/month jump to unlock marketing automation, A/B testing, and reporting features you actually need. On top of that, multi-step workflows, predictive lead scoring, and custom reporting are gated behind Professional and Enterprise tiers costing $800-$3,200/month.\n\nHere are the top budget-friendly alternatives, based on use case:\n\n### All-in-One Marketing/Sales/Service Suites\n- **EngageBay** – Offers the most affordable pricing, starting at $13.79 per user per month with unlimited contacts and no additional fees as your database grows. It's a strong alternative for anyone looking for a cheaper alternative to HubSpot — super affordable, all-in-one CRM software.\n- **Brevo** – An all-in-one customer engagement platform with email, SMS marketing, automation, CRM, live chat, and transactional messaging, with a free plan available and paid plans starting at $8/month.\n- **Zoho One** – Gives you access to 40+ of its \"business apps\" for $105/user/month (or $45 if you get it for ALL your employees). It's historically been positioning itself as a cheaper alternative to Salesforce (and now also a HubSpot alternative).\n\n### Sales-Focused CRMs\n- **Pipedrive** – Pricing plans are more reasonably priced (starting at $24/month per user) and increase incrementally with your growth, with many customization options and dashboard features, plus great reporting capabilities.\n- **Freshsales** – Prices start from $11/user/month with visual sales pipelines, 20 workflows, AI-powered contact scoring, 2000 bot sessions, and WhatsApp business. For comparison, HubSpot's Starter plan is $20/month, so you get similar functionality at Freshsales for half the price.\n- **Salesmate** – A sales-focused CRM with built-in calling and texting, positioning it as a robust and more affordable HubSpot alternative for sales teams.\n\n### Email Marketing Automation\n- **ActiveCampaign** – The gold standard for email marketing automation — if sophisticated drip campaigns, behavioral triggers, and multi-step automations are your priority, it outperforms HubSpot's Marketing Hub at a lower price.\n- **GetResponse** – Combines email marketing, marketing automation, landing pages, and webinar hosting in one platform, good for content-driven businesses.\n\n### Simplicity-First CRM\n- **Less Annoying CRM** – Ideal for very small businesses, with transparent flat-rate pricing at $15/user/month with no hidden fees or tiers.\n\n### Bottom Line\nIndustry analysts note that the best HubSpot alternatives deliver comparable CRM and marketing features at 40–60% lower cost for small teams. The right pick depends on your priority:\n- **Simplicity/budget** → Less Annoying CRM or Brevo\n- **All-in-one suite** → EngageBay or Zoho One\n- **Sales pipeline focus** → Pipedrive or Freshsales\n- **Email automation depth** → ActiveCampaign or GetResponse\n\nWould you like a deeper comparison of any of these based on your team size or specific needs (marketing, sales, or support)?",
+ "usage": {
+  "input": 19239,
+  "output": 1692,
+  "searches": 2,
+  "cost_usd": 0.0477
+ }
+}

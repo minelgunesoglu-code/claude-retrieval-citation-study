@@ -1,0 +1,189 @@
+{
+ "run": 2,
+ "qid": 19,
+ "intent": "recommendation",
+ "query": "best form builder for lead generation",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best form builder for lead generation 2026",
+  "top lead generation form builder tools comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://learn.g2.com/top-online-form-builder-for-lead-generation-campaigns",
+   "title": "Top Online Form Builder for Lead Generation Campaigns",
+   "page_age": "May 19, 2026"
+  },
+  {
+   "url": "https://orbitforms.ai/blog/lead-generation-form-builder-software",
+   "title": "9 Best Lead Generation Form Builder Software in 2026 - Orbit AI",
+   "page_age": "March 27, 2026"
+  },
+  {
+   "url": "https://chitchatmarketingllc.com/best-form-builders-for-lead-generation/",
+   "title": "Best Form Builders for Lead Generation in 2026 - ChitChat Marketing LLC",
+   "page_age": "June 19, 2026"
+  },
+  {
+   "url": "https://leadformhub.com/blog/best-form-builder-tools-for-lead-generation-forms",
+   "title": "10 Best Form Builder Tools for Lead Generation (2026 Ranked) | LeadFormHub",
+   "page_age": "June 7, 2026"
+  },
+  {
+   "url": "https://ovoform.com/blog/best-lead-generation-form-builders-in-2026",
+   "title": "Best Lead Generation Form Builders in 2026 - Complete Guide - Ovoform Blog",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://kiwiform.com/blog/best-lead-generation-form-builder",
+   "title": "7 Best Lead Generation Form Builders for 2026",
+   "page_age": "July 30, 2026"
+  },
+  {
+   "url": "https://flowyform.com/blog/best-form-builder-for-lead-generation",
+   "title": "The Best Form Builder for Lead Generation in 2026",
+   "page_age": "May 10, 2026"
+  },
+  {
+   "url": "https://www.perspective.co/article/ai-form-builder",
+   "title": "15 Best AI Form Builders for 2026: Tested & Reviewed | Perspective Blog",
+   "page_age": "May 1, 2026"
+  },
+  {
+   "url": "https://learn.g2.com/top-online-form-builder-for-lead-generation-campaigns",
+   "title": "Top Online Form Builder for Lead Generation Campaigns",
+   "page_age": "May 19, 2026"
+  },
+  {
+   "url": "https://www.perspective.co/article/best-online-form-builder",
+   "title": "Best Online Form Builder in 2026: 21 Tools Compared | Perspective Blog",
+   "page_age": "April 15, 2026"
+  },
+  {
+   "url": "https://dapta.ai/blog-posts/best-form-builder-platforms/",
+   "title": "Best Form Builder: 7 Top Tools for Lead Capture 2026 - Dapta",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://orbitforms.ai/blog/lead-gen-form-builder-comparison",
+   "title": "Lead Gen Form Builder Comparison: 9 Best Tools 2026",
+   "page_age": "April 13, 2026"
+  },
+  {
+   "url": "https://orbitforms.ai/blog/lead-generation-form-builder-software",
+   "title": "9 Best Lead Generation Form Builder Software in 2026 - Orbit AI",
+   "page_age": "March 27, 2026"
+  },
+  {
+   "url": "https://chitchatmarketingllc.com/best-form-builders-for-lead-generation/",
+   "title": "Best Form Builders for Lead Generation in 2026 - ChitChat Marketing LLC",
+   "page_age": "June 19, 2026"
+  },
+  {
+   "url": "https://leadformhub.com/blog/best-form-builder-tools-for-lead-generation-forms",
+   "title": "10 Best Form Builder Tools for Lead Generation (2026 Ranked) | LeadFormHub",
+   "page_age": "June 7, 2026"
+  },
+  {
+   "url": "https://kiwiform.com/blog/best-lead-generation-form-builder",
+   "title": "7 Best Lead Generation Form Builders for 2026",
+   "page_age": "July 30, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "learn.g2.com",
+  "orbitforms.ai",
+  "chitchatmarketingllc.com",
+  "leadformhub.com",
+  "ovoform.com",
+  "kiwiform.com",
+  "flowyform.com",
+  "perspective.co",
+  "learn.g2.com",
+  "perspective.co",
+  "dapta.ai",
+  "orbitforms.ai",
+  "orbitforms.ai",
+  "chitchatmarketingllc.com",
+  "leadformhub.com",
+  "kiwiform.com"
+ ],
+ "cited": [
+  {
+   "url": "https://orbitforms.ai/blog/lead-generation-form-builder-software",
+   "title": "9 Best Lead Generation Form Builder Software in 2026 - Orbit AI",
+   "cited_text": "We evaluated dozens of form builders based on conversion optimization features, ease of use, integration capabilities, and pricing to bring you the to..."
+  },
+  {
+   "url": "https://kiwiform.com/blog/best-lead-generation-form-builder",
+   "title": "7 Best Lead Generation Form Builders for 2026",
+   "cited_text": "If your team builds many different lead forms across clients, departments, or regulated workflows, Jotform gives you more surfaces to work with than m..."
+  },
+  {
+   "url": "https://kiwiform.com/blog/best-lead-generation-form-builder",
+   "title": "7 Best Lead Generation Form Builders for 2026",
+   "cited_text": "On the compliance side, the platform offers HIPAA-enabled options on specific tiers, along with BAA availability, which matters for regulated lead int..."
+  },
+  {
+   "url": "https://kiwiform.com/blog/best-lead-generation-form-builder",
+   "title": "7 Best Lead Generation Form Builders for 2026",
+   "cited_text": "Website: Kiwiform · Typeform is still the clearest answer when the core business problem is completion rate through experience design.\n\nIt's one of th..."
+  },
+  {
+   "url": "https://chitchatmarketingllc.com/best-form-builders-for-lead-generation/",
+   "title": "Best Form Builders for Lead Generation in 2026 - ChitChat Marketing LLC",
+   "cited_text": "HubSpot Forms works well for businesses that want marketing, sales, and lead management inside one system. Its form builder connects directly to HubSp..."
+  },
+  {
+   "url": "https://orbitforms.ai/blog/lead-generation-form-builder-software",
+   "title": "9 Best Lead Generation Form Builder Software in 2026 - Orbit AI",
+   "cited_text": "Here&#x27;s the decision framework: Choose based on your tech stack first. If you&#x27;re on WordPress, Gravity Forms integrates deeper than any exter..."
+  },
+  {
+   "url": "https://learn.g2.com/top-online-form-builder-for-lead-generation-campaigns",
+   "title": "Top Online Form Builder for Lead Generation Campaigns",
+   "cited_text": "Jotform, SurveyMonkey, and ActiveCampaign are the top three for 2026.\n\n"
+  },
+  {
+   "url": "https://learn.g2.com/top-online-form-builder-for-lead-generation-campaigns",
+   "title": "Top Online Form Builder for Lead Generation Campaigns",
+   "cited_text": "For example, Jotform can capture leads, SurveyMonkey can qualify them, ActiveCampaign can nurture them, and PandaDoc can help close them. "
+  },
+  {
+   "url": "https://orbitforms.ai/blog/lead-gen-form-builder-comparison",
+   "title": "Lead Gen Form Builder Comparison: 9 Best Tools 2026",
+   "cited_text": "The form builder market has matured beyond basic data collection. The best platforms now offer intelligent features like AI-powered qualification, pro..."
+  },
+  {
+   "url": "https://leadformhub.com/blog/best-form-builder-tools-for-lead-generation-forms",
+   "title": "10 Best Form Builder Tools for Lead Generation (2026 Ranked) | LeadFormHub",
+   "cited_text": "Many teams focus too much on editor features and too little on response operations. A slightly simpler builder with excellent follow-up process usuall..."
+  },
+  {
+   "url": "https://kiwiform.com/blog/best-lead-generation-form-builder",
+   "title": "7 Best Lead Generation Form Builders for 2026",
+   "cited_text": "... Only 1.7% of form views convert on average, so the best lead generation form builder isn't the one with the prettiest template, it's the one that ..."
+  }
+ ],
+ "cited_hosts": [
+  "orbitforms.ai",
+  "kiwiform.com",
+  "kiwiform.com",
+  "kiwiform.com",
+  "chitchatmarketingllc.com",
+  "orbitforms.ai",
+  "learn.g2.com",
+  "learn.g2.com",
+  "orbitforms.ai",
+  "leadformhub.com",
+  "kiwiform.com"
+ ],
+ "answer": "Based on current comparisons and reviews, here's a breakdown of the top form builders for lead generation, organized by use case:\n\n## Top All-Around Picks\n\n**Jotform** consistently ranks among the top choices across most comparisons. Jotform's massive template library means you rarely start from scratch, whether you need event registration, payment collection, job applications, or lead capture. It's also versatile for complex needs — if your team builds many different lead forms across clients, departments, or regulated workflows, Jotform gives you more surfaces to work with than most lightweight tools, and it stands out for teams that need more than simple capture, supporting conditional logic, payment fields, form-to-PDF automation, and e-sign flows. It even has compliance options — the platform offers HIPAA-enabled options on specific tiers, along with BAA availability, which matters for regulated lead intake and healthcare-adjacent use cases.\n\n**Typeform** is the go-to when conversion/completion rate is the priority. Typeform is still the clearest answer when the core business problem is completion rate through experience design — it's one of the most versatile general-purpose builders in the market, with a huge template library, advanced widgets, and deep integration coverage.\n\n## Best If You're Already Using a CRM/Ecosystem\n\n**HubSpot Forms** — works well for businesses that want marketing, sales, and lead management inside one system, since its form builder connects directly to HubSpot CRM so form submissions can become contacts automatically, and businesses can use it to assign leads, trigger follow-up, notify sales teams, and track conversion sources.\n\n**Gravity Forms** — if you're on WordPress, Gravity Forms integrates deeper than any external tool for teams already invested in that stack.\n\n## Best for Multi-Tool Funnels\n\nMany experts note that lead gen often works best as a *combination* of tools rather than one single builder: Jotform, SurveyMonkey, and ActiveCampaign are top-rated for 2026 — Jotform can capture leads, SurveyMonkey can qualify them, and ActiveCampaign can nurture them.\n\n## Newer AI-Native / Conversion-Focused Options\n\nA newer category of \"conversational\" and AI-powered form builders is emerging specifically for lead gen, going beyond static fields: the form builder market has matured beyond basic data collection, with the best platforms now offering intelligent features like AI-powered qualification, progressive profiling, and automated workflows that turn forms from simple input mechanisms into strategic conversion tools. Names appearing in this space include Perspective, Dapta Forms, Kiwiform, and Orbit AI — each emphasizing real-time qualification, conditional branching, and CRM/booking integration baked directly into the form.\n\n## Key Takeaway on Choosing\n\nRegardless of the specific tool, the consensus across sources is that **process matters more than features**: many teams focus too much on editor features and too little on response operations — a slightly simpler builder with excellent follow-up process usually beats an advanced builder with slow or inconsistent follow-up. Also worth noting: only 1.7% of form views convert on average, so the best lead generation form builder isn't the one with the prettiest template, it's the one that removes friction and gets more people to finish.\n\n### Quick Recommendation Framework\n- **Want an all-purpose, feature-rich builder?** → Jotform\n- **Want the highest completion rate on interactive forms?** → Typeform\n- **Already in HubSpot/Salesforce ecosystem?** → Native CRM forms\n- **On WordPress?** → Gravity Forms or WPForms\n- **Want AI qualification + booking built-in?** → Explore newer AI-native tools (Perspective, Dapta, Kiwiform)\n- **Budget-conscious with unlimited usage needs?** → Kiwiform (flat-fee, unlimited responses model)\n\nNote: A few of the sources reviewed (like LeadFormHub, Kiwiform, Dapta, and Orbit AI) are self-promotional in nature, so their \"#1\" claims should be weighed against independent reviews like G2.",
+ "usage": {
+  "input": 20173,
+  "output": 1954,
+  "searches": 2,
+  "cost_usd": 0.0499
+ }
+}

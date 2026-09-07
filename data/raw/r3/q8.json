@@ -1,0 +1,20 @@
+{
+ "run": 3,
+ "qid": 8,
+ "intent": "how-to",
+ "query": "how to choose a CRM",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [],
+ "retrieved": [],
+ "retrieved_hosts": [],
+ "cited": [],
+ "cited_hosts": [],
+ "answer": "Choosing the right CRM (Customer Relationship Management) system depends on your business's specific needs, size, budget, and workflows. Here's a structured approach:\n\n## 1. Define Your Goals and Requirements\n- **Identify pain points**: What problems are you trying to solve? (e.g., disorganized contacts, poor follow-up, lack of visibility into sales pipeline)\n- **List must-have features**: Contact management, sales pipeline tracking, email integration, marketing automation, reporting/analytics, customer support ticketing, etc.\n- **Consider your team size and structure**: Sales-only vs. sales+marketing+support needs will differ.\n\n## 2. Understand Your Budget\n- Factor in not just subscription costs, but also:\n  - Implementation/setup fees\n  - Training costs\n  - Add-on features or premium tiers\n  - Per-user pricing (many CRMs charge per seat)\n\n## 3. Evaluate Key Features\n- **Ease of use**: Will your team actually adopt it? Look for intuitive UI.\n- **Customization**: Can you tailor fields, pipelines, and workflows to your business?\n- **Integration**: Does it connect with your existing tools (email, calendar, accounting software, marketing platforms, e-commerce)?\n- **Automation**: Can it automate repetitive tasks like follow-up emails, data entry, or lead scoring?\n- **Mobile access**: Is there a functional mobile app for on-the-go use?\n- **Reporting/analytics**: Can you track KPIs and generate custom reports?\n\n## 4. Consider Scalability\n- Will the CRM grow with your business? Check if it supports:\n  - Adding more users\n  - Advanced features as you scale (e.g., AI tools, advanced automation)\n  - Multiple departments or business units\n\n## 5. Check Integration Ecosystem\n- Does it integrate with tools you already use (Gmail/Outlook, Slack, QuickBooks, Zapier, marketing platforms)?\n- API availability for custom integrations if needed.\n\n## 6. Assess Vendor Support & Reliability\n- Look into customer support quality (live chat, phone, email response times)\n- Check uptime/reliability track record\n- Review the vendor's update frequency and roadmap\n\n## 7. Read Reviews and Get Demos\n- Check platforms like G2, Capterra, or TrustRadius for user reviews\n- Request live demos or trials to test usability firsthand\n- Ask for references from similar-sized businesses in your industry\n\n## 8. Popular CRM Categories to Consider\n- **All-in-one/enterprise**: Salesforce, Microsoft Dynamics 365\n- **SMB-friendly**: HubSpot, Zoho CRM, Pipedrive\n- **Simple/lightweight**: Insightly, Freshsales\n- **Industry-specific**: Some CRMs cater to real estate, healthcare, etc.\n\n## 9. Test Before Committing\n- Take advantage of free trials\n- Run a pilot with a small team before full rollout\n- Get feedback from actual end-users, not just decision-makers\n\n## 10. Plan for Implementation & Training\n- Factor in time and resources for data migration\n- Ensure proper training so the team actually uses the new system\n- Assign an internal champion to drive adoption\n\n---\n\nWould you like recommendations tailored to your specific industry, team size, or budget? I can help narrow down options if you share more details.",
+ "usage": {
+  "input": 2808,
+  "output": 1371,
+  "searches": 0,
+  "cost_usd": 0.0097
+ }
+}

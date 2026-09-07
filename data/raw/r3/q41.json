@@ -1,0 +1,20 @@
+{
+ "run": 3,
+ "qid": 41,
+ "intent": "how-to",
+ "query": "how to migrate from one CRM to another",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [],
+ "retrieved": [],
+ "retrieved_hosts": [],
+ "cited": [],
+ "cited_hosts": [],
+ "answer": "Migrating from one CRM to another is a significant undertaking that requires careful planning to avoid data loss and business disruption. Here's a comprehensive step-by-step guide:\n\n## 1. Define Your Goals and Requirements\nBefore starting, clarify why you're migrating and what you need from the new system:\n- Identify pain points with your current CRM\n- List must-have features for the new CRM\n- Set clear success metrics for the migration\n\n## 2. Audit and Clean Your Existing Data\nThis is one of the most critical steps:\n- **Remove duplicates** — merge or delete redundant records\n- **Standardize formats** (phone numbers, dates, addresses)\n- **Archive or delete obsolete records** (dead leads, closed accounts you don't need)\n- **Identify what data you actually need** — don't migrate everything blindly; only bring over what's still useful\n\n## 3. Map Your Data Fields\n- Create a field-mapping document showing how each field in the old CRM corresponds to fields in the new one\n- Identify custom fields that may need to be recreated\n- Note any fields that don't have a direct equivalent and decide how to handle them\n\n## 4. Choose Your Migration Method\n- **Native import tools** — many CRMs have built-in importers for popular competitors\n- **CSV/Excel export-import** — most universal but requires more manual mapping\n- **Third-party migration tools/services** — useful for complex migrations\n- **API-based migration** — best for large datasets or complex custom objects\n- **Migration specialists/consultants** — worth it for large or highly customized systems\n\n## 5. Back Up Everything\n- Export a full backup of your current CRM data before touching anything\n- Keep the old CRM active (read-only) for a transition period as a safety net\n\n## 6. Test with a Small Sample First\n- Migrate a subset of records first (e.g., one team's data or a single object type)\n- Verify field mapping, formatting, and relationships (contacts-to-companies-to-deals) transferred correctly\n- Check for broken links, missing attachments, or lost history\n\n## 7. Migrate Core Data in Stages\nTypical order:\n1. Users/team accounts and permissions\n2. Companies/Accounts\n3. Contacts\n4. Deals/Opportunities (with stage history if possible)\n5. Activities, notes, emails, and attachments\n6. Custom objects and integrations last\n\n## 8. Reconnect Integrations\n- Reconnect email, calendar, marketing automation, phone systems, e-signature tools, etc.\n- Rebuild automation/workflows and reporting dashboards, since these rarely transfer automatically\n\n## 9. Train Your Team\n- Run training sessions on the new CRM before full cutover\n- Create quick-reference guides for common tasks\n- Designate internal \"champions\" who can help answer questions\n\n## 10. Go Live and Monitor\n- Switch over during a low-activity period (e.g., weekend)\n- Run both systems in parallel briefly if feasible for critical workflows\n- Monitor for data discrepancies, missing records, or broken automations in the first few weeks\n\n## 11. Validate and Clean Up\n- Spot-check records against the old system\n- Confirm reporting numbers match historical data\n- Once confident, decommission or archive the old CRM (don't delete immediately — keep an export for compliance/history)\n\n## Common Pitfalls to Avoid\n- Migrating dirty data \"as-is\" instead of cleaning first\n- Underestimating time needed for field mapping and testing\n- Forgetting to migrate historical notes/activity logs\n- Not training the team early enough, leading to poor adoption\n- Losing custom automations/workflows without rebuilding them\n\nIf you let me know which CRMs you're moving from and to, I can give more specific guidance on tools or quirks for that particular migration.",
+ "usage": {
+  "input": 2812,
+  "output": 1406,
+  "searches": 0,
+  "cost_usd": 0.0098
+ }
+}

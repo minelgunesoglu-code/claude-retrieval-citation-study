@@ -1,0 +1,273 @@
+{
+ "run": 2,
+ "qid": 27,
+ "intent": "comparison",
+ "query": "Zoom vs Microsoft Teams",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "Zoom vs Microsoft Teams comparison 2026",
+  "Zoom vs Microsoft Teams pricing features"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.sybill.ai/blogs/zoom-vs-teams",
+   "title": "Zoom vs Teams: Which Is Better in 2026? Features, Pros, Cons, Verdict",
+   "page_age": "July 29, 2026"
+  },
+  {
+   "url": "https://getvoip.com/blog/zoom-vs-microsoft-teams/",
+   "title": "We Compared Zoom vs. Microsoft Teams: 2026 Comparison",
+   "page_age": "July 19, 2026"
+  },
+  {
+   "url": "https://lovable.dev/guides/zoom-vs-microsoft-teams",
+   "title": "Zoom vs Microsoft Teams 2026: Which Platform Fits Your Workflow? | Lovable",
+   "page_age": null
+  },
+  {
+   "url": "https://pumble.com/blog/microsoft-teams-vs-zoom/",
+   "title": "Microsoft Teams vs Zoom 2026: A Detailed Breakdown",
+   "page_age": "March 4, 2026"
+  },
+  {
+   "url": "https://www.theknowledgeacademy.com/blog/microsoft-teams-vs-zoom/",
+   "title": "Microsoft Teams Vs Zoom: The Best Collaboration Tool in 2026",
+   "page_age": "July 15, 2026"
+  },
+  {
+   "url": "https://remotewize.com/microsoft-teams-vs-zoom/",
+   "title": "Microsoft Teams vs Zoom in 2026: Side-By-Side Comparison",
+   "page_age": "February 15, 2026"
+  },
+  {
+   "url": "https://cloudappcritic.com/collaboration/zoom-vs-teams/",
+   "title": "Zoom vs Teams (2026): Our Verdict After Testing Both Platforms",
+   "page_age": "July 1, 2026"
+  },
+  {
+   "url": "https://td.byui.edu/TDClient/79/ITHelpCenter/KB/PrintArticle?ID=17201",
+   "title": "Zoom vs. Teams",
+   "page_age": null
+  },
+  {
+   "url": "https://trueconf.com/blog/reviews-comparisons/microsoft-teams-vs-zoom",
+   "title": "Microsoft Teams vs Zoom: Features, Pricing & Security Compared",
+   "page_age": "June 23, 2026"
+  },
+  {
+   "url": "https://www.plaud.ai/blogs/articles/microsoft-teams-vs-zoom",
+   "title": "Microsoft Teams vs Zoom: Which Is Right for Your Team in 2025?",
+   "page_age": "June 5, 2026"
+  },
+  {
+   "url": "https://www.timedoctor.com/blog/microsoft-teams-vs-zoom/",
+   "title": "Microsoft Teams vs Zoom: The 8 key differences (2026 update)",
+   "page_age": "October 15, 2025"
+  },
+  {
+   "url": "https://www.avixa.org/pro-av-trends/articles/teams-vs-zoom",
+   "title": "Teams vs Zoom: A Comprehensive Comparison for Your Collaboration Needs",
+   "page_age": null
+  },
+  {
+   "url": "https://pumble.com/blog/microsoft-teams-vs-zoom/",
+   "title": "Microsoft Teams vs Zoom 2026: A Detailed Breakdown",
+   "page_age": "March 4, 2026"
+  },
+  {
+   "url": "https://getvoip.com/blog/zoom-vs-microsoft-teams/",
+   "title": "We Compared Zoom vs. Microsoft Teams: 2026 Comparison",
+   "page_age": "July 19, 2026"
+  },
+  {
+   "url": "https://costbench.com/compare/zoom-vs-microsoft-teams/",
+   "title": "Zoom vs Microsoft Teams Pricing (2026)",
+   "page_age": null
+  },
+  {
+   "url": "https://remotewize.com/microsoft-teams-vs-zoom/",
+   "title": "Microsoft Teams vs Zoom in 2026: Side-By-Side Comparison",
+   "page_age": "February 15, 2026"
+  },
+  {
+   "url": "https://wise.com/sg/blog/zoom-vs-teams",
+   "title": "Zoom vs Microsoft Teams: Which is Best in 2025?",
+   "page_age": null
+  }
+ ],
+ "retrieved_hosts": [
+  "sybill.ai",
+  "getvoip.com",
+  "lovable.dev",
+  "pumble.com",
+  "theknowledgeacademy.com",
+  "remotewize.com",
+  "cloudappcritic.com",
+  "td.byui.edu",
+  "trueconf.com",
+  "plaud.ai",
+  "timedoctor.com",
+  "avixa.org",
+  "pumble.com",
+  "getvoip.com",
+  "costbench.com",
+  "remotewize.com",
+  "wise.com"
+ ],
+ "cited": [
+  {
+   "url": "https://cloudappcritic.com/collaboration/zoom-vs-teams/",
+   "title": "Zoom vs Teams (2026): Our Verdict After Testing Both Platforms",
+   "cited_text": "... After testing both platforms, here’s the honest answer: Zoom and Microsoft Teams are not fighting for the same job. Zoom is the gold standard for ..."
+  },
+  {
+   "url": "https://pumble.com/blog/microsoft-teams-vs-zoom/",
+   "title": "Microsoft Teams vs Zoom 2026: A Detailed Breakdown",
+   "cited_text": "The Essentials plan now costs $4.00 per user per month, if you pay annually.\n\n"
+  },
+  {
+   "url": "https://wise.com/sg/blog/zoom-vs-teams",
+   "title": "Zoom vs Microsoft Teams: Which is Best in 2025?",
+   "cited_text": "Table of contents\n\nZoom vs Microsoft Teams: Quick comparison\n\nFeatureZoom³Microsoft Teams⁴\nFree Plan100 participants, 40-minute limit100 participants,..."
+  },
+  {
+   "url": "https://pumble.com/blog/microsoft-teams-vs-zoom/",
+   "title": "Microsoft Teams vs Zoom 2026: A Detailed Breakdown",
+   "cited_text": "If you’re already a Microsoft 365 user and feel like Teams is your only option (given that it’s part of the Microsoft 365 ecosystem), you’ll be happy ..."
+  },
+  {
+   "url": "https://wise.com/sg/blog/zoom-vs-teams",
+   "title": "Zoom vs Microsoft Teams: Which is Best in 2025?",
+   "cited_text": "Zoom pricing and fees\n\nZoom offers a tiered pricing structure designed to scale with your business needs:³\n\n  • Basic (Free): 100 participants, 40-min..."
+  },
+  {
+   "url": "https://lovable.dev/guides/zoom-vs-microsoft-teams",
+   "title": "Zoom vs Microsoft Teams 2026: Which Platform Fits Your Workflow? | Lovable",
+   "cited_text": "Zoom's ten-license minimum on Business plans makes this tier completely inaccessible to small teams."
+  },
+  {
+   "url": "https://costbench.com/compare/zoom-vs-microsoft-teams/",
+   "title": "Zoom vs Microsoft Teams Pricing (2026)",
+   "cited_text": "... Zoom pricing ranges from $0–$22.49/user/month, while Microsoft Teams ranges from $4–$22/user/month. Microsoft Teams is typically 12% more affordab..."
+  },
+  {
+   "url": "https://trueconf.com/blog/reviews-comparisons/microsoft-teams-vs-zoom",
+   "title": "Microsoft Teams vs Zoom: Features, Pricing & Security Compared",
+   "cited_text": "Microsoft Teams, by contrast, embeds conferencing seamlessly within a wider cooperative framework. Although it enables HD along with full high-definit..."
+  },
+  {
+   "url": "https://costbench.com/compare/zoom-vs-microsoft-teams/",
+   "title": "Zoom vs Microsoft Teams Pricing (2026)",
+   "cited_text": "Zoom has historically been regarded as having superior video and audio quality, particularly for larger meetings and webinars. Microsoft Teams has clo..."
+  },
+  {
+   "url": "https://remotewize.com/microsoft-teams-vs-zoom/",
+   "title": "Microsoft Teams vs Zoom in 2026: Side-By-Side Comparison",
+   "cited_text": "Zoom leads in simplicity: Zoom has a cleaner interface, smoother screen sharing, better video quality, and better webinar hosting, making it ideal for..."
+  },
+  {
+   "url": "https://remotewize.com/microsoft-teams-vs-zoom/",
+   "title": "Microsoft Teams vs Zoom in 2026: Side-By-Side Comparison",
+   "cited_text": "Meanwhile, Teams shines when it comes to deep collaboration, as it comes with channels for team communication, file storage, and document co-authoring..."
+  },
+  {
+   "url": "https://getvoip.com/blog/zoom-vs-microsoft-teams/",
+   "title": "We Compared Zoom vs. Microsoft Teams: 2026 Comparison",
+   "cited_text": "Teams, on the other hand, is designed to integrate seamlessly with other Microsoft products like Outlook and Office 365. "
+  },
+  {
+   "url": "https://lovable.dev/guides/zoom-vs-microsoft-teams",
+   "title": "Zoom vs Microsoft Teams 2026: Which Platform Fits Your Workflow? | Lovable",
+   "cited_text": "The platform prioritizes video meetings as its core strength, with collaboration features like Team Chat, Collaborative Docs, and Whiteboard supportin..."
+  },
+  {
+   "url": "https://costbench.com/compare/zoom-vs-microsoft-teams/",
+   "title": "Zoom vs Microsoft Teams Pricing (2026)",
+   "cited_text": "Zoom still has advantages in external meeting simplicity (no app download required for web client), breakout room management, and webinar features. Fo..."
+  },
+  {
+   "url": "https://costbench.com/compare/zoom-vs-microsoft-teams/",
+   "title": "Zoom vs Microsoft Teams Pricing (2026)",
+   "cited_text": "Many organizations use Teams internally and Zoom for external meetings. \n\n"
+  },
+  {
+   "url": "https://www.avixa.org/pro-av-trends/articles/teams-vs-zoom",
+   "title": "Teams vs Zoom: A Comprehensive Comparison for Your Collaboration Needs",
+   "cited_text": "End-to-End Encryption: Teams encrypts data, but does not provide end-to-end encryption for all meeting types. Zoom offers end-to-end encryption for me..."
+  },
+  {
+   "url": "https://getvoip.com/blog/zoom-vs-microsoft-teams/",
+   "title": "We Compared Zoom vs. Microsoft Teams: 2026 Comparison",
+   "cited_text": "Zoom is more expensive for its paid plans, but it does offer better security and more integration options than Teams. "
+  },
+  {
+   "url": "https://getvoip.com/blog/zoom-vs-microsoft-teams/",
+   "title": "We Compared Zoom vs. Microsoft Teams: 2026 Comparison",
+   "cited_text": "... Zoom offers more flexibility in pricing with the Customer Engagement Pack add-on as well as more unique reporting features · Both platforms offer ..."
+  },
+  {
+   "url": "https://pumble.com/blog/microsoft-teams-vs-zoom/",
+   "title": "Microsoft Teams vs Zoom 2026: A Detailed Breakdown",
+   "cited_text": "However, there are two things to keep in mind here: Microsoft is increasing the prices of Microsoft 365 suites and standalones effective July 1, 2026,..."
+  },
+  {
+   "url": "https://www.theknowledgeacademy.com/blog/microsoft-teams-vs-zoom/",
+   "title": "Microsoft Teams Vs Zoom: The Best Collaboration Tool in 2026",
+   "cited_text": "Microsoft Teams has slightly more users than Zoom, with around 320 million daily active users, compared to Zoom’s 300 million. Zoom remains strong in ..."
+  },
+  {
+   "url": "https://remotewize.com/microsoft-teams-vs-zoom/",
+   "title": "Microsoft Teams vs Zoom in 2026: Side-By-Side Comparison",
+   "cited_text": "Microsoft Teams offers 5GB of cloud storage for free accounts, with recordings saved to OneDrive or SharePoint. Paid plans provide 1 TB of storage for..."
+  },
+  {
+   "url": "https://cloudappcritic.com/collaboration/zoom-vs-teams/",
+   "title": "Zoom vs Teams (2026): Our Verdict After Testing Both Platforms",
+   "cited_text": "If your team runs heavy external meetings, demos, or webinars, Zoom wins. "
+  },
+  {
+   "url": "https://cloudappcritic.com/collaboration/zoom-vs-teams/",
+   "title": "Zoom vs Teams (2026): Our Verdict After Testing Both Platforms",
+   "cited_text": "If your organization already runs on Microsoft 365 and needs chat, meetings, and documents unified, Teams wins.\n\n"
+  },
+  {
+   "url": "https://costbench.com/compare/zoom-vs-microsoft-teams/",
+   "title": "Zoom vs Microsoft Teams Pricing (2026)",
+   "cited_text": "Many organizations use Teams internally and Zoom for external meetings. \n\n"
+  }
+ ],
+ "cited_hosts": [
+  "cloudappcritic.com",
+  "pumble.com",
+  "wise.com",
+  "pumble.com",
+  "wise.com",
+  "lovable.dev",
+  "costbench.com",
+  "trueconf.com",
+  "costbench.com",
+  "remotewize.com",
+  "remotewize.com",
+  "getvoip.com",
+  "lovable.dev",
+  "costbench.com",
+  "costbench.com",
+  "avixa.org",
+  "getvoip.com",
+  "getvoip.com",
+  "pumble.com",
+  "theknowledgeacademy.com",
+  "remotewize.com",
+  "cloudappcritic.com",
+  "cloudappcritic.com",
+  "costbench.com"
+ ],
+ "answer": "# Zoom vs Microsoft Teams: 2026 Comparison\n\n## The Bottom Line\nZoom and Microsoft Teams are not fighting for the same job. Zoom is the gold standard for video meeting quality — frictionless for external guests, reliable under poor network conditions, and purpose-built for client-facing communication. Microsoft Teams is the gold standard for internal collaboration — deep integration with Microsoft 365, persistent channels, and document co-authoring make it the natural digital workplace for Microsoft-first organizations.\n\n## Pricing\nThis is where the platforms diverge sharply:\n\n**Microsoft Teams:**\n- As of July 1, 2026, the prices of all Microsoft 365 products have risen 5–33%, with the Essentials plan now costing $4.00 per user per month (billed annually)\n- Free plan supports 100 participants with a 60-minute limit; Business Basic includes 1TB storage per user\n- In late 2025, Microsoft unbundled Teams licenses from the 365 enterprise suites, so you can opt out of Teams and get a suite without it\n\n**Zoom:**\n- Basic (Free) offers 100 participants with a 40-minute group meeting limit; Pro costs $13.33/user/month; Business is $18.33/user/month for 300 participants; Enterprise supports 1,000 participants\n- Zoom has a ten-license minimum on Business plans, making that tier inaccessible to small teams\n\n**Overall:** Zoom pricing ranges from $0–$22.49/user/month, while Microsoft Teams ranges from $4–$22/user/month, with Teams typically being about 12% more affordable, especially for organizations already invested in Microsoft 365.\n\n## Video & Meeting Quality\n- Microsoft Teams embeds conferencing within a wider cooperative framework and typically demands steadier bandwidth for maintaining premium-quality visuals, while historically Zoom has led here.\n- Zoom has historically been regarded as having superior video and audio quality, particularly for larger meetings and webinars, though Microsoft Teams has closed the gap significantly and now offers comparable quality for most use cases\n- Zoom has a cleaner interface, smoother screen sharing, better video quality, and better webinar hosting, making it ideal for video-first teams\n\n## Collaboration & Ecosystem Integration\n- Teams shines when it comes to deep collaboration, as it comes with channels for team communication, file storage, and document co-authoring in one hub, functioning as an all-in-one collaboration hub combining chat, meetings, file sharing, and Office 365 integration\n- Teams is designed to integrate seamlessly with other Microsoft products like Outlook and Office 365\n- Zoom's strength lies elsewhere: The platform prioritizes video meetings as its core strength, with collaboration features like Team Chat, Collaborative Docs, and Whiteboard supporting that primary experience\n\n## External Meetings & Webinars\nThis is a key differentiator: Zoom still has advantages in external meeting simplicity (no app download required for web client), breakout room management, and webinar features. For most internal meeting needs, Teams provides video conferencing, screen sharing, recording, and chat that covers the same core use cases, but falls short on external-facing webinars, large virtual events, and situations where outside participants expect the simplicity of a Zoom link.\n\nMany organizations actually use both: Many organizations use Teams internally and Zoom for external meetings.\n\n## Security\n- Teams encrypts data, but does not provide end-to-end encryption for all meeting types, while Zoom offers end-to-end encryption for meetings\n- Zoom is more expensive for its paid plans, but it does offer better security and more integration options than Teams\n\n## AI Features\nBoth platforms have invested heavily in AI:\n- Both platforms offer AI assistance for meetings, but they package and price it differently. Zoom AI Companion is bundled with paid plans at no extra charge, generating meeting summaries, transcripts, catch-up recaps, and action items.\n- Microsoft's equivalent is Copilot, though note: Microsoft's AI assistant, Copilot, isn't included in the price of any of the paid plans\n\n## User Base\n- Microsoft Teams has slightly more users than Zoom, with around 320 million daily active users compared to Zoom's 300 million, though Zoom remains strong in business communication with about 505,000 business customers and nearly 89% of its usage focused on business meetings\n\n## Storage\n- Microsoft Teams offers 5GB of cloud storage for free accounts, with recordings saved to OneDrive or SharePoint; paid plans provide 1TB of storage for business basic users and above, while Enterprise plans start with 1TB per user and can be increased to 5TB or more\n- Zoom's free tier offers no cloud storage — recordings are local only.\n\n## Which Should You Choose?\n\n**Choose Zoom if:**\n- You frequently host external meetings, client calls, or webinars\n- Video/audio quality is your top priority\n- You're not deeply invested in the Microsoft ecosystem\n- Your team runs heavy external meetings, demos, or webinars\n\n**Choose Microsoft Teams if:**\n- Your organization already runs on Microsoft 365 and needs chat, meetings, and documents unified\n- Cost efficiency matters and you're already paying for Microsoft 365\n- Internal collaboration (chat, file co-authoring, channels) is more important than external meeting polish\n\n**The pragmatic approach many companies take:** Use Teams internally and Zoom for external meetings — leveraging each platform's core strength rather than forcing an either/or decision.",
+ "usage": {
+  "input": 21144,
+  "output": 2592,
+  "searches": 2,
+  "cost_usd": 0.0541
+ }
+}

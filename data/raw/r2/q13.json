@@ -1,0 +1,184 @@
+{
+ "run": 2,
+ "qid": 13,
+ "intent": "recommendation",
+ "query": "best help desk software for small business",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_01ANcxggV8vMbENZtSA5c7Sy",
+ "searched": [
+  "best help desk software for small business 2026",
+  "top help desk software small business comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.featurebase.app/blog/best-help-desk-software-for-small-business",
+   "title": "11 Best Help Desk Software for Small Businesses in 2026",
+   "page_age": "July 23, 2026"
+  },
+  {
+   "url": "https://monday.com/blog/service/small-business-help-desk-software/",
+   "title": "Small Business Help Desk Software: 12 Best Tools for 2026",
+   "page_age": "July 9, 2026"
+  },
+  {
+   "url": "https://www.bolddesk.com/blogs/best-help-desk-software-for-small-business",
+   "title": "11 Best Help Desk Software for Small Businesses (2026)",
+   "page_age": "July 30, 2026"
+  },
+  {
+   "url": "https://thecxlead.com/tools/best-help-desk-software-for-small-business/",
+   "title": "10 Best Help Desk Software For Small Business In 2026",
+   "page_age": "5 days ago"
+  },
+  {
+   "url": "https://thecxlead.com/tools/best-help-desk-software/",
+   "title": "10 Best Help Desk Software of 2026: Reviewed & Compared",
+   "page_age": "5 days ago"
+  },
+  {
+   "url": "https://blog.harmonizehq.com/blog/best-internal-help-desk-software/amp/",
+   "title": "6 Best Internal Help Desk Software for Small Businesses in 2026 - Harmonize | Blog",
+   "page_age": "April 20, 2026"
+  },
+  {
+   "url": "https://www.outrightcrm.com/blog/best-help-desk-software-small-business/",
+   "title": "7 Best Help Desk Software for Small Business in 2026",
+   "page_age": "July 20, 2026"
+  },
+  {
+   "url": "https://www.featurebase.app/blog/best-help-desk-software-for-small-business",
+   "title": "11 Best Help Desk Software for Small Businesses in 2026",
+   "page_age": "July 23, 2026"
+  },
+  {
+   "url": "https://monday.com/blog/service/small-business-help-desk-software/",
+   "title": "Top 12 small business help desk software options in 2026",
+   "page_age": "July 9, 2026"
+  },
+  {
+   "url": "https://www.bolddesk.com/blogs/best-help-desk-software-for-small-business",
+   "title": "11 Best Help Desk Software for Small Businesses | BoldDesk",
+   "page_age": "October 23, 2024"
+  },
+  {
+   "url": "https://sourceforge.net/software/help-desk/for-small-business/",
+   "title": "Best Small Business Help Desk Software of 2026 - Reviews & Comparison",
+   "page_age": null
+  },
+  {
+   "url": "https://supportbee.com/blog/best-help-desk-software-for-small-businesses",
+   "title": "10 Best Help Desk Software for Small Businesses (2026)",
+   "page_age": "June 24, 2026"
+  },
+  {
+   "url": "https://thecxlead.com/tools/best-help-desk-software-for-small-business/",
+   "title": "10 Best Help Desk Software For Small Business In 2026",
+   "page_age": "5 days ago"
+  },
+  {
+   "url": "https://www.capterra.com/help-desk-software/",
+   "title": "Best Help Desk Software 2026 | Capterra",
+   "page_age": null
+  }
+ ],
+ "retrieved_hosts": [
+  "featurebase.app",
+  "monday.com",
+  "bolddesk.com",
+  "thecxlead.com",
+  "thecxlead.com",
+  "blog.harmonizehq.com",
+  "outrightcrm.com",
+  "featurebase.app",
+  "monday.com",
+  "bolddesk.com",
+  "sourceforge.net",
+  "supportbee.com",
+  "thecxlead.com",
+  "capterra.com"
+ ],
+ "search_errors": [],
+ "cited": [
+  {
+   "url": "https://supportbee.com/blog/best-help-desk-software-for-small-businesses",
+   "title": "10 Best Help Desk Software for Small Businesses (2026)",
+   "cited_text": "Zoho Desk is a helpdesk software for small business that delivers strong value, especially if you use Zoho CRM, Zoho Projects, or other Zoho apps. The..."
+  },
+  {
+   "url": "https://supportbee.com/blog/best-help-desk-software-for-small-businesses",
+   "title": "10 Best Help Desk Software for Small Businesses (2026)",
+   "cited_text": "... Pricing: Free for up to 3 agents. Paid plans start at $7/user/month. "
+  },
+  {
+   "url": "https://thecxlead.com/tools/best-help-desk-software-for-small-business/",
+   "title": "10 Best Help Desk Software For Small Business In 2026",
+   "cited_text": "Freshdesk is a cloud-based help desk platform designed for small businesses that need to manage customer inquiries across email, chat, phone, and soci..."
+  },
+  {
+   "url": "https://thecxlead.com/tools/best-help-desk-software-for-small-business/",
+   "title": "10 Best Help Desk Software For Small Business In 2026",
+   "cited_text": "Freddy AI Agent uses pre-built agentic workflows to auto-resolve most incoming queries across chat, email, and messaging apps—and it goes live in minu..."
+  },
+  {
+   "url": "https://thecxlead.com/tools/best-help-desk-software/",
+   "title": "10 Best Help Desk Software of 2026: Reviewed & Compared",
+   "cited_text": "Help Scout is a great fit for small to mid-sized support teams that need a straightforward, easy-to-use help desk without a steep learning curve. Help..."
+  },
+  {
+   "url": "https://www.outrightcrm.com/blog/best-help-desk-software-small-business/",
+   "title": "7 Best Help Desk Software for Small Business in 2026",
+   "cited_text": "It combines a shared inbox, ticketing, automation, and an AI agent in one plan that starts at $19 per user per month, without the add-on maze that inf..."
+  },
+  {
+   "url": "https://supportbee.com/blog/best-help-desk-software-for-small-businesses",
+   "title": "10 Best Help Desk Software for Small Businesses (2026)",
+   "cited_text": "Verdict: Hiver is the best help desk software for small businesses that want to stay in Gmail. If your team already lives in Google Workspace, Hiver a..."
+  },
+  {
+   "url": "https://supportbee.com/blog/best-help-desk-software-for-small-businesses",
+   "title": "10 Best Help Desk Software for Small Businesses (2026)",
+   "cited_text": "Best for: Teams that want help desk software for small business without a lengthy setup · SupportBee is a support ticket system that gets your team ha..."
+  },
+  {
+   "url": "https://supportbee.com/blog/best-help-desk-software-for-small-businesses",
+   "title": "10 Best Help Desk Software for Small Businesses (2026)",
+   "cited_text": "... Pricing: Starts at $20/user/month. Includes knowledge base and customer portal at no extra cost. "
+  },
+  {
+   "url": "https://www.outrightcrm.com/blog/best-help-desk-software-small-business/",
+   "title": "7 Best Help Desk Software for Small Business in 2026",
+   "cited_text": "Spiceworks Cloud Help Desk is the best free help desk software, offering unlimited tickets and end users at no cost, supported by ads.\n\n"
+  },
+  {
+   "url": "https://www.outrightcrm.com/blog/best-help-desk-software-small-business/",
+   "title": "7 Best Help Desk Software for Small Business in 2026",
+   "cited_text": "Zendesk is the better pick for larger teams that need every channel and deep customization, at a considerably higher total cost. "
+  },
+  {
+   "url": "https://monday.com/blog/service/small-business-help-desk-software/",
+   "title": "Top 12 small business help desk software options in 2026",
+   "cited_text": "Small business help desk software centralizes customer conversations so teams can manage support consistently. The best tools reduce manual work with ..."
+  }
+ ],
+ "cited_hosts": [
+  "supportbee.com",
+  "supportbee.com",
+  "thecxlead.com",
+  "thecxlead.com",
+  "thecxlead.com",
+  "outrightcrm.com",
+  "supportbee.com",
+  "supportbee.com",
+  "supportbee.com",
+  "outrightcrm.com",
+  "outrightcrm.com",
+  "monday.com"
+ ],
+ "answer": "Based on multiple 2026 reviews, here's a rundown of the top help desk software options for small businesses, along with what makes each one stand out:\n\n## Top Picks\n\n**Zoho Desk** – A favorite for budget-conscious teams already using other Zoho products. It delivers strong value, especially if you use Zoho CRM, Zoho Projects, or other Zoho apps, with tight integration and aggressive pricing. It's free for up to 3 agents, with paid plans starting at $7/user/month — making it one of the cheapest entry points available.\n\n**Freshdesk** – Great for multichannel support without a steep learning curve. It's a cloud-based platform designed for small businesses that need to manage customer inquiries across email, chat, phone, and social channels without a large IT budget. Its standout feature is Freddy AI: the AI Agent uses pre-built agentic workflows to auto-resolve most incoming queries and goes live in minutes.\n\n**Help Scout** – Best if you want something simple and email-centric. It's a great fit for small to mid-sized support teams that need a straightforward, easy-to-use help desk without a steep learning curve, thanks to no-code workflow automation that handles repetitive routing and tagging.\n\n**HelpDesk** – A strong all-in-one value pick. It combines a shared inbox, ticketing, automation, and an AI agent in one plan starting at $19 per user per month, without the add-on maze that inflates competitors' bills.\n\n**Hiver** – Ideal if your team lives in Gmail/Google Workspace. It's the best help desk software for small businesses that want to stay in Gmail — if your team already lives in Google Workspace, Hiver adds structure without disruption.\n\n**SupportBee** – Best for fast, no-training setup. It's a support ticket system that gets your team handling tickets in minutes, with an interface that looks and feels like email, so your team can start working right away without training. Pricing starts at $20/user/month and includes a knowledge base and customer portal at no extra cost.\n\n**Spiceworks Cloud Help Desk** – Best free option. It offers unlimited tickets and end users at no cost, supported by ads — a solid pick for internal IT teams with no budget.\n\n**Zendesk** – Best if you plan to scale. It's the better pick for larger teams that need every channel and deep customization, at a considerably higher total cost.\n\n## How to Choose\nSmall business help desk software centralizes customer conversations so teams can manage support consistently, reducing manual work with automation and self-service. Ease of setup and everyday usability matter more than advanced features for most small businesses, and AI is most valuable when it saves time on triage, responses, and reporting rather than adding complexity.\n\n**Bottom line:** If you want the cheapest entry point, go **Zoho Desk**. For simplicity and email-based support, **Help Scout** or **Hiver** (if you're on Gmail) are great. If you want strong AI automation baked in, **Freshdesk** or **HelpDesk** are worth a look. And if cost is your only constraint, **Spiceworks** is free.",
+ "usage": {
+  "input": 19006,
+  "output": 1456,
+  "searches": 2,
+  "cost_usd": 0.0463
+ }
+}

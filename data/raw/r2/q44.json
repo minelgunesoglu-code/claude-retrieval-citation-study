@@ -1,0 +1,201 @@
+{
+ "run": 2,
+ "qid": 44,
+ "intent": "alternatives",
+ "query": "Slack alternatives for small teams",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best Slack alternatives for small teams 2026",
+  "Slack alternatives small business pricing comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://zapier.com/blog/slack-alternatives/",
+   "title": "The 5 best Slack alternatives for businesses in 2026",
+   "page_age": "January 23, 2026"
+  },
+  {
+   "url": "https://www.donkey.support/blog/best-slack-alternatives-small-teams",
+   "title": "The 8 Best Slack Alternatives for Small Teams in 2026",
+   "page_age": "March 30, 2026"
+  },
+  {
+   "url": "https://marketingcasestudy.io/alternatives/slack/",
+   "title": "15 Best Slack Alternatives in 2026 (Tested and Ranked)",
+   "page_age": "April 26, 2026"
+  },
+  {
+   "url": "https://www.smashingapps.com/best-slack-alternatives-in-2026/",
+   "title": "Best Slack Alternatives in 2026 - Free and Paid Team Chat Tools Compared - SmashingApps.com",
+   "page_age": "August 3, 2026"
+  },
+  {
+   "url": "https://bknddevelopment.com/marketing/best-slack-alternatives/",
+   "title": "Best Slack Alternatives in 2026: 10 Team Chat Tools Compared | Marketing Hub | BKND Development",
+   "page_age": "March 10, 2026"
+  },
+  {
+   "url": "https://listicler.com/alternatives/slack-alternatives",
+   "title": "Slack Alternatives That Are Actually Free for Small Teams (2026) | Listicler",
+   "page_age": "May 20, 2026"
+  },
+  {
+   "url": "https://techsifted.com/comparisons/slack-alternative-2026/",
+   "title": "Best Slack Alternatives 2026: 7 Team Chat Apps Worth Switching To | TechSifted",
+   "page_age": "July 9, 2026"
+  },
+  {
+   "url": "https://zapier.com/blog/slack-alternatives/",
+   "title": "The 5 best Slack alternatives for businesses in 2026",
+   "page_age": "January 23, 2026"
+  },
+  {
+   "url": "https://pumble.com/best-slack-alternatives",
+   "title": "Discover the 8 Best Slack Alternatives for 2026",
+   "page_age": null
+  },
+  {
+   "url": "https://resources.rework.com/tools/productivity/best-slack-alternatives",
+   "title": "\"12 Best Slack Alternatives in 2026 (Free & Paid, Compared)\"",
+   "page_age": null
+  },
+  {
+   "url": "https://www.rock.so/blog/15-slack-alternatives",
+   "title": "20 Best Slack Alternatives for Team Messaging (2026) - Rock",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://marketingcasestudy.io/alternatives/slack/",
+   "title": "15 Best Slack Alternatives in 2026 (Tested and Ranked)",
+   "page_age": "April 26, 2026"
+  },
+  {
+   "url": "https://www.itqlick.com/slack/pricing",
+   "title": "How Much Does Slack Cost in 2026? | ITQlick",
+   "page_age": "June 27, 2026"
+  },
+  {
+   "url": "https://remotewize.com/slack-alternatives/",
+   "title": "Top 11 Affordable Slack Alternatives That Are Actually Reliable (2026)",
+   "page_age": "February 17, 2026"
+  },
+  {
+   "url": "https://investorshangout.com/best-slack-alternatives-for-business-features-pricing-compared-519224-/",
+   "title": "Best Slack Alternatives for Business: Features & Pricing Compared - Investors Hangout",
+   "page_age": "February 27, 2026"
+  },
+  {
+   "url": "https://comparetiers.com/alternatives/slack",
+   "title": "Best Slack Alternatives & Pricing (2026) | CompareTiers",
+   "page_age": "June 22, 2026"
+  },
+  {
+   "url": "https://www.g2.com/products/thinktime/pricing",
+   "title": "2026 Best Software Awards are here!See the list",
+   "page_age": null
+  }
+ ],
+ "retrieved_hosts": [
+  "zapier.com",
+  "donkey.support",
+  "marketingcasestudy.io",
+  "smashingapps.com",
+  "bknddevelopment.com",
+  "listicler.com",
+  "techsifted.com",
+  "zapier.com",
+  "pumble.com",
+  "resources.rework.com",
+  "rock.so",
+  "marketingcasestudy.io",
+  "itqlick.com",
+  "remotewize.com",
+  "investorshangout.com",
+  "comparetiers.com",
+  "g2.com"
+ ],
+ "cited": [
+  {
+   "url": "https://zapier.com/blog/slack-alternatives/",
+   "title": "The 5 best Slack alternatives for businesses in 2026",
+   "cited_text": "Microsoft Teams pricing: From $4/month/person (billed annually) to use Teams on its own; from $6/month/user (billed annually) for Microsoft 365 Busine..."
+  },
+  {
+   "url": "https://marketingcasestudy.io/alternatives/slack/",
+   "title": "15 Best Slack Alternatives in 2026 (Tested and Ranked)",
+   "cited_text": "A 25-person team on Slack Pro pays ~$2,175/year. The same team on Microsoft 365 Business Basic pays ~$1,800/year and gets email, OneDrive, SharePoint,..."
+  },
+  {
+   "url": "https://marketingcasestudy.io/alternatives/slack/",
+   "title": "15 Best Slack Alternatives in 2026 (Tested and Ranked)",
+   "cited_text": "The best free option is Pumble. It gives unlimited users, unlimited message history, and video calling on the free tier. \n\n"
+  },
+  {
+   "url": "https://pumble.com/best-slack-alternatives",
+   "title": "Discover the 8 Best Slack Alternatives for 2026",
+   "cited_text": "Pricing: Free plan available; paid plans from $2.49 per user per month (billed annually) Standout feature: Unlimited message history, even on the free..."
+  },
+  {
+   "url": "https://techsifted.com/comparisons/slack-alternative-2026/",
+   "title": "Best Slack Alternatives 2026: 7 Team Chat Apps Worth Switching To | TechSifted",
+   "cited_text": "For a small business already on Google Workspace: Google Chat, because it’s included. "
+  },
+  {
+   "url": "https://zapier.com/blog/slack-alternatives/",
+   "title": "The 5 best Slack alternatives for businesses in 2026",
+   "cited_text": "Google Chat's interface follows the same design and organization principles as the rest of Google's apps, so there's almost no learning curve. "
+  },
+  {
+   "url": "https://bknddevelopment.com/marketing/best-slack-alternatives/",
+   "title": "Best Slack Alternatives in 2026: 10 Team Chat Tools Compared | Marketing Hub | BKND Development",
+   "cited_text": "Chanty is a lightweight Slack alternative that focuses on simplicity. It combines messaging with a built-in task manager, which means you can turn any..."
+  },
+  {
+   "url": "https://bknddevelopment.com/marketing/best-slack-alternatives/",
+   "title": "Best Slack Alternatives in 2026: 10 Team Chat Tools Compared | Marketing Hub | BKND Development",
+   "cited_text": "Pricing: Free plan for up to 5 users with unlimited message history. Business plan at $4 per user per month billed annually. Who it is for: Small team..."
+  },
+  {
+   "url": "https://www.smashingapps.com/best-slack-alternatives-in-2026/",
+   "title": "Best Slack Alternatives in 2026 - Free and Paid Team Chat Tools Compared - SmashingApps.com",
+   "cited_text": "Discord’s free tier is the most generous of any team communication tool in 2026 — what Slack charges $7.25/user/month for, Discord provides at no cost..."
+  },
+  {
+   "url": "https://www.donkey.support/blog/best-slack-alternatives-small-teams",
+   "title": "The 8 Best Slack Alternatives for Small Teams in 2026",
+   "cited_text": "What&#x27;s the best Slack alternative for privacy-conscious teams?+ Mattermost self-hosted gives you the most control: open source code, no third-par..."
+  },
+  {
+   "url": "https://techsifted.com/comparisons/slack-alternative-2026/",
+   "title": "Best Slack Alternatives 2026: 7 Team Chat Apps Worth Switching To | TechSifted",
+   "cited_text": "Mattermost and Rocket.Chat are both self-hosted Slack alternatives with good feature sets. Mattermost is more polished; Rocket.Chat is more customizab..."
+  },
+  {
+   "url": "https://www.donkey.support/blog/best-slack-alternatives-small-teams",
+   "title": "The 8 Best Slack Alternatives for Small Teams in 2026",
+   "cited_text": "Can I migrate from Slack to another platform easily?+ Slack lets you export your message history (with some plan limitations on what's included). Matt..."
+  }
+ ],
+ "cited_hosts": [
+  "zapier.com",
+  "marketingcasestudy.io",
+  "marketingcasestudy.io",
+  "pumble.com",
+  "techsifted.com",
+  "zapier.com",
+  "bknddevelopment.com",
+  "bknddevelopment.com",
+  "smashingapps.com",
+  "donkey.support",
+  "techsifted.com",
+  "donkey.support"
+ ],
+ "answer": "## Slack Alternatives for Small Teams (2026)\n\nHere's a breakdown of the best options based on your team's specific needs:\n\n### 🏆 Best Overall Picks\n\n**Microsoft Teams** — Best if you're already on Microsoft 365\nPricing starts from $4/month/person (billed annually) to use Teams on its own, or from $6/month/user for Microsoft 365 Business Basic, which includes Teams plus core Microsoft apps like OneDrive, Word, and Excel. This makes it very cost-competitive — a 25-person team on Slack Pro pays roughly $2,175/year, while the same team on Microsoft 365 Business Basic pays about $1,800/year and also gets email, OneDrive, SharePoint, and web Office apps.\n\n**Pumble** — Best free/cheap option\nPumble is considered the best free option, offering unlimited users, unlimited message history, and video calling on the free tier. Paid plans start from $2.49 per user per month (billed annually), and it imposes no limitations on message history or number of users — a direct fix for Slack's history cap.\n\n**Google Chat** — Best if you're on Google Workspace\nFor a small business already on Google Workspace, Google Chat is the natural choice because it's included. Its interface follows the same design and organization principles as the rest of Google's apps, so there's almost no learning curve.\n\n### 💰 Budget-Friendly Options\n\n**Chanty** — Great for very small teams\nChanty is a lightweight Slack alternative that focuses on simplicity, combining messaging with a built-in task manager so you can turn any message into a task without leaving the app, with a clean, easy-to-learn interface. It offers a free plan for up to 5 users with unlimited message history, and a Business plan at $4/user/month billed annually — ideal for teams under 20 people.\n\n**Discord** — Best free tier for informal teams\nDiscord's free tier is the most generous of any team communication tool, offering at no cost what Slack charges for — though it lacks enterprise features like SSO and audit logs, and its gaming-community associations can create friction in professional contexts.\n\n### 🔒 Self-Hosted / Privacy-Focused\n\n**Mattermost** — Best for security-conscious teams\nFor privacy-conscious teams, Mattermost self-hosted gives the most control: open source code, no third-party cloud, and full data ownership. It's a self-hosted Slack alternative with a good feature set — more polished than Rocket.Chat, which is more customizable in comparison.\n\n### Quick Comparison Table\n\n| Tool | Free Tier | Paid Starting Price | Best For |\n|------|-----------|---------------------|----------|\n| Pumble | Unlimited history/users | $2.49/user/mo | Cheapest full-featured option |\n| Chanty | 5 users, unlimited history | $4/user/mo | Very small teams w/ task management |\n| MS Teams | Limited | $4-6/user/mo | Microsoft 365 users |\n| Google Chat | Included w/ Workspace | Workspace pricing | Google Workspace users |\n| Discord | Very generous | Free (mostly) | Informal/budget-first teams |\n| Mattermost | Self-host only | Self-hosted from $3.50/user/mo | Privacy/security focus |\n\n### 💡 Migration Tip\nSlack lets you export your message history, and tools like Mattermost and Rocket.Chat have import tools for these exports. The actual migration is manageable for small teams — the harder part is changing habits, so plan a one or two week overlap period before fully switching.\n\n**Bottom line**: If cost is your main driver, go with **Pumble** or **Chanty**. If you're already paying for Microsoft or Google's suite, use **Teams** or **Google Chat** since they're essentially free additions. If data privacy is critical, **Mattermost** (self-hosted) is the way to go.",
+ "usage": {
+  "input": 21845,
+  "output": 1767,
+  "searches": 2,
+  "cost_usd": 0.0507
+ }
+}

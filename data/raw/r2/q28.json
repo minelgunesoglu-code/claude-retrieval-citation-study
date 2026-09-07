@@ -1,0 +1,176 @@
+{
+ "run": 2,
+ "qid": 28,
+ "intent": "comparison",
+ "query": "Slack vs Microsoft Teams",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "Slack vs Microsoft Teams 2026 comparison pricing features"
+ ],
+ "retrieved": [
+  {
+   "url": "https://nuacom.com/slack-vs-teams-comparison-for-best-business-collaboration-tools/",
+   "title": "Slack vs Teams: 2025/2026 Comparison for Best Business Collaboration Tools",
+   "page_age": "May 13, 2026"
+  },
+  {
+   "url": "https://www.cloudfuze.com/slack-vs-teams-which-is-best-for-your-business-collaboration/",
+   "title": "Slack vs Teams: Which is Better for Your Business in 2026?",
+   "page_age": "July 13, 2026"
+  },
+  {
+   "url": "https://slack.com/compare/slack-vs-teams",
+   "title": "Slack vs Microsoft Teams: Compare Features, Pricing & Security | Slack",
+   "page_age": null
+  },
+  {
+   "url": "https://www.chanty.com/blog/slack-vs-microsoft-teams/",
+   "title": "Slack vs Microsoft Teams - The Ultimate Comparison | Chanty",
+   "page_age": "June 22, 2026"
+  },
+  {
+   "url": "https://toolradar.com/blog/slack-vs-microsoft-teams",
+   "title": "Slack vs Microsoft Teams (2026): Pricing, AI & Feature Comparison | Toolradar Blog",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://comparetiers.com/compare/slack-vs-microsoft-teams",
+   "title": "Microsoft Teams vs Slack Pricing 2026 | CompareTiers",
+   "page_age": "March 31, 2026"
+  },
+  {
+   "url": "https://www.getpricepulse.com/companies/slack-vs-microsoft-teams-pricing.html",
+   "title": "Slack vs Microsoft Teams Pricing 2026 — Full Comparison & Cost Analysis | PricePulse",
+   "page_age": "May 13, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "nuacom.com",
+  "cloudfuze.com",
+  "slack.com",
+  "chanty.com",
+  "toolradar.com",
+  "comparetiers.com",
+  "getpricepulse.com"
+ ],
+ "cited": [
+  {
+   "url": "https://www.getpricepulse.com/companies/slack-vs-microsoft-teams-pricing.html",
+   "title": "Slack vs Microsoft Teams Pricing 2026 — Full Comparison & Cost Analysis | PricePulse",
+   "cited_text": "Slack Free: Unlimited channels, direct messages, 90 days message history, basic integrations. No time limit on calls. "
+  },
+  {
+   "url": "https://toolradar.com/blog/slack-vs-microsoft-teams",
+   "title": "Slack vs Microsoft Teams (2026): Pricing, AI & Feature Comparison | Toolradar Blog",
+   "cited_text": "Pro stayed at $7.25/user/mo annual. "
+  },
+  {
+   "url": "https://toolradar.com/blog/slack-vs-microsoft-teams",
+   "title": "Slack vs Microsoft Teams (2026): Pricing, AI & Feature Comparison | Toolradar Blog",
+   "cited_text": "Business+ stayed at $12.50/user/mo annual. "
+  },
+  {
+   "url": "https://toolradar.com/blog/slack-vs-microsoft-teams",
+   "title": "Slack vs Microsoft Teams (2026): Pricing, AI & Feature Comparison | Toolradar Blog",
+   "cited_text": "The big pricing shift happened mid-2025: Slack killed the standalone AI add-on ($10/user/mo) and folded AI features into every paid plan. "
+  },
+  {
+   "url": "https://toolradar.com/blog/slack-vs-microsoft-teams",
+   "title": "Slack vs Microsoft Teams (2026): Pricing, AI & Feature Comparison | Toolradar Blog",
+   "cited_text": "The standalone free plan exists with unlimited chat, 60-minute group calls, and 5GB storage. "
+  },
+  {
+   "url": "https://toolradar.com/blog/slack-vs-microsoft-teams",
+   "title": "Slack vs Microsoft Teams (2026): Pricing, AI & Feature Comparison | Toolradar Blog",
+   "cited_text": "But most organizations get Teams through Microsoft 365 Business Basic ($6/user/mo, rising to $7 in July 2026), which adds 1TB storage, meeting recordi..."
+  },
+  {
+   "url": "https://toolradar.com/blog/slack-vs-microsoft-teams",
+   "title": "Slack vs Microsoft Teams (2026): Pricing, AI & Feature Comparison | Toolradar Blog",
+   "cited_text": "Calling Teams \"free\" is technically true but misleading, you're usually paying for it through your Microsoft subscription. "
+  },
+  {
+   "url": "https://toolradar.com/blog/slack-vs-microsoft-teams",
+   "title": "Slack vs Microsoft Teams (2026): Pricing, AI & Feature Comparison | Toolradar Blog",
+   "cited_text": "Meanwhile, Microsoft announced M365 price increases effective July 1, 2026. \n\nBusiness Basic jumps from $6 to $7/user/mo, and Business Standard from $..."
+  },
+  {
+   "url": "https://nuacom.com/slack-vs-teams-comparison-for-best-business-collaboration-tools/",
+   "title": "Slack vs Teams: 2025/2026 Comparison for Best Business Collaboration Tools",
+   "cited_text": "The key distinction: Slack charges for communication, while Microsoft prices Teams as part of comprehensive productivity bundles, making total cost co..."
+  },
+  {
+   "url": "https://toolradar.com/blog/slack-vs-microsoft-teams",
+   "title": "Slack vs Microsoft Teams (2026): Pricing, AI & Feature Comparison | Toolradar Blog",
+   "cited_text": "The net effect: Slack AI is now included at no extra cost, while Microsoft Copilot Business adds $18-21/user/mo on top of your Teams license (Enterpri..."
+  },
+  {
+   "url": "https://slack.com/compare/slack-vs-teams",
+   "title": "Slack vs Microsoft Teams: Compare Features, Pricing & Security | Slack",
+   "cited_text": "Microsoft Copilot is built for the Microsoft 365 ecosystem and works well when your data lives there. For teams working across a broader mix of tools,..."
+  },
+  {
+   "url": "https://slack.com/compare/slack-vs-teams",
+   "title": "Slack vs Microsoft Teams: Compare Features, Pricing & Security | Slack",
+   "cited_text": "Slack is built to be agent-friendly from the ground up — you can add agents to channels, automate workflows, and connect to tools across your entire s..."
+  },
+  {
+   "url": "https://www.getpricepulse.com/companies/slack-vs-microsoft-teams-pricing.html",
+   "title": "Slack vs Microsoft Teams Pricing 2026 — Full Comparison & Cost Analysis | PricePulse",
+   "cited_text": "Slack has 2,000+ integrations via Zapier and native apps. Teams has 500+ native integrations but fewer third-party options. \n\n"
+  },
+  {
+   "url": "https://www.getpricepulse.com/companies/slack-vs-microsoft-teams-pricing.html",
+   "title": "Slack vs Microsoft Teams Pricing 2026 — Full Comparison & Cost Analysis | PricePulse",
+   "cited_text": "Slack's native video calling is limited on the free tier. Teams offers full-featured video conferencing (up to 300 participants) across all tiers, mat..."
+  },
+  {
+   "url": "https://www.cloudfuze.com/slack-vs-teams-which-is-best-for-your-business-collaboration/",
+   "title": "Slack vs Teams: Which is Better for Your Business in 2026?",
+   "cited_text": "The major difference is that you can access the full Microsoft Office productivity suite and phone support with Microsoft Teams. Slack is a communicat..."
+  },
+  {
+   "url": "https://slack.com/compare/slack-vs-teams",
+   "title": "Slack vs Microsoft Teams: Compare Features, Pricing & Security | Slack",
+   "cited_text": "... Slack&#x27;s search is purpose-built for conversation-first work — surfacing the right message, file, or thread even across years of history and c..."
+  },
+  {
+   "url": "https://www.chanty.com/blog/slack-vs-microsoft-teams/",
+   "title": "Slack vs Microsoft Teams - The Ultimate Comparison | Chanty",
+   "cited_text": "Slack Pro plan offers limited storage (10GB per user) and lacks video calls beyond 1:1 without upgrading. "
+  },
+  {
+   "url": "https://www.getpricepulse.com/companies/slack-vs-microsoft-teams-pricing.html",
+   "title": "Slack vs Microsoft Teams Pricing 2026 — Full Comparison & Cost Analysis | PricePulse",
+   "cited_text": "Set up price alerts — free View full pricing tracker · At identical pricing ($12.50/user/mo), Teams is a better deal if you use Microsoft 365 (you get..."
+  }
+ ],
+ "cited_hosts": [
+  "getpricepulse.com",
+  "toolradar.com",
+  "toolradar.com",
+  "toolradar.com",
+  "toolradar.com",
+  "toolradar.com",
+  "toolradar.com",
+  "toolradar.com",
+  "nuacom.com",
+  "toolradar.com",
+  "slack.com",
+  "slack.com",
+  "getpricepulse.com",
+  "getpricepulse.com",
+  "cloudfuze.com",
+  "slack.com",
+  "chanty.com",
+  "getpricepulse.com"
+ ],
+ "answer": "## Slack vs. Microsoft Teams (2026)\n\nBoth are leading team collaboration platforms, but they take different approaches and suit different needs.\n\n### 💰 Pricing\n\n**Slack:**\n- Free plan: Unlimited channels, direct messages, 90 days message history, basic integrations, and no time limit on calls.\n- Pro: stayed at $7.25/user/mo annual\n- Business+: stayed at $12.50/user/mo annual\n- A key 2025 shift: Slack killed the standalone AI add-on ($10/user/mo) and folded AI features into every paid plan.\n\n**Microsoft Teams:**\n- Free plan exists but is limited: unlimited chat, 60-minute group calls, and 5GB storage.\n- Most businesses use it via Microsoft 365: most organizations get Teams through Microsoft 365 Business Basic ($6/user/mo, rising to $7 in July 2026), which adds 1TB storage, meeting recording, and web Office apps.\n- Note the pricing bundling caveat: Calling Teams \"free\" is technically true but misleading, you're usually paying for it through your Microsoft subscription.\n- A broader price hike is coming: Business Basic jumps from $6 to $7/user/mo, and Business Standard from $12.50 to $14/user/mo.\n\n**Bottom line on cost:** The key distinction: Slack charges for communication, while Microsoft prices Teams as part of comprehensive productivity bundles, making total cost comparison complex.\n\n### 🤖 AI Features\n- Slack AI is now bundled in free — no extra charge — while Microsoft Copilot Business adds $18-21/user/mo on top of your Teams license (Enterprise Copilot is $30/user/mo).\n- Ecosystem scope differs: Microsoft Copilot is built for the Microsoft 365 ecosystem and works well when your data lives there; for teams working across a broader mix of tools, Copilot's reach is more limited by comparison.\n- On AI agents: Slack is built to be agent-friendly from the ground up — you can add agents to channels, automate workflows, and connect to tools across your entire stack, regardless of vendor. In Teams, deploying agents typically requires additional Copilot licensing and IT configuration.\n\n### 🔌 Integrations\nSlack has 2,000+ integrations via Zapier and native apps, while Teams has 500+ native integrations but fewer third-party options. If integrations matter most, Slack has the edge.\n\n### 📹 Video Conferencing\nTeams generally wins here: Slack's native video calling is limited on the free tier, while Teams offers full-featured video conferencing (up to 300 participants) across all tiers, matching Zoom quality.\n\n### 🏢 Office/Productivity Suite\nThis is Teams' biggest differentiator: you can access the full Microsoft Office productivity suite and phone support with Microsoft Teams, while Slack is a communication-first platform and does not provide direct phone support or native Office document editing.\n\n### 🔍 Search & Storage\n- Slack's search strength: Slack's search is purpose-built for conversation-first work — surfacing the right message, file, or thread even across years of history and connected apps.\n- Standalone Slack Pro storage is capped: Slack Pro plan offers limited storage (10GB per user) and lacks video calls beyond 1:1 without upgrading.\n\n---\n\n### 🎯 Which Should You Choose?\n\nThe general consensus from multiple comparisons: at identical pricing (~$12.50/user/mo), Teams is a better deal if you already use Microsoft 365 (you get a Slack-like chat replacement plus Office apps), while Slack is better if you want the best chat experience and integrations — for cost alone, it's essentially a tie.\n\n**Choose Slack if:** You want superior third-party integrations, a more polished chat-first UX, built-in AI at no extra cost, and you're not tied to the Microsoft ecosystem.\n\n**Choose Microsoft Teams if:** Your organization already runs on Microsoft 365/Office, you need robust native video conferencing, and you want an all-in-one bundle with productivity apps included.\n\nWould you like a deeper dive into any specific area (e.g., security/compliance, mobile experience, or enterprise-tier features)?",
+ "usage": {
+  "input": 12605,
+  "output": 1950,
+  "searches": 1,
+  "cost_usd": 0.0324
+ }
+}

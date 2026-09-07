@@ -1,0 +1,189 @@
+{
+ "run": 1,
+ "qid": 21,
+ "intent": "recommendation",
+ "query": "best invoicing software for agencies",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best invoicing software for agencies 2026",
+  "best invoicing software for creative agencies"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.plutio.com/solutions/agencies/invoicing",
+   "title": "Best Invoicing Software for Agencies in 2026",
+   "page_age": "February 3, 2026"
+  },
+  {
+   "url": "https://agiled.app/blog/best-invoicing-software-for-marketing-agencies",
+   "title": "12 Best Invoicing Software for Marketing Agencies [2026] | Agiled",
+   "page_age": "April 16, 2026"
+  },
+  {
+   "url": "https://agiled.app/blog/best-invoicing-software-for-agencies",
+   "title": "12 Best Invoicing Software for Agencies [2026 Ranked] | Agiled",
+   "page_age": "April 16, 2026"
+  },
+  {
+   "url": "https://swellsystem.com/best-invoicing-software-agencies/",
+   "title": "Best Invoicing Software for Agencies (2026): 8 Tools Compared",
+   "page_age": "May 7, 2026"
+  },
+  {
+   "url": "https://aviy.ai/blog/best-invoicing-software-for-agencies",
+   "title": "Best Invoicing Software for Agencies (2026 Buyer's Guide) | Aviy",
+   "page_age": "June 23, 2026"
+  },
+  {
+   "url": "https://ustechautomations.com/resources/blog/automate-best-invoicing-software-for-marketing-agencies-2026",
+   "title": "8 Best Invoicing Software for Marketing Agencies 2026 | US Tech Automations",
+   "page_age": "June 1, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "plutio.com",
+  "agiled.app",
+  "agiled.app",
+  "swellsystem.com",
+  "aviy.ai",
+  "ustechautomations.com"
+ ],
+ "cited": [
+  {
+   "url": "https://aviy.ai/blog/best-invoicing-software-for-agencies",
+   "title": "Best Invoicing Software for Agencies (2026 Buyer's Guide) | Aviy",
+   "cited_text": "Agencies are not freelancers with bigger numbers. You juggle multiple clients, layered retainers, project milestones, pass-through costs, and a team t..."
+  },
+  {
+   "url": "https://swellsystem.com/best-invoicing-software-agencies/",
+   "title": "Best Invoicing Software for Agencies (2026): 8 Tools Compared",
+   "cited_text": "... FreshBooks is one of the most popular invoicing solutions for small to mid-sized agencies, and for good reason. It’s designed with service busines..."
+  },
+  {
+   "url": "https://swellsystem.com/best-invoicing-software-agencies/",
+   "title": "Best Invoicing Software for Agencies (2026): 8 Tools Compared",
+   "cited_text": "... Best For: Agencies with 5-30 team members that want solid invoicing plus project tracking without needing full accounting capabilities. "
+  },
+  {
+   "url": "https://swellsystem.com/best-invoicing-software-agencies/",
+   "title": "Best Invoicing Software for Agencies (2026): 8 Tools Compared",
+   "cited_text": "... QuickBooks is the gold standard for accounting and financial management. \n\n"
+  },
+  {
+   "url": "https://agiled.app/blog/best-invoicing-software-for-agencies",
+   "title": "12 Best Invoicing Software for Agencies [2026 Ranked] | Agiled",
+   "cited_text": "Tradeoff: QuickBooks is an accounting platform with invoicing features, not a billing platform with accounting features. Retainer and milestone billin..."
+  },
+  {
+   "url": "https://agiled.app/blog/best-invoicing-software-for-marketing-agencies",
+   "title": "12 Best Invoicing Software for Marketing Agencies [2026] | Agiled",
+   "cited_text": "Best for: Agencies with 10+ clients that need invoicing integrated with full accounting, agencies with a bookkeeper or accountant who requires QuickBo..."
+  },
+  {
+   "url": "https://agiled.app/blog/best-invoicing-software-for-agencies",
+   "title": "12 Best Invoicing Software for Agencies [2026 Ranked] | Agiled",
+   "cited_text": "Pricing (2026): Simple Start at $38/month, Essentials at $75/month (3 seats), Plus at $115/month (5 users), Advanced at $275/month (25 users). "
+  },
+  {
+   "url": "https://agiled.app/blog/best-invoicing-software-for-marketing-agencies",
+   "title": "12 Best Invoicing Software for Marketing Agencies [2026] | Agiled",
+   "cited_text": "Note: Intuit announced a 15-25% price increase effective May 1, 2026, across all tiers. "
+  },
+  {
+   "url": "https://agiled.app/blog/best-invoicing-software-for-agencies",
+   "title": "12 Best Invoicing Software for Agencies [2026 Ranked] | Agiled",
+   "cited_text": "Xero is QuickBooks' main global competitor, with particular strength in the UK, Australia, and New Zealand markets.\n\n"
+  },
+  {
+   "url": "https://swellsystem.com/best-invoicing-software-agencies/",
+   "title": "Best Invoicing Software for Agencies (2026): 8 Tools Compared",
+   "cited_text": "Best For: Global agencies, those needing multi-currency invoicing, or agencies in regions where Xero has strong local integration. "
+  },
+  {
+   "url": "https://ustechautomations.com/resources/blog/automate-best-invoicing-software-for-marketing-agencies-2026",
+   "title": "8 Best Invoicing Software for Marketing Agencies 2026 | US Tech Automations",
+   "cited_text": "TL;DR: Pick Productive or Scoro if margin-per-account visibility is the goal; pick QuickBooks or Xero if you primarily need clean books and light invo..."
+  },
+  {
+   "url": "https://ustechautomations.com/resources/blog/automate-best-invoicing-software-for-marketing-agencies-2026",
+   "title": "8 Best Invoicing Software for Marketing Agencies 2026 | US Tech Automations",
+   "cited_text": "Purpose-built agency tools (Productive, Scoro) win on margin visibility; accounting-first tools (QuickBooks, Xero) win on bookkeeping; orchestration w..."
+  },
+  {
+   "url": "https://ustechautomations.com/resources/blog/automate-best-invoicing-software-for-marketing-agencies-2026",
+   "title": "8 Best Invoicing Software for Marketing Agencies 2026 | US Tech Automations",
+   "cited_text": "Definition: Agency invoicing software converts logged time, retainer terms, project milestones, and pass-through costs into accurate client invoices w..."
+  },
+  {
+   "url": "https://swellsystem.com/best-invoicing-software-agencies/",
+   "title": "Best Invoicing Software for Agencies (2026): 8 Tools Compared",
+   "cited_text": "Here’s a quick recommendation guide: Bootstrapped/Micro Agency: Start with Wave (free) and upgrade to Zoho Invoice ($7/month) as you grow · Small Agen..."
+  },
+  {
+   "url": "https://swellsystem.com/best-invoicing-software-agencies/",
+   "title": "Best Invoicing Software for Agencies (2026): 8 Tools Compared",
+   "cited_text": "Starting Price: Free (with optional paid features) Wave offers free invoicing, accounting, and receipt scanning. It’s an aggressive value play that su..."
+  },
+  {
+   "url": "https://swellsystem.com/best-invoicing-software-agencies/",
+   "title": "Best Invoicing Software for Agencies (2026): 8 Tools Compared",
+   "cited_text": "... Best For: Freelancers, bootstrapped agencies, or micro-agencies (under 5 people) that need basic invoicing and accounting. "
+  },
+  {
+   "url": "https://swellsystem.com/best-invoicing-software-agencies/",
+   "title": "Best Invoicing Software for Agencies (2026): 8 Tools Compared",
+   "cited_text": "... Zoho Invoice is part of the Zoho ecosystem and offers exceptional value at an aggressive price point. If you’re already using other Zoho products,..."
+  },
+  {
+   "url": "https://agiled.app/blog/best-invoicing-software-for-agencies",
+   "title": "12 Best Invoicing Software for Agencies [2026 Ranked] | Agiled",
+   "cited_text": "Agiled starts free with recurring retainer billing, expense markup, multi-currency, CRM, proposals, and time tracking built in. "
+  },
+  {
+   "url": "https://agiled.app/blog/best-invoicing-software-for-agencies",
+   "title": "12 Best Invoicing Software for Agencies [2026 Ranked] | Agiled",
+   "cited_text": "AgencyPro (agencypro.app) is purpose-built for agency operations with retainer burn-down tied to invoicing. "
+  },
+  {
+   "url": "https://www.plutio.com/solutions/agencies/invoicing",
+   "title": "Best Invoicing Software for Agencies in 2026",
+   "cited_text": "Plutio generates invoices from logged time, processes payments through Stripe and PayPal, and follows up on overdue invoices automatically. "
+  },
+  {
+   "url": "https://aviy.ai/blog/best-invoicing-software-for-agencies",
+   "title": "Best Invoicing Software for Agencies (2026 Buyer's Guide) | Aviy",
+   "cited_text": "The agencies that win at billing are not the ones with the most expensive tools; they are the ones that automate the repetitive work and bill consiste..."
+  }
+ ],
+ "cited_hosts": [
+  "aviy.ai",
+  "swellsystem.com",
+  "swellsystem.com",
+  "swellsystem.com",
+  "agiled.app",
+  "agiled.app",
+  "agiled.app",
+  "agiled.app",
+  "agiled.app",
+  "swellsystem.com",
+  "ustechautomations.com",
+  "ustechautomations.com",
+  "ustechautomations.com",
+  "swellsystem.com",
+  "swellsystem.com",
+  "swellsystem.com",
+  "swellsystem.com",
+  "agiled.app",
+  "agiled.app",
+  "plutio.com",
+  "aviy.ai"
+ ],
+ "answer": "## Best Invoicing Software for Agencies (2026)\n\nAgency billing is different from typical small-business invoicing because it needs to handle retainers, tracked time, project milestones, and pass-through costs simultaneously. Agencies are not freelancers with bigger numbers — you juggle multiple clients, layered retainers, project milestones, pass-through costs, and a team that all touch the billing process. Here's how the top tools stack up depending on your agency's size and needs:\n\n### 1. **FreshBooks** — Best all-around for small-to-mid agencies\nFreshBooks is one of the most popular invoicing solutions for small to mid-sized agencies, designed with service businesses in mind rather than being a generic accounting tool adapted for invoicing. It's best for agencies with 5-30 team members that want solid invoicing plus project tracking without needing full accounting capabilities.\n\n### 2. **QuickBooks Online** — Best if you need full accounting + invoicing\nQuickBooks is the gold standard for accounting and financial management. However, it's an accounting platform with invoicing features, not a billing platform with accounting features — retainer and milestone billing workflows can feel bolted on. It's best for agencies with 10+ clients that need invoicing integrated with full accounting, or those preparing for audit or seeking financing where GAAP-compliant books are required. Pricing runs from Simple Start at $38/month up to Advanced at $275/month (25 users), with a note that Intuit announced a 15-25% price increase effective May 1, 2026, across all tiers.\n\n### 3. **Xero** — Best for international agencies\nXero is QuickBooks' main global competitor, with particular strength in the UK, Australia, and New Zealand markets. It's best for global agencies, those needing multi-currency invoicing, or agencies in regions where Xero has strong local integration.\n\n### 4. **Productive / Scoro** — Best for margin visibility on retainer/project accounts\nIf profitability tracking matters as much as billing, pick Productive or Scoro if margin-per-account visibility is the goal. These are purpose-built agency tools that win on margin visibility, tying logged time, retainer terms, project milestones, and pass-through costs into accurate client invoices while preserving visibility into account profitability.\n\n### 5. **Wave / Zoho Invoice** — Best for bootstrapped or micro-agencies\nFor very small shops: start with Wave (free) and upgrade to Zoho Invoice ($7/month) as you grow. Wave offers free invoicing, accounting, and receipt scanning — an aggressive value play with quality software at no cost for core invoicing, best for freelancers, bootstrapped agencies, or micro-agencies (under 5 people) that need basic invoicing and accounting. Zoho Invoice offers exceptional value at an aggressive price point, and if you're already using other Zoho products, it integrates seamlessly.\n\n### 6. **Plutio / Agiled / AgencyPro** — Best all-in-one platforms\nIf you want invoicing bundled with proposals, CRM, and time tracking in one subscription: Agiled starts free with recurring retainer billing, expense markup, multi-currency, CRM, proposals, and time tracking built in. Similarly, AgencyPro is purpose-built for agency operations with retainer burn-down tied to invoicing. Plutio positions itself around connected billing too — it generates invoices from logged time, processes payments through Stripe and PayPal, and follows up on overdue invoices automatically.\n\n### Quick Decision Guide\n- **Micro/bootstrapped agency (1-5 people):** Wave (free) → Zoho Invoice\n- **Small agency (5-15 people):** FreshBooks or an all-in-one like Agiled/Plutio\n- **Growing agency (10-30+ people) needing real accounting:** QuickBooks Online (or Xero if international)\n- **Agencies focused on account profitability/margins:** Productive or Scoro\n\n**Bottom line:** The agencies that win at billing aren't the ones with the most expensive tools — they're the ones that automate repetitive work and bill consistently. The best invoicing software is whichever one turns monthly billing into a reliable, near-automatic engine for your cash flow. For most small-to-mid agencies, **FreshBooks** hits the best balance of ease-of-use and agency-specific features; larger agencies needing deep financial reporting should lean toward **QuickBooks** or **Xero**, while agencies obsessed with account profitability should look at **Productive** or **Scoro**.",
+ "usage": {
+  "input": 12521,
+  "output": 2138,
+  "searches": 1,
+  "cost_usd": 0.0332
+ }
+}

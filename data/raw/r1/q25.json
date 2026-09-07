@@ -1,0 +1,165 @@
+{
+ "run": 1,
+ "qid": 25,
+ "intent": "recommendation",
+ "query": "best knowledge base software",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best knowledge base software 2026",
+  "top knowledge base software for businesses comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://slite.com/learn/knowledge-base-softwares",
+   "title": "12 Best Knowledge Base Software for 2026 (Tested & Compared)",
+   "page_age": null
+  },
+  {
+   "url": "https://www.producthunt.com/categories/knowledge-base",
+   "title": "The best knowledge base software in 2026 | Product Hunt",
+   "page_age": "6 days ago"
+  },
+  {
+   "url": "https://www.featurebase.app/blog/best-knowledge-base-software",
+   "title": "20 Best Knowledge Base Software for Businesses in 2026",
+   "page_age": "June 4, 2026"
+  },
+  {
+   "url": "https://www.egain.com/best-knowledge-base-software-2026/",
+   "title": "Best Knowledge Base Software 2026",
+   "page_age": "July 27, 2026"
+  },
+  {
+   "url": "https://www.zendesk.com/service/help-center/knowledge-base-software/",
+   "title": "Best 10 knowledge base software for 2026",
+   "page_age": "July 30, 2026"
+  },
+  {
+   "url": "https://www.guideflow.com/blog/best-knowledge-base-software",
+   "title": "15 best knowledge base software tools for 2026 - Guideflow Blog",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://helpjuice.com/blog/knowledge-base-software-buying-guide",
+   "title": "11 Best Knowledge Base Software in 2026 + Buying Guide",
+   "page_age": "July 13, 2026"
+  },
+  {
+   "url": "https://peoplemanagingpeople.com/tools/best-knowledge-base-software/",
+   "title": "10 Best Knowledge Base Software Reviewed in 2026",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://assembly.com/blog/best-knowledge-base-software",
+   "title": "The 7 Best Knowledge Base Software Platforms for 2026 | Assembly",
+   "page_age": "2 weeks ago"
+  }
+ ],
+ "retrieved_hosts": [
+  "slite.com",
+  "producthunt.com",
+  "featurebase.app",
+  "egain.com",
+  "zendesk.com",
+  "guideflow.com",
+  "helpjuice.com",
+  "peoplemanagingpeople.com",
+  "assembly.com"
+ ],
+ "cited": [
+  {
+   "url": "https://slite.com/learn/knowledge-base-softwares",
+   "title": "12 Best Knowledge Base Software for 2026 (Tested & Compared)",
+   "cited_text": "Here&#x27;s our quick rundown of the top contenders for the title of the best knowledge management tool in 2026: Slite is perfect for AI-forward teams..."
+  },
+  {
+   "url": "https://slite.com/learn/knowledge-base-softwares",
+   "title": "12 Best Knowledge Base Software for 2026 (Tested & Compared)",
+   "cited_text": "Notion is a great all-in-one tool perfect for smaller teams, widely used across the board, which makes the adoption fast, but with reduced scalability..."
+  },
+  {
+   "url": "https://slite.com/learn/knowledge-base-softwares",
+   "title": "12 Best Knowledge Base Software for 2026 (Tested & Compared)",
+   "cited_text": "Confluence is great for enterprises already deep in the Atlassian ecosystem. "
+  },
+  {
+   "url": "https://www.featurebase.app/blog/best-knowledge-base-software",
+   "title": "20 Best Knowledge Base Software for Businesses in 2026",
+   "cited_text": "👇 ... Confluence - Best for internal team collaboration and structured documentation, especially for Jira users. \n\n"
+  },
+  {
+   "url": "https://slite.com/learn/knowledge-base-softwares",
+   "title": "12 Best Knowledge Base Software for 2026 (Tested & Compared)",
+   "cited_text": "Nuclino is ideal for small to medium-sized businesses seeking an all-in-one tool that merges knowledge management, project management, and document co..."
+  },
+  {
+   "url": "https://www.zendesk.com/service/help-center/knowledge-base-software/",
+   "title": "Best 10 knowledge base software for 2026",
+   "cited_text": "Slab is a knowledge base and wiki software designed to foster a culture of knowledge-sharing across an entire organization."
+  },
+  {
+   "url": "https://slite.com/learn/knowledge-base-softwares",
+   "title": "12 Best Knowledge Base Software for 2026 (Tested & Compared)",
+   "cited_text": "Zendesk is tailored for large enterprises and expanding customer support teams that need a scalable, multilingual knowledge base equipped with advance..."
+  },
+  {
+   "url": "https://www.zendesk.com/service/help-center/knowledge-base-software/",
+   "title": "Best 10 knowledge base software for 2026",
+   "cited_text": "Zendesk Knowledge helps organizations create, organize, and centralize service content into a single ecosystem that integrates seamlessly with existin..."
+  },
+  {
+   "url": "https://www.featurebase.app/blog/best-knowledge-base-software",
+   "title": "20 Best Knowledge Base Software for Businesses in 2026",
+   "cited_text": "👇 ... Featurebase is one of the best modern and powerful knowledge base tools. It helps you create beautiful product documentation quickly and brings ..."
+  },
+  {
+   "url": "https://www.producthunt.com/categories/knowledge-base",
+   "title": "The best knowledge base software in 2026 | Product Hunt",
+   "cited_text": "Mintlify and GitBook stand out for Git-backed publishing, API documentation, AI search, and controlled access, while Slite emphasizes internal knowled..."
+  },
+  {
+   "url": "https://assembly.com/blog/best-knowledge-base-software",
+   "title": "The 7 Best Knowledge Base Software Platforms for 2026 | Assembly",
+   "cited_text": "Here's what to look for in knowledge base software: Search functionality: Your knowledge base is only useful if people can find what they need quickly..."
+  },
+  {
+   "url": "https://assembly.com/blog/best-knowledge-base-software",
+   "title": "The 7 Best Knowledge Base Software Platforms for 2026 | Assembly",
+   "cited_text": "Content organization and tagging: Good platforms let you organize articles into categories, apply tags, and build a structure that makes sense for you..."
+  },
+  {
+   "url": "https://assembly.com/blog/best-knowledge-base-software",
+   "title": "The 7 Best Knowledge Base Software Platforms for 2026 | Assembly",
+   "cited_text": "Permissions and access controls: Not all content is meant for the same audience, and the right platform should let you control who sees what. Look for..."
+  },
+  {
+   "url": "https://helpjuice.com/blog/knowledge-base-software-buying-guide",
+   "title": "11 Best Knowledge Base Software in 2026 + Buying Guide",
+   "cited_text": "The best knowledge base software is the one your team will actually use consistently. When making your final call, weigh these factors against each ot..."
+  }
+ ],
+ "cited_hosts": [
+  "slite.com",
+  "slite.com",
+  "slite.com",
+  "featurebase.app",
+  "slite.com",
+  "zendesk.com",
+  "slite.com",
+  "zendesk.com",
+  "featurebase.app",
+  "producthunt.com",
+  "assembly.com",
+  "assembly.com",
+  "assembly.com",
+  "helpjuice.com"
+ ],
+ "answer": "# Best Knowledge Base Software (2026)\n\nThere's no single \"best\" tool — the right choice depends on whether you need an **internal team wiki**, a **customer-facing help center**, or **developer documentation**. Here's a breakdown of top options based on current comparisons:\n\n## For Internal Team Knowledge & Collaboration\n- **Slite** – perfect for AI-forward teams that need a single source of truth for the humans and AI agents as a self-maintaining knowledge base that keeps your documents always up-to-date\n- **Notion** – a great all-in-one tool perfect for smaller teams, widely used across the board, which makes the adoption fast, but with reduced scalability\n- **Confluence** – great for enterprises already deep in the Atlassian ecosystem, and is also best for internal team collaboration and structured documentation, especially for Jira users\n- **Nuclino** – ideal for small to medium-sized businesses seeking an all-in-one tool that merges knowledge management, project management, and document collaboration\n- **Slab** – a knowledge base and wiki software designed to foster a culture of knowledge-sharing across an entire organization\n\n## For Customer Support / Help Centers\n- **Zendesk** – tailored for large enterprises and expanding customer support teams that need a scalable, multilingual knowledge base equipped with advanced AI and automation features. Their own system helps organizations create, organize, and centralize service content into a single ecosystem that integrates seamlessly with existing support workflows\n- **Zoho Desk** – noted as best for combining AI and self-service\n- **Freshdesk** – noted for customizable portals\n- **Featurebase** – one of the best modern and powerful knowledge base tools that helps you create beautiful product documentation quickly and brings articles to your users with in-app widgets, with affordable pricing and a free plan\n\n## For Developer/API Documentation\n- **Mintlify and GitBook** – stand out for Git-backed publishing, API documentation, AI search, and controlled access\n\n## AI-Powered / Content Intelligence Options\n- **Document360** – recognized as best for AI knowledge base content\n- **Trupeer** – best for AI video search capabilities\n- **Knowmax** – best for converting SOPs into accessible knowledge\n\n## What to Look For\nWhen evaluating platforms, experts recommend prioritizing:\n- **Search functionality**: Your knowledge base is only useful if people can find what they need quickly — look for platforms that offer full-text search, filtering options, and clear categorization\n- **Organization**: Good platforms let you organize articles into categories, apply tags, and build a structure that makes sense for your audience\n- **Permissions**: the right platform should let you control who sees what content, with visibility rules at the article or category level\n- **Practical fit**: the best knowledge base software is the one your team will actually use consistently — weigh adoption likelihood, time to value, total cost of ownership, and vendor support quality\n\n**Quick recommendation:** If you want an all-around modern pick with strong AI integration for internal teams, **Slite** or **Notion** are popular choices. For customer-facing support, **Zendesk** leads the pack. For developer docs, **GitBook** or **Mintlify** are the go-to's.\n\nWant me to narrow this down based on your specific use case (internal wiki, customer support, dev docs, team size, or budget)?",
+ "usage": {
+  "input": 13875,
+  "output": 1561,
+  "searches": 1,
+  "cost_usd": 0.0317
+ }
+}

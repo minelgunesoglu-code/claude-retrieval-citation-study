@@ -1,0 +1,213 @@
+{
+ "run": 1,
+ "qid": 20,
+ "intent": "recommendation",
+ "query": "best scheduling software for consultants",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best scheduling software for consultants 2026",
+  "top appointment scheduling tools for consultants"
+ ],
+ "retrieved": [
+  {
+   "url": "https://schedly.io/best/scheduling-software-for-consultants",
+   "title": "Best Scheduling Software for Consultants (2026)",
+   "page_age": null
+  },
+  {
+   "url": "https://www.plutio.com/solutions/consultants/scheduling",
+   "title": "Best Scheduling Software for Consultants in 2026 - Plutio",
+   "page_age": "February 3, 2026"
+  },
+  {
+   "url": "https://www.appointlet.com/blog/scheduling-software-for-consultants-and-coaches-2026",
+   "title": "Best Scheduling Software for Consultants and Coaches (2026) - Appointlet",
+   "page_age": "July 23, 2026"
+  },
+  {
+   "url": "https://agiled.app/blog/best-scheduling-software-for-consultants",
+   "title": "12 Best Scheduling Software for Consultants [2026] | Agiled",
+   "page_age": "April 15, 2026"
+  },
+  {
+   "url": "https://simplyset.io/blog/best-scheduling-software-consultants",
+   "title": "Best Scheduling Software for Consultants 2026 | Simply Set | Simply Set - AI Scheduling",
+   "page_age": "March 2, 2026"
+  },
+  {
+   "url": "https://www.beltstack.com/scheduling/best-for/consultants",
+   "title": "Best Scheduling Software for Consultants (2026) | BeltStack",
+   "page_age": null
+  },
+  {
+   "url": "https://research.com/software/appointment-scheduling-software-for-consultants",
+   "title": "Best Appointment Scheduling Software For Consultants for 2026 | Research.com",
+   "page_age": "August 5, 2026"
+  },
+  {
+   "url": "https://timetics.ai/scheduling-software-for-consultants/",
+   "title": "7 Best Scheduling Software for Consultants in 2026",
+   "page_age": "May 10, 2026"
+  },
+  {
+   "url": "https://zipdo.co/best/consultant-scheduling-software/",
+   "title": "Top 10 Best Consultant Scheduling Software of 2026 | ZipDo Software Advice",
+   "page_age": "February 18, 2026"
+  },
+  {
+   "url": "https://www.guideflow.com/blog/online-appointment-scheduling-software-tools",
+   "title": "15 best online appointment scheduling software tools for 2026 - Guideflow Blog",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://agiled.app/blog/best-scheduling-software-for-consultants",
+   "title": "12 Best Scheduling Software for Consultants [2026] | Agiled",
+   "page_age": "April 15, 2026"
+  },
+  {
+   "url": "https://fueler.io/blog/best-appointment-scheduling-tools-for-consultants",
+   "title": "5 Best Appointment Scheduling Tools for Consultants",
+   "page_age": "June 13, 2026"
+  },
+  {
+   "url": "https://fueler.io/blog/top-appointment-scheduling-tools-for-consultants-and-coaches",
+   "title": "Top Appointment Scheduling Tools for Consultants and Coaches",
+   "page_age": "June 7, 2026"
+  },
+  {
+   "url": "https://research.com/software/appointment-scheduling-software-for-consultants",
+   "title": "Best Appointment Scheduling Software For Consultants for 2026 | Research.com",
+   "page_age": "August 5, 2026"
+  },
+  {
+   "url": "https://timetics.ai/scheduling-software-for-consultants/",
+   "title": "7 Best Scheduling Software for Consultants in 2026",
+   "page_age": "May 10, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "schedly.io",
+  "plutio.com",
+  "appointlet.com",
+  "agiled.app",
+  "simplyset.io",
+  "beltstack.com",
+  "research.com",
+  "timetics.ai",
+  "zipdo.co",
+  "guideflow.com",
+  "agiled.app",
+  "fueler.io",
+  "fueler.io",
+  "research.com",
+  "timetics.ai"
+ ],
+ "cited": [
+  {
+   "url": "https://agiled.app/blog/best-scheduling-software-for-consultants",
+   "title": "12 Best Scheduling Software for Consultants [2026] | Agiled",
+   "cited_text": "Based on publicly available usage data and consulting-community surveys through 2025, Calendly is the most widely installed scheduling tool across sol..."
+  },
+  {
+   "url": "https://fueler.io/blog/top-appointment-scheduling-tools-for-consultants-and-coaches",
+   "title": "Top Appointment Scheduling Tools for Consultants and Coaches",
+   "cited_text": "Multi-Calendar Availability Consolidations: Synchronizes real-time availability across up to six separate calendar accounts per user, including Google..."
+  },
+  {
+   "url": "https://agiled.app/blog/best-scheduling-software-for-consultants",
+   "title": "12 Best Scheduling Software for Consultants [2026] | Agiled",
+   "cited_text": "Calendly ($10-16/seat) and SavvyCal ($12/seat) lead for booking-page UX. "
+  },
+  {
+   "url": "https://zipdo.co/best/consultant-scheduling-software/",
+   "title": "Top 10 Best Consultant Scheduling Software of 2026 | ZipDo Software Advice",
+   "cited_text": "Acuity Scheduling is a comprehensive online appointment booking platform tailored for service-based businesses like consultants, enabling clients to s..."
+  },
+  {
+   "url": "https://zipdo.co/best/consultant-scheduling-software/",
+   "title": "Top 10 Best Consultant Scheduling Software of 2026 | ZipDo Software Advice",
+   "cited_text": "+Highly customizable booking pages and intake forms for detailed client data collection · +Robust integrations with Google Calendar, Zoom, Stripe, and..."
+  },
+  {
+   "url": "https://agiled.app/blog/best-scheduling-software-for-consultants",
+   "title": "12 Best Scheduling Software for Consultants [2026] | Agiled",
+   "cited_text": "Acuity ($16-61/mo flat) and Cal.com (free plan; $15/seat Teams) handle paid consultations natively.\n\n"
+  },
+  {
+   "url": "https://agiled.app/blog/best-scheduling-software-for-consultants",
+   "title": "12 Best Scheduling Software for Consultants [2026] | Agiled",
+   "cited_text": "Calendly ($10-16/seat) and SavvyCal ($12/seat) lead for booking-page UX. "
+  },
+  {
+   "url": "https://agiled.app/blog/best-scheduling-software-for-consultants",
+   "title": "12 Best Scheduling Software for Consultants [2026] | Agiled",
+   "cited_text": "Acuity ($16-61/mo flat) and Cal.com (free plan; $15/seat Teams) handle paid consultations natively.\n\n"
+  },
+  {
+   "url": "https://agiled.app/blog/best-scheduling-software-for-consultants",
+   "title": "12 Best Scheduling Software for Consultants [2026] | Agiled",
+   "cited_text": "HubSpot Meetings is free with the HubSpot CRM. "
+  },
+  {
+   "url": "https://zipdo.co/best/consultant-scheduling-software/",
+   "title": "Top 10 Best Consultant Scheduling Software of 2026 | ZipDo Software Advice",
+   "cited_text": "#3: OnceHub - Offers advanced scheduling for consultant teams with workflow automation, payments, and CRM integrations. "
+  },
+  {
+   "url": "https://fueler.io/blog/best-appointment-scheduling-tools-for-consultants",
+   "title": "5 Best Appointment Scheduling Tools for Consultants",
+   "cited_text": "YouCanBookMe provides high customization control over the visual presentation and layout of booking pages.\n\n"
+  },
+  {
+   "url": "https://agiled.app/blog/best-scheduling-software-for-consultants",
+   "title": "12 Best Scheduling Software for Consultants [2026] | Agiled",
+   "cited_text": "... For a solo consultant or small firm already on Google Workspace, Appointment Schedule gives you a public booking page, calendar sync, Google Meet ..."
+  },
+  {
+   "url": "https://www.plutio.com/solutions/consultants/scheduling",
+   "title": "Best Scheduling Software for Consultants in 2026 - Plutio",
+   "cited_text": "Plutio connects scheduling to client records, project status, and billing... so every meeting has full context before it starts. Consultants get clien..."
+  },
+  {
+   "url": "https://agiled.app/blog/best-scheduling-software-for-consultants",
+   "title": "12 Best Scheduling Software for Consultants [2026] | Agiled",
+   "cited_text": "Agiled is the only tool on this list that combines appointment scheduling, CRM, proposals with e-signature, contracts, recurring retainer invoicing, p..."
+  },
+  {
+   "url": "https://www.guideflow.com/blog/online-appointment-scheduling-software-tools",
+   "title": "15 best online appointment scheduling software tools for 2026 - Guideflow Blog",
+   "cited_text": "The average professional spends roughly 4.8 hours per week just coordinating meetings and appointments, according to a Doodle State of Meetings report..."
+  },
+  {
+   "url": "https://simplyset.io/blog/best-scheduling-software-consultants",
+   "title": "Best Scheduling Software for Consultants 2026 | Simply Set | Simply Set - AI Scheduling",
+   "cited_text": "Independent consultants spend an average of 4.2 hours per week coordinating meetings - that's 210+ hours per year lost to emails that could be automat..."
+  }
+ ],
+ "cited_hosts": [
+  "agiled.app",
+  "fueler.io",
+  "agiled.app",
+  "zipdo.co",
+  "zipdo.co",
+  "agiled.app",
+  "agiled.app",
+  "agiled.app",
+  "agiled.app",
+  "zipdo.co",
+  "fueler.io",
+  "agiled.app",
+  "plutio.com",
+  "agiled.app",
+  "guideflow.com",
+  "simplyset.io"
+ ],
+ "answer": "Based on current comparisons, here's a breakdown of the top scheduling tools for consultants in 2026, organized by what most consultants actually need — client self-booking, intake forms, payment collection, and a professional look.\n\n## Top Picks\n\n**Calendly** — Best all-around / most widely adopted\nCalendly remains the default choice for most solo consultants and small firms due to strong brand recognition and ease of setup, though it charges per seat and limits intake forms on lower tiers. Based on publicly available usage data and consulting-community surveys through 2025, Calendly is the most widely installed scheduling tool across solo consultants and small firms, followed by HubSpot Meetings and Acuity Scheduling. It's especially strong for firms juggling multiple calendars — it synchronizes real-time availability across up to six separate calendar accounts per user, including Google Workspace, Microsoft Outlook, iCloud, and Exchange. Pricing runs roughly $10-16/seat.\n\n**Acuity Scheduling** — Best for packages, retainers, and complex intake\nIf you sell multi-session packages, retainers, or need HIPAA compliance, Acuity is the stronger pick. It's a comprehensive online appointment booking platform tailored for service-based businesses like consultants, enabling clients to self-schedule via customizable booking pages, and integrates with calendars, video conferencing tools, and payment processors while offering automated reminders, intake forms, and group scheduling. The tradeoff: it has a steeper learning curve for advanced customizations and setup, and pricing scales quickly. Plans run about $16-61/mo flat.\n\n**SavvyCal** — Best for booking-page look and feel\nIf the client-facing experience matters a lot to your brand, reviewers point to SavvyCal for its polish, priced around $12/seat.\n\n**Cal.com** — Best open-source / developer-friendly option\nCal.com offers a solid free plan and handles paid consultations natively, with team pricing around $15/seat Teams.\n\n**HubSpot Meetings** — Best if you're already on HubSpot\nHubSpot Meetings is free with the HubSpot CRM, making it a good no-extra-cost option if you already use HubSpot for client relationship tracking.\n\n**OnceHub / YouCanBook.me** — Best for teams and customization\nFor consultant teams needing automation and CRM ties, OnceHub offers advanced scheduling for consultant teams with workflow automation, payments, and CRM integrations. For heavily customized booking pages, YouCanBookMe provides high customization control over the visual presentation and layout of booking pages, which suits international advisors needing multilingual, branded experiences.\n\n**Google Appointment Schedule / Microsoft Bookings** — Best free option if already on Workspace/365\nIf you're already paying for Google Workspace, this built-in tool is worth checking first: for a solo consultant or small firm already on Google Workspace, Appointment Schedule gives you a public booking page, calendar sync, Google Meet integration, and basic email reminders without a new tool, and because it's built directly into Google Calendar, there is zero sync lag.\n\n**All-in-one platforms (Plutio, Agiled)** — Best if you want scheduling + CRM + invoicing bundled\nRather than a standalone scheduler, some consultants prefer bundled suites. Plutio connects scheduling to client records, project status, and billing so every meeting has full context before it starts, and gives consultants client self-booking, automated reminders, calendar sync, and meeting notes attached to client records. Similarly, Agiled combines appointment scheduling, CRM, proposals with e-signature, contracts, recurring retainer invoicing, project management, time tracking, and a branded client portal in one workspace.\n\n## Quick Decision Guide\n\n- **Just need a simple booking link?** → Calendly free/basic tier or Google Appointment Schedule (if on Workspace)\n- **Sell packages/retainers or need HIPAA?** → Acuity Scheduling\n- **Want scheduling tied to CRM/invoicing?** → Plutio or Agiled (or HubSpot Meetings if already on HubSpot)\n- **Care most about booking-page design?** → SavvyCal\n- **Want open-source/dev flexibility?** → Cal.com\n- **Running a team with complex routing?** → OnceHub\n\n## Why It Matters\nThe time savings are real: the average professional spends roughly 4.8 hours per week just coordinating meetings and appointments, according to a Doodle State of Meetings report. For consultants specifically, one analysis estimates independent consultants spend an average of 4.2 hours per week coordinating meetings — 210+ hours per year — and for a consultant billing $150/hour, that's $31,500 in lost billable time annually spent on calendar logistics.\n\n**Bottom line:** For most consultants, start with Calendly (simple) or Acuity (if you need packages/payments/HIPAA). Upgrade to an all-in-one suite like Plutio or Agiled once you want scheduling tied directly to your client and billing records.",
+ "usage": {
+  "input": 19108,
+  "output": 2472,
+  "searches": 2,
+  "cost_usd": 0.0515
+ }
+}

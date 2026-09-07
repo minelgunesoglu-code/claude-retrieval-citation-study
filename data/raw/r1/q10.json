@@ -1,0 +1,231 @@
+{
+ "run": 1,
+ "qid": 10,
+ "intent": "alternatives",
+ "query": "Salesforce alternatives",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_01TmZQZYdH1zk3JwtVW3qjPm",
+ "searched": [
+  "best Salesforce alternatives 2025",
+  "Salesforce competitors CRM comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://ramp.com/vendors/salesforce/alternatives",
+   "title": "Salesforce Alternatives: A Data-Backed Comparison",
+   "page_age": null
+  },
+  {
+   "url": "https://www.creatio.com/glossary/salesforce-alternatives",
+   "title": "Top 12 Salesforce Alternatives and Competitors in 2026 | Creatio",
+   "page_age": "May 19, 2026"
+  },
+  {
+   "url": "https://juro.com/learn/salesforce-alternatives-crm",
+   "title": "The 7 best alternatives to Salesforce in 2026",
+   "page_age": null
+  },
+  {
+   "url": "https://www.zendesk.com/service/comparison/salesforce-alternatives/",
+   "title": "20 Best Salesforce alternatives and competitors 2026",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://www.thestarrconspiracy.com/insights/guides/alternatives-to-salesforce",
+   "title": "7 Best Salesforce Alternatives 2025",
+   "page_age": "May 19, 2026"
+  },
+  {
+   "url": "https://www.thestarrconspiracy.com/insights/use-cases/alternatives-to-salesforce-comparison-2025",
+   "title": "Salesforce Alternatives Ranked for 2025",
+   "page_age": "May 25, 2026"
+  },
+  {
+   "url": "https://www.crmone.com/salesforce-alternatives",
+   "title": "Top 15 Salesforce Alternatives for Your Businesses in 2025",
+   "page_age": "May 4, 2026"
+  },
+  {
+   "url": "https://tech.yahoo.com/computing/articles/6-best-salesforce-alternatives-2024-110522745.html",
+   "title": "New on Yahoo",
+   "page_age": null
+  },
+  {
+   "url": "https://www.emailvendorselection.com/salesforce-alternatives/",
+   "title": "12 Best Salesforce Alternatives in 2026 (Review & Comparison)",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.creatio.com/glossary/salesforce-alternatives",
+   "title": "Top 12 Salesforce Alternatives and Competitors in 2026 | Creatio",
+   "page_age": "May 19, 2026"
+  },
+  {
+   "url": "https://www.gartner.com/reviews/market/sales-force-automation-platforms/vendor/salesforce/alternatives",
+   "title": "Top Salesforce Competitors & Alternatives 2026 | Gartner Peer Insights - Sales Force Automation Platforms (Transitioning to CRM Sales Platforms)",
+   "page_age": null
+  },
+  {
+   "url": "https://www.zendesk.com/service/comparison/salesforce-alternatives/",
+   "title": "20 Best Salesforce alternatives and competitors 2026",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://mindmajix.com/salesforce-comparisons",
+   "title": "Salesforce vs Competitors: Best CRM Comparison Guide",
+   "page_age": "May 9, 2026"
+  },
+  {
+   "url": "https://www.gestisoft.com/en/blog/salesforce-competitors",
+   "title": "Top 17 Salesforce competitors to consider in 2026 | Gestisoft",
+   "page_age": "June 2, 2026"
+  },
+  {
+   "url": "https://www.maximizer.com/blog/top-5-salesforce-crm-alternatives/",
+   "title": "Top 5 Salesforce Alternatives & Competitors 2026",
+   "page_age": "April 10, 2026"
+  },
+  {
+   "url": "https://6sense.com/tech/crm-platforms/salesforce-market-share",
+   "title": "Salesforce - Market Share, Competitor Insights in CRM Platforms",
+   "page_age": null
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/salesforce-competitors/",
+   "title": "5 Top Salesforce Competitors And Alternatives Of 2026 – Forbes Advisor",
+   "page_age": "December 22, 2025"
+  }
+ ],
+ "retrieved_hosts": [
+  "ramp.com",
+  "creatio.com",
+  "juro.com",
+  "zendesk.com",
+  "thestarrconspiracy.com",
+  "thestarrconspiracy.com",
+  "crmone.com",
+  "tech.yahoo.com",
+  "emailvendorselection.com",
+  "creatio.com",
+  "gartner.com",
+  "zendesk.com",
+  "mindmajix.com",
+  "gestisoft.com",
+  "maximizer.com",
+  "6sense.com",
+  "forbes.com"
+ ],
+ "cited": [
+  {
+   "url": "https://www.gestisoft.com/en/blog/salesforce-competitors",
+   "title": "Top 17 Salesforce competitors to consider in 2026 | Gestisoft",
+   "cited_text": "Businesses often seek alternatives because: Total cost of ownership is high – Licensing, add-ons, and consultant fees can quickly outpace budget. Impl..."
+  },
+  {
+   "url": "https://ramp.com/vendors/salesforce/alternatives",
+   "title": "Salesforce Alternatives: A Data-Backed Comparison",
+   "cited_text": "Best Salesforce alternatives in 2025 · Criteria for evaluating Salesforce alternatives · How to choose the right alternative · Best for: Micro busines..."
+  },
+  {
+   "url": "https://ramp.com/vendors/salesforce/alternatives",
+   "title": "Salesforce Alternatives: A Data-Backed Comparison",
+   "cited_text": "Competitor switch rate: 36% of customers switched from competitors · Adoption rate: HubSpot has a 35% adoption rate in its category · Pros: Unified ma..."
+  },
+  {
+   "url": "https://ramp.com/vendors/salesforce/alternatives",
+   "title": "Salesforce Alternatives: A Data-Backed Comparison",
+   "cited_text": "Competitor switch rate: 36% of customers switched from competitors · Adoption rate: HubSpot has a 35% adoption rate in its category · Pros: Unified ma..."
+  },
+  {
+   "url": "https://ramp.com/vendors/salesforce/alternatives",
+   "title": "Salesforce Alternatives: A Data-Backed Comparison",
+   "cited_text": "Cons: Higher tiers can be costly for growing businesses. Limited customization compared to enterprise CRM platforms. Some advanced features require ex..."
+  },
+  {
+   "url": "https://www.emailvendorselection.com/salesforce-alternatives/",
+   "title": "12 Best Salesforce Alternatives in 2026 (Review & Comparison)",
+   "cited_text": "Salesforce’s biggest direct competitor in the CRM industry is Microsoft Dynamics 365. They have very similar features and target a very similar audien..."
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/salesforce-competitors/",
+   "title": "5 Top Salesforce Competitors And Alternatives Of 2026 – Forbes Advisor",
+   "cited_text": "If you’re looking for a feature-dense, easy-to-use CRM that’s bottom-line friendly, I highly recommend Zoho CRM. Starting at just $20 per user per mon..."
+  },
+  {
+   "url": "https://juro.com/learn/salesforce-alternatives-crm",
+   "title": "The 7 best alternatives to Salesforce in 2026",
+   "cited_text": "If Salesforce feels like overkill (or overpriced), the right alternative comes down to how complex your sales motion is — and whether you need a full ..."
+  },
+  {
+   "url": "https://juro.com/learn/salesforce-alternatives-crm",
+   "title": "The 7 best alternatives to Salesforce in 2026",
+   "cited_text": "Match the tool to your complexity: Microsoft Dynamics and HubSpot suit teams needing a broader, cross-department CRM, while Pipedrive and monday sales..."
+  },
+  {
+   "url": "https://www.gestisoft.com/en/blog/salesforce-competitors",
+   "title": "Top 17 Salesforce competitors to consider in 2026 | Gestisoft",
+   "cited_text": "Zendesk started as a customer service platform but has expanded into CRM, making it a strong competitor in the customer experience (CX) space. It appe..."
+  },
+  {
+   "url": "https://www.gestisoft.com/en/blog/salesforce-competitors",
+   "title": "Top 17 Salesforce competitors to consider in 2026 | Gestisoft",
+   "cited_text": "... CX-first design – Built for customer support with ticketing, live chat, and AI-driven service tools. Ease of setup – Quicker to implement than Sal..."
+  },
+  {
+   "url": "https://www.creatio.com/glossary/salesforce-alternatives",
+   "title": "Top 12 Salesforce Alternatives and Competitors in 2026 | Creatio",
+   "cited_text": "Creatio is the best Salesforce alternative for organizations looking for a new-era AI CRM that combines no-code capabilities and AI at its core to man..."
+  },
+  {
+   "url": "https://www.zendesk.com/service/comparison/salesforce-alternatives/",
+   "title": "20 Best Salesforce alternatives and competitors 2026",
+   "cited_text": "Common Salesforce alternatives include Zendesk, Microsoft Dynamics 365, Zoho, HubSpot, Pipedrive, Freshworks, Odoo, Kustomer, and Vtiger. \n\n"
+  },
+  {
+   "url": "https://www.zendesk.com/service/comparison/salesforce-alternatives/",
+   "title": "20 Best Salesforce alternatives and competitors 2026",
+   "cited_text": "Bitrix24 is a collaboration platform that combines different business tools, making it a suitable alternative to Salesforce. "
+  },
+  {
+   "url": "https://www.zendesk.com/service/comparison/salesforce-alternatives/",
+   "title": "20 Best Salesforce alternatives and competitors 2026",
+   "cited_text": "Its CRM system provides sales automation and analytics tools so businesses can track customer interactions and analyze sales performance. The platform..."
+  },
+  {
+   "url": "https://www.thestarrconspiracy.com/insights/use-cases/alternatives-to-salesforce-comparison-2025",
+   "title": "Salesforce Alternatives Ranked for 2025",
+   "cited_text": "The best alternatives to Salesforce for mid-market B2B SaaS companies (100 to 500 employees) are HubSpot CRM, Creatio, Zoho CRM, Pipedrive, Microsoft ..."
+  },
+  {
+   "url": "https://www.thestarrconspiracy.com/insights/use-cases/alternatives-to-salesforce-comparison-2025",
+   "title": "Salesforce Alternatives Ranked for 2025",
+   "cited_text": "The best alternatives to Salesforce for mid-market B2B SaaS companies (100 to 500 employees) are HubSpot CRM, Creatio, Zoho CRM, Pipedrive, Microsoft ..."
+  }
+ ],
+ "cited_hosts": [
+  "gestisoft.com",
+  "ramp.com",
+  "ramp.com",
+  "ramp.com",
+  "ramp.com",
+  "emailvendorselection.com",
+  "forbes.com",
+  "juro.com",
+  "juro.com",
+  "gestisoft.com",
+  "gestisoft.com",
+  "creatio.com",
+  "zendesk.com",
+  "zendesk.com",
+  "zendesk.com",
+  "thestarrconspiracy.com",
+  "thestarrconspiracy.com"
+ ],
+ "answer": "## Best Salesforce Alternatives\n\nSalesforce dominates the CRM market, but many businesses look elsewhere due to high total cost of ownership from licensing, add-ons, and consultant fees, plus complex implementation that often takes months with specialized technical resources. Here's a breakdown of the top alternatives by use case:\n\n### 1. **HubSpot** — Best for Marketing-Sales Alignment\nBest for micro to mid-sized businesses who need comprehensive marketing, sales, and service tools without the complexity of enterprise-level platforms. Notably, 36% of customers switched from competitors to HubSpot, giving it a 35% adoption rate in its category. \n\n**Pros:** a unified marketing, sales, and service platform with an intuitive interface, strong automation, extensive integrations, and detailed analytics.\n**Cons:** higher tiers can be costly, customization is limited compared to enterprise platforms, and advanced features often require expensive add-ons.\n\n### 2. **Microsoft Dynamics 365** — Best for Enterprise/Microsoft Ecosystem\nConsidered Salesforce's biggest direct competitor in the CRM industry, with very similar features targeting a similar audience. It's ideal if your organization is already invested in Microsoft 365 and Azure.\n\n### 3. **Zoho CRM** — Best Value for Money\nA feature-dense, easy-to-use CRM that's budget-friendly, starting at just $20 per user per month and topping out at $65 per user per month — offering far better value than Salesforce for similar functionality.\n\n### 4. **Pipedrive** — Best for Simple Pipeline Management\nGreat for teams that just need sharp pipeline control rather than a full CRM suite. Pipedrive and Monday sales CRM are better for straightforward pipeline management and fast adoption compared to broader platforms.\n\n### 5. **Zendesk** — Best for Customer Service Focus\nStarted as a customer service platform but has expanded into CRM, appealing to businesses that prioritize omnichannel support and fast setup. It offers CX-first design with ticketing and live chat, quicker implementation than Salesforce, AI copilots for agents, and scalability for both SMBs and large support teams.\n\n### 6. **Creatio** — Best AI-Native, No-Code Option\nBest for organizations looking for a new-era AI CRM that combines no-code capabilities and AI at its core to manage all customer-facing and operational workflows.\n\n### 7. **Freshsales/Freshworks** — Best Overall Alternative (per some reviews)\nPraised for balancing features and simplicity, particularly for mid-market teams.\n\n### Other Notable Mentions\nCommon Salesforce alternatives also include Vtiger, Odoo, Kustomer, Insightly, and Bitrix24. Bitrix24 in particular combines CRM sales automation and analytics with project management, task-tracking, team communication tools, document management, and workflow automation — useful if you want an all-in-one collaboration suite rather than just a CRM.\n\n## Quick Decision Guide\n\n| If you need... | Consider |\n|---|---|\n| Marketing + sales in one platform | HubSpot |\n| Microsoft ecosystem integration | Dynamics 365 |\n| Lowest cost with solid features | Zoho CRM |\n| Simple visual pipeline | Pipedrive |\n| Customer service/support focus | Zendesk |\n| No-code AI-driven CRM | Creatio |\n| All-in-one collaboration + CRM | Bitrix24 |\n\n**Bottom line:** the best alternatives for mid-market companies typically include HubSpot CRM, Creatio, Zoho CRM, Pipedrive, and Microsoft Dynamics, and the right choice depends on your specific exit trigger — cost, complexity, or segment misfit with Salesforce. It's worth doing a feature audit of your current needs before choosing a replacement, since cheaper tools sometimes trade off customization or advanced reporting.",
+ "usage": {
+  "input": 21218,
+  "output": 1900,
+  "searches": 2,
+  "cost_usd": 0.0507
+ }
+}

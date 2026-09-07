@@ -1,0 +1,20 @@
+{
+ "run": 3,
+ "qid": 40,
+ "intent": "how-to",
+ "query": "how to reduce SaaS spend",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [],
+ "retrieved": [],
+ "retrieved_hosts": [],
+ "cited": [],
+ "cited_hosts": [],
+ "answer": "Reducing SaaS (Software-as-a-Service) spend is a common challenge as companies often accumulate redundant, underused, or poorly negotiated subscriptions over time. Here's a comprehensive approach:\n\n## 1. Get Visibility First\n- **Audit all SaaS subscriptions** across every department (not just IT-approved ones). Shadow IT—tools bought by individual teams without central approval—is often the biggest hidden cost.\n- **Use a SaaS management platform** (like Zylo, Torii, BetterCloud, or Productiv) to automatically discover apps via SSO logs, expense reports, and browser extensions.\n- **Centralize contract and renewal dates** in one place so nothing auto-renews without review.\n\n## 2. Eliminate Waste\n- **Cut duplicate tools.** Multiple teams often pay for overlapping functionality (e.g., three project management tools).\n- **Remove unused or underused licenses.** Check login/usage data—it's common for 20-30% of licenses to be inactive.\n- **Downgrade over-provisioned tiers.** Many teams default to premium plans without needing all the features.\n\n## 3. Optimize Licensing\n- **Right-size seat counts** based on actual active users, not headcount.\n- **Consolidate billing** across departments to negotiate volume discounts.\n- **Switch to usage-based or tiered pricing** where it fits better than flat per-seat models.\n\n## 4. Negotiate Better Deals\n- **Time renewals around vendor fiscal quarters/year-end**, when reps are more likely to offer discounts.\n- **Bundle multiple products** from the same vendor for a package discount.\n- **Benchmark pricing** against industry standards before renewing.\n- **Push multi-year contracts only when you're confident in the tool** — get built-in discounts for commitment.\n\n## 5. Build Governance\n- **Require approval workflows** for new SaaS purchases above a certain cost threshold.\n- **Assign app owners** responsible for justifying ongoing spend during periodic reviews.\n- **Set calendar reminders** 60-90 days before renewals to evaluate necessity.\n\n## 6. Consolidate Vendors\n- **Choose platforms with broader functionality** to replace point solutions (e.g., an all-in-one HR suite instead of separate payroll, benefits, and recruiting tools).\n- **Reduce integration overhead** and admin costs that come with maintaining many disparate tools.\n\n## 7. Regular Reviews\n- **Quarterly or biannual SaaS audits** to catch new redundancies as teams evolve.\n- **Track ROI per tool**—tie spend back to business outcomes, not just usage.\n\nWant me to help you build a specific audit checklist or negotiation script for an upcoming renewal?",
+ "usage": {
+  "input": 2811,
+  "output": 1136,
+  "searches": 0,
+  "cost_usd": 0.0085
+ }
+}

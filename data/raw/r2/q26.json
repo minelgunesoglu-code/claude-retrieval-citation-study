@@ -1,0 +1,201 @@
+{
+ "run": 2,
+ "qid": 26,
+ "intent": "recommendation",
+ "query": "best expense management software",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best expense management software 2026",
+  "top expense management software for businesses"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.gartner.com/reviews/market/expense-management-software",
+   "title": "Best Expense Management Software Reviews 2026 | Gartner Peer Insights",
+   "page_age": null
+  },
+  {
+   "url": "https://www.airwallex.com/en-us/blog/best-expense-management-software",
+   "title": "10 Best Expense Management Software Tools of 2026: Expert Comparison — Airwallex US",
+   "page_age": "4 days ago"
+  },
+  {
+   "url": "https://www.ofx.com/en-us/blog/best-expense-management-software-solutions/",
+   "title": "The Best Expense Management Software 2026",
+   "page_age": "July 21, 2026"
+  },
+  {
+   "url": "https://www.theaccessgroup.com/en-gb/finance/software/expense-management/best-expense-management-software/",
+   "title": "Best Expense Management Software 2026",
+   "page_age": null
+  },
+  {
+   "url": "https://ramp.com/blog/best-expense-management-software",
+   "title": "Best Expense Management Software for Businesses in 2026",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://aspireapp.com/us/blog/best-expense-management-software",
+   "title": "Best expense management software for businesses in 2026 - Aspire US",
+   "page_age": "July 15, 2026"
+  },
+  {
+   "url": "https://www.paylocity.com/why-paylocity/compare/lists/best-expense-management-software/",
+   "title": "The 10 Best Expense Management Software Tools [2026] | Paylocity",
+   "page_age": "July 9, 2026"
+  },
+  {
+   "url": "https://www.fylehq.com/blog/the-best-expense-management-software",
+   "title": "The 6 Best Expense Management Software in 2026",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.spendesk.com/blog/best-expense-management-software/",
+   "title": "10 best expense management software tools in 2026 | Spendesk",
+   "page_age": "1 month ago"
+  },
+  {
+   "url": "https://mercury.com/blog/best-expense-management-software-startups-small-businesses",
+   "title": "Best expense management software for startups and small businesses | Mercury",
+   "page_age": "June 5, 2026"
+  },
+  {
+   "url": "https://thecfoclub.com/tools/best-expense-management-software/",
+   "title": "10 Best Expense Management Software of 2026",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://www.g2.com/categories/expense-management",
+   "title": "Best Expense Management Software: User Reviews from September 2026",
+   "page_age": "May 11, 2026"
+  },
+  {
+   "url": "https://www.airwallex.com/en-us/blog/best-expense-management-software",
+   "title": "10 Best Expense Management Software Tools of 2026: Expert Comparison — Airwallex US",
+   "page_age": "4 days ago"
+  },
+  {
+   "url": "https://ramp.com/blog/best-expense-management-software",
+   "title": "Best Expense Management Software for Businesses in 2026",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.ofx.com/en-us/blog/best-expense-management-software-solutions/",
+   "title": "The Best Expense Management Software 2026",
+   "page_age": "July 21, 2026"
+  },
+  {
+   "url": "https://g2.com/categories/expense-management?page=5",
+   "title": "Best Expense Management Software - Page 5",
+   "page_age": null
+  }
+ ],
+ "retrieved_hosts": [
+  "gartner.com",
+  "airwallex.com",
+  "ofx.com",
+  "theaccessgroup.com",
+  "ramp.com",
+  "aspireapp.com",
+  "paylocity.com",
+  "fylehq.com",
+  "spendesk.com",
+  "mercury.com",
+  "thecfoclub.com",
+  "g2.com",
+  "airwallex.com",
+  "ramp.com",
+  "ofx.com",
+  "g2.com"
+ ],
+ "cited": [
+  {
+   "url": "https://ramp.com/blog/best-expense-management-software",
+   "title": "Best Expense Management Software for Businesses in 2026",
+   "cited_text": "Ramp is the best overall expense management software for AI-driven spend automation and corporate cards, with strong alternatives below for travel, au..."
+  },
+  {
+   "url": "https://ramp.com/blog/best-expense-management-software",
+   "title": "Best Expense Management Software for Businesses in 2026",
+   "cited_text": "... Real-time spend reporting: Ramp's expense management system lets you see all your business's expenses in a single dashboard. AI-powered insights: ..."
+  },
+  {
+   "url": "https://www.airwallex.com/en-us/blog/best-expense-management-software",
+   "title": "10 Best Expense Management Software Tools of 2026: Expert Comparison — Airwallex US",
+   "cited_text": "Airwallex is the best expense management software tool because it handles the entire spending lifecycle natively across 23+ global currencies from a s..."
+  },
+  {
+   "url": "https://www.gartner.com/reviews/market/expense-management-software",
+   "title": "Best Expense Management Software Reviews 2026 | Gartner Peer Insights",
+   "cited_text": "Concur Expense is a software designed to automate and manage expense reporting for organizations. It enables users to capture, submit, and approve exp..."
+  },
+  {
+   "url": "https://www.gartner.com/reviews/market/expense-management-software",
+   "title": "Best Expense Management Software Reviews 2026 | Gartner Peer Insights",
+   "cited_text": "The software integrates with financial systems to facilitate accurate reporting and compliance with corporate policies. Concur Expense allows for rece..."
+  },
+  {
+   "url": "https://mercury.com/blog/best-expense-management-software-startups-small-businesses",
+   "title": "Best expense management software for startups and small businesses | Mercury",
+   "cited_text": "Mercury is rated best overall for consolidating banking and expense management into fewer tools; Ramp, Brex, Expensify, and Zoho Expense (best free/lo..."
+  },
+  {
+   "url": "https://www.g2.com/categories/expense-management",
+   "title": "Best Expense Management Software: User Reviews from September 2026",
+   "cited_text": "Zoho Expense — A flexible, affordably priced expense management tool that integrates tightly with the broader Zoho ecosystem, making it a practical ch..."
+  },
+  {
+   "url": "https://aspireapp.com/us/blog/best-expense-management-software",
+   "title": "Best expense management software for businesses in 2026 - Aspire US",
+   "cited_text": "Ramp and Brex are best for card-first spend control, automation, and fast-moving startup environments · Aspire stands out as an all-in-one platform co..."
+  },
+  {
+   "url": "https://www.g2.com/categories/expense-management",
+   "title": "Best Expense Management Software: User Reviews from September 2026",
+   "cited_text": "Emburse Expense Enterprise (formerly Chrome River Expense) — An enterprise-grade expense platform offering highly configurable workflows and deep ERP ..."
+  },
+  {
+   "url": "https://aspireapp.com/us/blog/best-expense-management-software",
+   "title": "Best expense management software for businesses in 2026 - Aspire US",
+   "cited_text": "Ramp and Brex are best for card-first spend control, automation, and fast-moving startup environments · Aspire stands out as an all-in-one platform co..."
+  },
+  {
+   "url": "https://aspireapp.com/us/blog/best-expense-management-software",
+   "title": "Best expense management software for businesses in 2026 - Aspire US",
+   "cited_text": "Ramp and Brex are best for card-first spend control, automation, and fast-moving startup environments · Aspire stands out as an all-in-one platform co..."
+  },
+  {
+   "url": "https://www.ofx.com/en-us/blog/best-expense-management-software-solutions/",
+   "title": "The Best Expense Management Software 2026",
+   "cited_text": "Prioritize features such as corporate card controls, real-time spend visibility, AI-powered receipt matching, and multi-currency expense support. "
+  },
+  {
+   "url": "https://www.ofx.com/en-us/blog/best-expense-management-software-solutions/",
+   "title": "The Best Expense Management Software 2026",
+   "cited_text": "Must-have capabilities in 2026: Automated Receipt Capture – Look for advanced OCR technology that extracts data with 99%+ accuracy from receipts, invo..."
+  }
+ ],
+ "cited_hosts": [
+  "ramp.com",
+  "ramp.com",
+  "airwallex.com",
+  "gartner.com",
+  "gartner.com",
+  "mercury.com",
+  "g2.com",
+  "aspireapp.com",
+  "g2.com",
+  "aspireapp.com",
+  "aspireapp.com",
+  "ofx.com",
+  "ofx.com"
+ ],
+ "answer": "## Best Expense Management Software (2026)\n\nThere's no single \"best\" tool — the right choice depends on your business size, industry, and whether you need travel management, multi-currency support, or just simple reimbursements. Here's a breakdown based on current market analysis:\n\n### Top Overall Picks\n\n**Ramp** – Frequently cited as the best overall pick for AI-driven automation and corporate cards. Ramp is the best overall expense management software for AI-driven spend automation and corporate cards, with strong alternatives for travel, audit, and reimbursement-heavy teams. Key features include real-time spend reporting letting you see all business expenses in a single dashboard, AI-powered insights with tailored recommendations on where to reduce spend, and unlimited physical/virtual corporate charge cards with built-in spend controls.\n\n**Airwallex** – Best for global/multi-currency businesses. Airwallex handles the entire spending lifecycle natively across 23+ global currencies from a single account, eliminating forced conversion markups with $0 monthly maintenance fees on core card issuing.\n\n**SAP Concur** – Best for large enterprises. Concur Expense is designed to automate and manage expense reporting for organizations, enabling users to capture, submit, and approve expenses while integrating with financial systems for compliance, mobile receipt uploads, policy-based alerts, and spending analytics.\n\n### By Business Type\n\n**Startups & Small Businesses:**\n- Mercury is rated best overall for consolidating banking and expense management into fewer tools; Ramp, Brex, Expensify, and Zoho Expense (best free/low-cost option) each serve distinct needs.\n- Zoho Expense is a flexible, affordably priced expense management tool that integrates tightly with the broader Zoho ecosystem, making it a practical choice for growing businesses already in that stack.\n\n**Enterprise/Compliance-Heavy:**\n- SAP Concur is built for enterprises needing compliance, multi-level approvals, and structured workflows at scale.\n- Emburse Expense Enterprise offers highly configurable workflows and deep ERP integrations for organizations that need structured control over large volumes of expense data.\n\n**Travel + Expense Combined:**\n- Navan is ideal for managing travel and expenses together.\n\n**Simple Reimbursements:**\n- Expensify works well for simple expense reporting and reimbursements, with a quick setup.\n\n### Key Features to Prioritize (2026 standards)\nWhen comparing platforms, look for: corporate card controls, real-time spend visibility, AI-powered receipt matching, and multi-currency expense support. Also important: automated receipt capture with advanced OCR technology that extracts data with 99%+ accuracy from receipts, invoices, and bills, eliminating manual entry completely.\n\n### My Recommendation Approach\n- **Small business/startup, budget-conscious:** Zoho Expense or Expensify\n- **Growing company wanting cards + automation:** Ramp or Brex\n- **Global operations, multi-currency:** Airwallex\n- **Large enterprise with complex approval chains:** SAP Concur or Emburse\n- **Travel-heavy teams:** Navan\n\nWould you like me to dig deeper into pricing or feature comparisons for any of these specific options based on your company size or use case?",
+ "usage": {
+  "input": 19734,
+  "output": 1531,
+  "searches": 2,
+  "cost_usd": 0.0474
+ }
+}

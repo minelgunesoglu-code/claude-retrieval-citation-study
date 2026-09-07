@@ -1,0 +1,141 @@
+{
+ "run": 1,
+ "qid": 50,
+ "intent": "alternatives",
+ "query": "free alternatives to Asana",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "free alternatives to Asana 2026",
+  "best free project management tools like Asana"
+ ],
+ "retrieved": [
+  {
+   "url": "https://monday.com/blog/project-management/asana-alternatives/",
+   "title": "10 best Asana alternatives for cross-functional teams in 2026 (free & paid options)",
+   "page_age": "July 1, 2026"
+  },
+  {
+   "url": "https://www.projectmanager.com/blog/asana-alternatives",
+   "title": "16 Best Asana Alternatives of 2026 (Free + Paid) - ProjectManager",
+   "page_age": "June 12, 2026"
+  },
+  {
+   "url": "https://www.cloudwards.net/best-asana-alternatives/",
+   "title": "10 Best Asana Alternatives in 2026 [Free & Paid]",
+   "page_age": "March 31, 2026"
+  },
+  {
+   "url": "https://www.bigtime.net/blogs/asana-alternatives/",
+   "title": "10 Best Asana Alternatives in 2026 - Free and Paid",
+   "page_age": "April 15, 2026"
+  },
+  {
+   "url": "https://www.proprofsproject.com/blog/asana-alternatives/",
+   "title": "13 Asana Alternatives to Manage Your Projects Better in 2026",
+   "page_age": "July 14, 2026"
+  },
+  {
+   "url": "https://thefrontkit.com/blogs/asana-alternatives-2026",
+   "title": "Asana Alternatives: 8 Project Management Options Compared for 2026 (Free, Open Source, Self-Hosted)",
+   "page_age": "July 22, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "monday.com",
+  "projectmanager.com",
+  "cloudwards.net",
+  "bigtime.net",
+  "proprofsproject.com",
+  "thefrontkit.com"
+ ],
+ "cited": [
+  {
+   "url": "https://www.bigtime.net/blogs/asana-alternatives/",
+   "title": "10 Best Asana Alternatives in 2026 - Free and Paid",
+   "cited_text": "Very simple, with a familiar drag-and-drop board interface that is easy to pick up for basic task lists. Low barrier to entry, making it a quick choic..."
+  },
+  {
+   "url": "https://www.bigtime.net/blogs/asana-alternatives/",
+   "title": "10 Best Asana Alternatives in 2026 - Free and Paid",
+   "cited_text": "For smaller teams with straightforward needs, Trello remains a viable Asana alternative with strong integration potential."
+  },
+  {
+   "url": "https://www.bigtime.net/blogs/asana-alternatives/",
+   "title": "10 Best Asana Alternatives in 2026 - Free and Paid",
+   "cited_text": "ClickUp Pricing: Free plan available. "
+  },
+  {
+   "url": "https://www.bigtime.net/blogs/asana-alternatives/",
+   "title": "10 Best Asana Alternatives in 2026 - Free and Paid",
+   "cited_text": "Multiple Views: List, Board, Calendar, Timeline, and Gantt for different planning styles. Custom Fields &amp; Statuses: Build tailored workflows, thou..."
+  },
+  {
+   "url": "https://www.bigtime.net/blogs/asana-alternatives/",
+   "title": "10 Best Asana Alternatives in 2026 - Free and Paid",
+   "cited_text": "However, organizations that value a streamlined, easy-to-use approach may find that ClickUp’s depth is both its greatest asset and its primary drawbac..."
+  },
+  {
+   "url": "https://www.proprofsproject.com/blog/asana-alternatives/",
+   "title": "13 Asana Alternatives to Manage Your Projects Better in 2026",
+   "cited_text": "Pricing: A free plan is available for up to 10 users. Paid options start at $8.15/user/month. "
+  },
+  {
+   "url": "https://www.cloudwards.net/best-asana-alternatives/",
+   "title": "10 Best Asana Alternatives in 2026 [Free & Paid]",
+   "cited_text": "... Zoho Projects is another great all-rounder and a great addition for anyone who is already in the Zoho ecosystem. It offers a similar experience to..."
+  },
+  {
+   "url": "https://www.projectmanager.com/blog/asana-alternatives",
+   "title": "16 Best Asana Alternatives of 2026 (Free + Paid) - ProjectManager",
+   "cited_text": "It’s a colorful app that tries to appeal to a more general audience with project planning that provides the basics, such as setting deadlines and assi..."
+  },
+  {
+   "url": "https://www.projectmanager.com/blog/asana-alternatives",
+   "title": "16 Best Asana Alternatives of 2026 (Free + Paid) - ProjectManager",
+   "cited_text": "The pricing plan is somewhat deceptive, with user pricing looking affordable until you sign up and realize the monthly minimum. There’s a minimum of t..."
+  },
+  {
+   "url": "https://www.projectmanager.com/blog/asana-alternatives",
+   "title": "16 Best Asana Alternatives of 2026 (Free + Paid) - ProjectManager",
+   "cited_text": "While it’s not the best Asana alternative, Wrike offers task lists, kanban boards and Gantt charts in addition to reporting tools and integration with..."
+  },
+  {
+   "url": "https://thefrontkit.com/blogs/asana-alternatives-2026",
+   "title": "Asana Alternatives: 8 Project Management Options Compared for 2026 (Free, Open Source, Self-Hosted)",
+   "cited_text": "Plane for a modern general-purpose tool; OpenProject for classical Gantt-and-dependencies management. Both self-host with Docker-era tooling and charg..."
+  },
+  {
+   "url": "https://thefrontkit.com/blogs/asana-alternatives-2026",
+   "title": "Asana Alternatives: 8 Project Management Options Compared for 2026 (Free, Open Source, Self-Hosted)",
+   "cited_text": "Plane for a modern general-purpose tool; OpenProject for classical Gantt-and-dependencies management. Both self-host with Docker-era tooling and charg..."
+  },
+  {
+   "url": "https://thefrontkit.com/blogs/asana-alternatives-2026",
+   "title": "Asana Alternatives: 8 Project Management Options Compared for 2026 (Free, Open Source, Self-Hosted)",
+   "cited_text": "The alternatives win on price, on specialization, or on escaping per-seat economics entirely. "
+  }
+ ],
+ "cited_hosts": [
+  "bigtime.net",
+  "bigtime.net",
+  "bigtime.net",
+  "bigtime.net",
+  "bigtime.net",
+  "proprofsproject.com",
+  "cloudwards.net",
+  "projectmanager.com",
+  "projectmanager.com",
+  "projectmanager.com",
+  "thefrontkit.com",
+  "thefrontkit.com",
+  "thefrontkit.com"
+ ],
+ "answer": "Here are some solid free alternatives to Asana, ranging from popular commercial tools with generous free tiers to fully open-source, self-hosted options:\n\n## Popular Free-Tier Tools\n\n**Trello** – A drag-and-drop Kanban board tool that's very easy to pick up. It's very simple, with a familiar drag-and-drop board interface that is easy to pick up for basic task lists, with a low barrier to entry, making it a quick choice for small personal projects or lightweight team coordination. For smaller teams with straightforward needs, Trello remains a viable Asana alternative with strong integration potential.\n\n**ClickUp** – Known for packing a lot of functionality into its free plan. ClickUp offers a free plan, with paid plans starting at $10 per user per month (Unlimited) and $19 per user per month (Business) for more advanced features. It offers multiple views like List, Board, Calendar, Timeline, and Gantt, custom fields and statuses for tailored workflows, docs and whiteboards for collaboration, automations to reduce repetitive tasks, and reporting/goals tracking — though its depth can be both its greatest asset and primary drawback for teams wanting a simpler, more streamlined approach.\n\n**Zoho Projects** – A free plan is available for up to 10 users, with paid options starting at $8.15/user/month. It's a great all-rounder, especially for anyone already in the Zoho ecosystem, offering a similar experience to Asana with excellent collaboration features.\n\n**Monday.com** – Offers a more visual, general-audience take on project management. It provides project planning basics like setting deadlines and assigning tasks and resources, along with progress-tracking features that monitor budget, burn rate, and project velocity. Note that its pricing can be somewhat deceptive since there's a minimum of three users per plan, which adds up.\n\n**Wrike** – Offers task lists, Kanban boards, and Gantt charts in addition to reporting tools and integration with third-party apps such as Google Drive and Dropbox.\n\n## Free & Open-Source / Self-Hosted Options\n\nIf you want something with **no per-seat costs at all**, consider:\n\n- **Plane** – A modern general-purpose tool that self-hosts with Docker-era tooling and charges nothing per seat.\n- **OpenProject** – Good for classical Gantt-and-dependencies management, also self-hostable at no per-seat cost.\n\nThese are great if your team wants full control over data hosting and wants to win on price, specialization, or escaping per-seat economics entirely compared to Asana's structure.\n\n## Quick Recommendation\n\n- **Simplest/easiest to adopt:** Trello\n- **Most features packed into free tier:** ClickUp\n- **Best for teams already using Zoho apps:** Zoho Projects\n- **No cost ever, full control:** Plane or OpenProject (self-hosted)\n\nWould you like a deeper comparison of any of these based on team size, need for Gantt charts, automation, or AI features?",
+ "usage": {
+  "input": 11437,
+  "output": 1482,
+  "searches": 1,
+  "cost_usd": 0.0288
+ }
+}

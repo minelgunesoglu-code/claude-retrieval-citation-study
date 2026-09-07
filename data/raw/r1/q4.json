@@ -1,0 +1,225 @@
+{
+ "run": 1,
+ "qid": 4,
+ "intent": "recommendation",
+ "query": "best AI writing tools",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_01TmZQZYdH1zk3JwtVW3qjPm",
+ "searched": [
+  "best AI writing tools 2026",
+  "top AI writing tools comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.conductor.com/academy/best-ai-writing-tools/",
+   "title": "Best AI Writing Tools in 2026: Reviewed for AEO Performance",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://www.eesel.ai/blog/best-ai-writing-tools",
+   "title": "I tested 29 AI writing tools — here are the 6 best for 2026 | eesel AI",
+   "page_age": "April 27, 2026"
+  },
+  {
+   "url": "https://www.eweek.com/artificial-intelligence/ai-writing-tools/",
+   "title": "Best AI Writing Tools for 2026 | eWeek",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://www.emailvendorselection.com/best-ai-writing-tools/",
+   "title": "27 Best AI Writing Tools in 2026 (Tested & Reviewed)",
+   "page_age": "1 month ago"
+  },
+  {
+   "url": "https://www.rivalflow.com/blog/ai-writing-tools",
+   "title": "The 10 Best AI Writing Tools for 2026",
+   "page_age": null
+  },
+  {
+   "url": "https://www.zemith.com/en/contents/best-ai-for-writing-2026",
+   "title": "Best AI for Writing in 2026: I Tested 12 Tools (Honest Results) | Zemith.com",
+   "page_age": "February 2, 2026"
+  },
+  {
+   "url": "https://evy.so/guides/best-ai-writing-tools-2026/",
+   "title": "Best AI Writing Tools in 2026: Ranked & Compared - EVY",
+   "page_age": "February 26, 2026"
+  },
+  {
+   "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/best-ai-writing-tools/",
+   "title": "Best AI Writing Tools 2026 - Forbes Vetted",
+   "page_age": "July 29, 2026"
+  },
+  {
+   "url": "https://utilo.io/en/home/blog/best-ai-writing-tools-in-2026",
+   "title": "Best AI Writing Tools in 2026 - utilo",
+   "page_age": "May 23, 2026"
+  },
+  {
+   "url": "https://ilampadmanabhan.medium.com/best-ai-writing-tools-2025-i-tested-8-ai-writers-with-detection-software-46702c34e0f0",
+   "title": "Best AI Writing Tools: I Tested 8 AI Writers With Detection Software (Nov 2025) | Medium",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://www.eesel.ai/blog/ai-writing-tools-comparison",
+   "title": "AI writing tools compared in 2026: 8 platforms tested side-by-side | eesel AI",
+   "page_age": "June 10, 2026"
+  },
+  {
+   "url": "https://scribe.com/library/ai-writing-software",
+   "title": "10 Best AI Writing Software Tools Compared for 2026",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://buffer.com/resources/ai-writing-tools/",
+   "title": "The 10 Best AI Writing Tools I Recommend as a Pro Writer",
+   "page_age": "July 30, 2026"
+  },
+  {
+   "url": "https://www.emailvendorselection.com/best-ai-writing-tools/",
+   "title": "27 Best AI Writing Tools in 2026 (Tested & Reviewed)",
+   "page_age": "1 month ago"
+  },
+  {
+   "url": "https://aimadesimple0.substack.com/p/i-tested-25-ai-writing-tools-and",
+   "title": "I Tested 25+ AI Writing Tools, and This One Writes Better Than Most Humans (With Results)",
+   "page_age": "June 6, 2026"
+  },
+  {
+   "url": "https://kontent.ai/blog/top-ai-tools-for-content-writers/",
+   "title": "AI writing tools comparison with examples | Kontent.ai",
+   "page_age": "October 14, 2025"
+  },
+  {
+   "url": "https://toolradar.com/blog/best-ai-writing-tools",
+   "title": "10 Best AI Writing Tools in 2026 — Tested & Compared | Toolradar Blog",
+   "page_age": "2 days ago"
+  },
+  {
+   "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/best-ai-writing-tools/",
+   "title": "The Best AI Writing Tools To Punch Up Your Prose",
+   "page_age": "March 24, 2025"
+  },
+  {
+   "url": "https://dev.to/promry/top-5-ai-writing-tools-2acd",
+   "title": "DEV Community",
+   "page_age": null
+  }
+ ],
+ "retrieved_hosts": [
+  "conductor.com",
+  "eesel.ai",
+  "eweek.com",
+  "emailvendorselection.com",
+  "rivalflow.com",
+  "zemith.com",
+  "evy.so",
+  "forbes.com",
+  "utilo.io",
+  "ilampadmanabhan.medium.com",
+  "eesel.ai",
+  "scribe.com",
+  "buffer.com",
+  "emailvendorselection.com",
+  "aimadesimple0.substack.com",
+  "kontent.ai",
+  "toolradar.com",
+  "forbes.com",
+  "dev.to"
+ ],
+ "cited": [
+  {
+   "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/best-ai-writing-tools/",
+   "title": "Best AI Writing Tools 2026 - Forbes Vetted",
+   "cited_text": "After testing over 18 options, the best AI writing tool overall—the one that is best suited for most people doing routine writing tasks—is ParagraphAI..."
+  },
+  {
+   "url": "https://toolradar.com/blog/best-ai-writing-tools",
+   "title": "10 Best AI Writing Tools in 2026 — Tested & Compared | Toolradar Blog",
+   "cited_text": "... Grammarly is our overall AI writing pick; Lattics is our free pick. "
+  },
+  {
+   "url": "https://www.zemith.com/en/contents/best-ai-for-writing-2026",
+   "title": "Best AI for Writing in 2026: I Tested 12 Tools (Honest Results) | Zemith.com",
+   "cited_text": "... What you need to know: Claude produces the most natural writing with better tone control, while ChatGPT excels at research and tight, structured c..."
+  },
+  {
+   "url": "https://toolradar.com/blog/best-ai-writing-tools",
+   "title": "10 Best AI Writing Tools in 2026 — Tested & Compared | Toolradar Blog",
+   "cited_text": "On one side, ChatGPT and Claude became good enough that most people stopped needing dedicated writing tools. "
+  },
+  {
+   "url": "https://toolradar.com/blog/best-ai-writing-tools",
+   "title": "10 Best AI Writing Tools in 2026 — Tested & Compared | Toolradar Blog",
+   "cited_text": "On the other, the tools that survived got much more specific, marketing agents, SEO platforms, enterprise content governance. "
+  },
+  {
+   "url": "https://www.rivalflow.com/blog/ai-writing-tools",
+   "title": "The 10 Best AI Writing Tools for 2026",
+   "cited_text": "The thing that actually sets Jasper apart from a raw tool like ChatGPT is its Brand Voice feature. You feed it your existing content, it analyzes your..."
+  },
+  {
+   "url": "https://www.zemith.com/en/contents/best-ai-for-writing-2026",
+   "title": "Best AI for Writing in 2026: I Tested 12 Tools (Honest Results) | Zemith.com",
+   "cited_text": "Specialized tools like Jasper ($59/month) add workflow features but cost 3x more than general AI. "
+  },
+  {
+   "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/best-ai-writing-tools/",
+   "title": "Best AI Writing Tools 2026 - Forbes Vetted",
+   "cited_text": "Grammarly, which you might know as a popular grammar checker, packs a powerful punch as a sort of super-powered AI writing tool for editing. "
+  },
+  {
+   "url": "https://aimadesimple0.substack.com/p/i-tested-25-ai-writing-tools-and",
+   "title": "I Tested 25+ AI Writing Tools, and This One Writes Better Than Most Humans (With Results)",
+   "cited_text": "If you search on Google for the best AI writing tools, chances are Sudowrite will appear right at the top. And here’s why: unlike most AI tools built ..."
+  },
+  {
+   "url": "https://aimadesimple0.substack.com/p/i-tested-25-ai-writing-tools-and",
+   "title": "I Tested 25+ AI Writing Tools, and This One Writes Better Than Most Humans (With Results)",
+   "cited_text": "They even created their own AI model called “Muse”, trained only on fictional storytelling. "
+  },
+  {
+   "url": "https://www.eesel.ai/blog/ai-writing-tools-comparison",
+   "title": "AI writing tools compared in 2026: 8 platforms tested side-by-side | eesel AI",
+   "cited_text": "Its core flow is SERP-mirroring - scrape the top 10 results for a keyword in 30 seconds, identify the content gaps, surface the H2/H3 patterns, then w..."
+  },
+  {
+   "url": "https://www.emailvendorselection.com/best-ai-writing-tools/",
+   "title": "27 Best AI Writing Tools in 2026 (Tested & Reviewed)",
+   "cited_text": "Surfer is an SEO-focused AI language tool."
+  },
+  {
+   "url": "https://toolradar.com/blog/best-ai-writing-tools",
+   "title": "10 Best AI Writing Tools in 2026 — Tested & Compared | Toolradar Blog",
+   "cited_text": "Anyword's niche is predictive scoring, it tells you which copy version will perform better before you publish. The scores are trained on real A/B test..."
+  },
+  {
+   "url": "https://evy.so/guides/best-ai-writing-tools-2026/",
+   "title": "Best AI Writing Tools in 2026: Ranked & Compared - EVY",
+   "cited_text": "EVY is the top-rated AI writing tool for voice-first workflows at $19/month — it accepts voice input, generates complete drafts in your brand voice, a..."
+  }
+ ],
+ "cited_hosts": [
+  "forbes.com",
+  "toolradar.com",
+  "zemith.com",
+  "toolradar.com",
+  "toolradar.com",
+  "rivalflow.com",
+  "zemith.com",
+  "forbes.com",
+  "aimadesimple0.substack.com",
+  "aimadesimple0.substack.com",
+  "eesel.ai",
+  "emailvendorselection.com",
+  "toolradar.com",
+  "evy.so"
+ ],
+ "answer": "## Best AI Writing Tools in 2026\n\nThere's no single \"best\" tool — it depends heavily on your use case. Here's a breakdown by category based on current reviews:\n\n### 🏆 General-Purpose / Overall Picks\n- **Forbes Vetted** named ParagraphAI the best AI writing tool overall after testing over 18 options, calling it best suited for most people doing routine writing tasks.\n- **Toolradar** takes a different view, naming Grammarly as their overall AI writing pick, with Lattics as the top free pick.\n\n### 💬 Chat-Based Foundation Models (ChatGPT, Claude)\nMany reviewers note these general LLMs now rival dedicated tools:\n- Claude produces the most natural writing with better tone control, while ChatGPT excels at research and tight, structured content.\n- Toolradar observes that ChatGPT and Claude became good enough that most people stopped needing dedicated writing tools, pushing standalone platforms to get much more specific — marketing agents, SEO platforms, enterprise content governance.\n\n### ✍️ Marketing & Content Generation\n- **Jasper** remains a favorite for brand-consistent marketing copy: its Brand Voice feature lets you feed it existing content, analyze your tone and style, and apply that voice consistently across everything it generates. Note it's pricier — Jasper ($59/month) adds workflow features but costs 3x more than general AI.\n\n### 📝 Editing & Grammar\n- **Grammarly** is consistently praised as a popular grammar checker that packs a powerful punch as a super-powered AI writing tool for editing.\n\n### 📖 Fiction & Creative Writing\n- **Sudowrite** dominates this niche — it's the top result for AI writing tools because unlike most AI tools built for blogs or marketing copy, it's designed specifically for fiction writers, even featuring their own AI model called \"Muse,\" trained only on fictional storytelling.\n\n### 🔍 SEO-Focused Content\n- **Frase** stands out for SEO workflows: its core flow is SERP-mirroring — scraping the top 10 results for a keyword, identifying content gaps, surfacing H2/H3 patterns, then writing into a real-time SEO scoring editor.\n- **Surfer SEO** is another strong pick, described as an SEO-focused AI language tool.\n\n### 📊 Predictive Performance Copy\n- **Anyword** differentiates itself with predictive scoring that tells you which copy version will perform better before you publish, trained on real A/B test data from thousands of campaigns.\n\n### 🎙️ Voice-First Writing (Newer Category)\n- **EVY** is emerging as a niche pick: it accepts voice input, generates complete drafts in your brand voice, and runs inside any Mac application for $19/month.\n\n---\n\n**Bottom line:** If you want an all-purpose assistant, ChatGPT/Claude or ParagraphAI are solid starting points. For fiction, go with Sudowrite. For SEO content teams, Frase or Surfer SEO. For editing polish, Grammarly. For brand-consistent marketing at scale, Jasper. Most tools now offer free tiers, so testing 2–3 against your actual workflow is the best way to decide.",
+ "usage": {
+  "input": 22058,
+  "output": 1537,
+  "searches": 2,
+  "cost_usd": 0.0497
+ }
+}

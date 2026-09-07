@@ -1,0 +1,213 @@
+{
+ "run": 2,
+ "qid": 5,
+ "intent": "comparison",
+ "query": "HubSpot vs Salesforce",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "HubSpot vs Salesforce comparison 2026",
+  "HubSpot vs Salesforce pricing features"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.gartner.com/reviews/market/b2b-marketing-automation-platforms/compare/hubspot-vs-salesforce",
+   "title": "HubSpot vs Salesforce 2026 | Gartner Peer Insights",
+   "page_age": null
+  },
+  {
+   "url": "https://monday.com/blog/crm-and-sales/hubspot-vs-salesforce/",
+   "title": "HubSpot vs. Salesforce 2026: Pricing, Features and Alternatives",
+   "page_age": "April 20, 2026"
+  },
+  {
+   "url": "https://www.resonatehq.com/blog/hubspot-vs-salesforce-a-comprehensive-comparison",
+   "title": "HubSpot vs Salesforce Comparison 2026: Pricing & Features | Resonate Blog",
+   "page_age": "July 6, 2026"
+  },
+  {
+   "url": "https://vantagepoint.io/blog/sf/salesforce-vs-hubspot-2026-comparison",
+   "title": "Salesforce vs HubSpot 2026: Which CRM Should You Choose?",
+   "page_age": "May 27, 2026"
+  },
+  {
+   "url": "https://tech-insider.org/hubspot-vs-salesforce-2026/",
+   "title": "HubSpot vs Salesforce 2026: 3.4x Cost Gap [Tested]",
+   "page_age": "June 4, 2026"
+  },
+  {
+   "url": "https://www.onsaas.me/blog/salesforce-vs-hubspot",
+   "title": "Salesforce vs HubSpot: Our Honest Take on Which One's Worth It",
+   "page_age": "June 25, 2026"
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/salesforce-vs-hubspot/",
+   "title": "Salesforce vs. HubSpot (2026 Comparison) – Forbes Advisor",
+   "page_age": "January 30, 2026"
+  },
+  {
+   "url": "https://techsifted.com/comparisons/hubspot-vs-salesforce-2026/",
+   "title": "HubSpot vs Salesforce 2026: CRM Compared for Growing Teams | TechSifted",
+   "page_age": "July 15, 2026"
+  },
+  {
+   "url": "https://zeeg.me/en/blog/post/hubspot-vs-salesforce",
+   "title": "HubSpot vs Salesforce: Features, Pricing, Pros & Cons (2026) - Zeeg",
+   "page_age": "January 19, 2026"
+  },
+  {
+   "url": "https://www.resonatehq.com/blog/hubspot-vs-salesforce-a-comprehensive-comparison",
+   "title": "HubSpot vs Salesforce Comparison 2026: Pricing & Features | Resonate Blog",
+   "page_age": "July 6, 2026"
+  },
+  {
+   "url": "https://zapier.com/blog/hubspot-vs-salesforce/",
+   "title": "HubSpot vs. Salesforce: Which is right for you?",
+   "page_age": "January 2, 2025"
+  },
+  {
+   "url": "https://www.business.com/articles/salesforce-vs-hubspot/",
+   "title": "Salesforce vs HubSpot: How Do They Compare in 2026?",
+   "page_age": "July 17, 2026"
+  },
+  {
+   "url": "https://monday.com/blog/crm-and-sales/hubspot-vs-salesforce/",
+   "title": "HubSpot vs. Salesforce 2026: Pricing, Features and Alternatives",
+   "page_age": "April 20, 2026"
+  },
+  {
+   "url": "https://www.onsaas.me/blog/salesforce-vs-hubspot",
+   "title": "Salesforce vs HubSpot: Our Honest Take on Which One's Worth It",
+   "page_age": "June 25, 2026"
+  },
+  {
+   "url": "https://mountainise.com/blog/hubspot-vs-salesforce-comparison/",
+   "title": "HubSpot vs Salesforce 2026: Complete Comparison & Pricing",
+   "page_age": "July 7, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "gartner.com",
+  "monday.com",
+  "resonatehq.com",
+  "vantagepoint.io",
+  "tech-insider.org",
+  "onsaas.me",
+  "forbes.com",
+  "techsifted.com",
+  "zeeg.me",
+  "resonatehq.com",
+  "zapier.com",
+  "business.com",
+  "monday.com",
+  "onsaas.me",
+  "mountainise.com"
+ ],
+ "cited": [
+  {
+   "url": "https://www.resonatehq.com/blog/hubspot-vs-salesforce-a-comprehensive-comparison",
+   "title": "HubSpot vs Salesforce Comparison 2026: Pricing & Features | Resonate Blog",
+   "cited_text": "Both are industry-leading CRM platforms, but they take fundamentally different approaches: HubSpot offers an all-in-one platform built for usability, ..."
+  },
+  {
+   "url": "https://www.resonatehq.com/blog/hubspot-vs-salesforce-a-comprehensive-comparison",
+   "title": "HubSpot vs Salesforce Comparison 2026: Pricing & Features | Resonate Blog",
+   "cited_text": "... Quick answer: HubSpot wins on usability, total cost of ownership, marketing tools (included), and time-to-value — best for SMB and mid-market (1-5..."
+  },
+  {
+   "url": "https://www.resonatehq.com/blog/hubspot-vs-salesforce-a-comprehensive-comparison",
+   "title": "HubSpot vs Salesforce Comparison 2026: Pricing & Features | Resonate Blog",
+   "cited_text": "Salesforce wins on enterprise customisation, AppExchange depth, and field service — best for 500+ employees with dedicated admin teams. \n\n"
+  },
+  {
+   "url": "https://www.resonatehq.com/blog/hubspot-vs-salesforce-a-comprehensive-comparison",
+   "title": "HubSpot vs Salesforce Comparison 2026: Pricing & Features | Resonate Blog",
+   "cited_text": "Both are industry-leading CRM platforms, but they take fundamentally different approaches: HubSpot offers an all-in-one platform built for usability, ..."
+  },
+  {
+   "url": "https://www.resonatehq.com/blog/hubspot-vs-salesforce-a-comprehensive-comparison",
+   "title": "HubSpot vs Salesforce Comparison 2026: Pricing & Features | Resonate Blog",
+   "cited_text": "HubSpot is the fastest-growing major CRM platform. \n\nRevenue grew from $883 million in 2020 to approximately $3.1B trailing-twelve-month revenue headi..."
+  },
+  {
+   "url": "https://www.resonatehq.com/blog/hubspot-vs-salesforce-a-comprehensive-comparison",
+   "title": "HubSpot vs Salesforce Comparison 2026: Pricing & Features | Resonate Blog",
+   "cited_text": "HubSpot ended 2025 with 288,706 paying customers across 135+ countries - nearly 2x Salesforce's reported 150,000+ customer"
+  },
+  {
+   "url": "https://www.resonatehq.com/blog/hubspot-vs-salesforce-a-comprehensive-comparison",
+   "title": "HubSpot vs Salesforce Comparison 2026: Pricing & Features | Resonate Blog",
+   "cited_text": "For a 25-person team, HubSpot Professional costs ~$38,040/year vs ~$49,500/year for Salesforce Enterprise — an ~$11,500 annual gap that widens to ~$70..."
+  },
+  {
+   "url": "https://www.resonatehq.com/blog/hubspot-vs-salesforce-a-comprehensive-comparison",
+   "title": "HubSpot vs Salesforce Comparison 2026: Pricing & Features | Resonate Blog",
+   "cited_text": "Key difference: HubSpot includes marketing tools in every tier. With Salesforce, marketing requires a separate product purchase (Marketing Cloud or Pa..."
+  },
+  {
+   "url": "https://www.onsaas.me/blog/salesforce-vs-hubspot",
+   "title": "Salesforce vs HubSpot: Our Honest Take on Which One's Worth It",
+   "cited_text": "Salesforce's real cost typically runs 30–40% higher than the sticker price once you factor in implementation consulting (often $5,000–$50,000+ for mid..."
+  },
+  {
+   "url": "https://vantagepoint.io/blog/sf/salesforce-vs-hubspot-2026-comparison",
+   "title": "Salesforce vs HubSpot 2026: Which CRM Should You Choose?",
+   "cited_text": "Both platforms have made massive AI investments, but their strategies differ fundamentally. Salesforce's AI strategy is agentic — built around autonom..."
+  },
+  {
+   "url": "https://tech-insider.org/hubspot-vs-salesforce-2026/",
+   "title": "HubSpot vs Salesforce 2026: 3.4x Cost Gap [Tested]",
+   "cited_text": "Salesforce has responded with Agentforce, an agentic AI platform that has already secured 9,500+ paid deals and processed 3.2 trillion tokens. "
+  },
+  {
+   "url": "https://tech-insider.org/hubspot-vs-salesforce-2026/",
+   "title": "HubSpot vs Salesforce 2026: 3.4x Cost Gap [Tested]",
+   "cited_text": "In 2026, HubSpot has closed several enterprise gaps by launching Breeze AI across all paid tiers and dropping its Starter price to $15/seat/month. "
+  },
+  {
+   "url": "https://monday.com/blog/crm-and-sales/hubspot-vs-salesforce/",
+   "title": "HubSpot vs. Salesforce 2026: Pricing, Features and Alternatives",
+   "cited_text": "Salesforce offers near-infinite customization, but you&#x27;ll need developers to do it. HubSpot allows for simpler, no-code changes but can feel rigi..."
+  },
+  {
+   "url": "https://vantagepoint.io/blog/sf/salesforce-vs-hubspot-2026-comparison",
+   "title": "Salesforce vs HubSpot 2026: Which CRM Should You Choose?",
+   "cited_text": "Here's what most comparison articles miss: the quality of your Salesforce implementation determines 90% of your ROI. A poorly implemented Salesforce i..."
+  },
+  {
+   "url": "https://monday.com/blog/crm-and-sales/hubspot-vs-salesforce/",
+   "title": "HubSpot vs. Salesforce 2026: Pricing, Features and Alternatives",
+   "cited_text": "AI agents (Agentforce): Automate prospecting, call summaries, and pipeline updates help you stay in control · Data Cloud: Pulls your first-party data ..."
+  },
+  {
+   "url": "https://tech-insider.org/hubspot-vs-salesforce-2026/",
+   "title": "HubSpot vs Salesforce 2026: 3.4x Cost Gap [Tested]",
+   "cited_text": "Both platforms have evolved significantly, but the philosophical divide remains: HubSpot optimizes for time-to-value, while Salesforce optimizes for c..."
+  }
+ ],
+ "cited_hosts": [
+  "resonatehq.com",
+  "resonatehq.com",
+  "resonatehq.com",
+  "resonatehq.com",
+  "resonatehq.com",
+  "resonatehq.com",
+  "resonatehq.com",
+  "resonatehq.com",
+  "onsaas.me",
+  "vantagepoint.io",
+  "tech-insider.org",
+  "tech-insider.org",
+  "monday.com",
+  "vantagepoint.io",
+  "monday.com",
+  "tech-insider.org"
+ ],
+ "answer": "## HubSpot vs Salesforce: 2026 Comparison\n\nBoth are leading CRM platforms, but they take fundamentally different approaches. Both are industry-leading CRM platforms, but they take fundamentally different approaches: HubSpot offers an all-in-one platform built for usability, while Salesforce provides a modular ecosystem designed for enterprise.\n\n### Quick Verdict\nHubSpot wins on usability, total cost of ownership, marketing tools (included), and time-to-value — best for SMB and mid-market (1-500 employees). Salesforce wins on enterprise customisation, AppExchange depth, and field service — best for 500+ employees with dedicated admin teams.\n\n### Market Position\nSalesforce remains the dominant CRM vendor with 20.7% of the global market per IDC's most recent Worldwide Semi-Annual Software Tracker — more than its four nearest competitors combined. Meanwhile, HubSpot is the fastest-growing major CRM platform, with revenue growing from $883 million in 2020 to approximately $3.1B trailing-twelve-month revenue heading into 2026 (20-25% year-over-year growth). In terms of customer base, HubSpot ended 2025 with 288,706 paying customers across 135+ countries — nearly 2x Salesforce's reported 150,000+ customers.\n\n### Pricing\nPricing is one of the biggest differentiators. For a mid-sized team, a 25-person team on HubSpot Professional costs ~$38,040/year vs ~$49,500/year for Salesforce Enterprise — an ~$11,500 annual gap that widens to ~$70,000 at 100 users, before adding Salesforce Marketing Cloud ($1,250+/mo).\n\nA key structural difference is bundling: HubSpot includes marketing tools in every tier, while with Salesforce, marketing requires a separate product purchase (Marketing Cloud or Pardot), adding $1,250–$4,200/month to your CRM costs.\n\nBeyond sticker price, Salesforce often carries hidden costs: Salesforce's real cost typically runs 30–40% higher than the sticker price once you factor in implementation consulting (often $5,000–$50,000+ for mid-size deployments), a dedicated admin salary ($80,000–$120,000/year in most markets), premium support tiers, and add-ons that unlock features competitors include by default.\n\n### AI Capabilities\nBoth platforms have invested heavily in AI, but with different philosophies. Both platforms have made massive AI investments, but their strategies differ fundamentally — Salesforce's AI strategy is agentic, built around autonomous AI agents that can execute multi-step tasks across your entire data ecosystem. On the traction side, Salesforce's Agentforce is an agentic AI platform that has already secured 9,500+ paid deals and processed 3.2 trillion tokens. HubSpot's approach differs: HubSpot has closed several enterprise gaps by launching Breeze AI across all paid tiers and dropping its Starter price to $15/seat/month.\n\n### Customization & Complexity\nThis is where the platforms diverge most. Salesforce offers near-infinite customization, but you'll need developers to do it, while HubSpot allows for simpler, no-code changes but can feel rigid if your process isn't standard. On the flip side, Salesforce's power comes with real overhead: the quality of your Salesforce implementation determines 90% of your ROI — a poorly implemented Salesforce instance is worse than no CRM at all, creating data silos, frustrating users, and becoming a cost center instead of a revenue driver.\n\n### Ecosystem\nSalesforce still leads in raw scale of ecosystem: Salesforce's ecosystem includes 20M+ Trailblazers, vetted AppExchange apps, and industry-specific tools for 15+ verticals.\n\n### Bottom Line\n- **Choose HubSpot if:** You're an SMB or mid-market company (roughly 1–500 employees) that wants fast time-to-value, an all-in-one marketing+sales+service platform, predictable costs, and minimal admin overhead.\n- **Choose Salesforce if:** You're a larger enterprise (500+ employees) with complex, non-standard sales processes, dedicated admin/dev resources, and need deep customization, multi-cloud integration, or industry-specific solutions.\n\nAs one analysis put it: the philosophical divide remains — HubSpot optimizes for time-to-value while Salesforce optimizes for ceiling of capability. For teams under 50 users who want a CRM that works out of the box, HubSpot delivers faster ROI, while for organizations that need deep customization, complex multi-cloud deployments, and the ability to model virtually any business process, Salesforce remains unmatched.",
+ "usage": {
+  "input": 19725,
+  "output": 2118,
+  "searches": 2,
+  "cost_usd": 0.0503
+ }
+}

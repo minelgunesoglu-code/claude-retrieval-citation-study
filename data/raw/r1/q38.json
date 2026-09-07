@@ -1,0 +1,20 @@
+{
+ "run": 1,
+ "qid": 38,
+ "intent": "how-to",
+ "query": "how to pick an email marketing platform",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [],
+ "retrieved": [],
+ "retrieved_hosts": [],
+ "cited": [],
+ "cited_hosts": [],
+ "answer": "Choosing the right email marketing platform depends on your business size, technical skills, and goals. Here's a structured approach to making the decision:\n\n## 1. Define Your Needs First\n- **List size and growth plans** – Some platforms price by subscriber count, others by email volume\n- **Use case** – Simple newsletters, complex automation/drip campaigns, e-commerce triggers, or transactional emails\n- **Team skill level** – Do you need drag-and-drop simplicity or are you comfortable with HTML/CSS and advanced logic builders?\n\n## 2. Key Features to Compare\n\n**Core functionality**\n- Email builder (drag-and-drop vs. code editor)\n- Template library and customization\n- List segmentation and tagging\n- A/B testing capabilities\n\n**Automation depth**\n- Basic autoresponders vs. multi-step behavioral workflows\n- Trigger options (site visits, purchases, form submissions, etc.)\n\n**Integrations**\n- CRM compatibility (Salesforce, HubSpot)\n- E-commerce platforms (Shopify, WooCommerce)\n- Zapier/API access for custom connections\n\n**Deliverability & compliance**\n- Sender reputation tools\n- GDPR/CAN-SPAM compliance features\n- Built-in spam testing\n\n## 3. Evaluate Pricing Models\n- **Per-subscriber pricing** (common, but costs scale with list growth)\n- **Per-send pricing** (better if you have large lists but send infrequently)\n- **Flat-rate/tiered plans** (good for predictable budgeting)\n- Watch for hidden costs: extra fees for automation, multiple users, or advanced segmentation\n\n## 4. Test Usability\n- Sign up for free trials or freemium tiers (Mailchimp, MailerLite, Brevo, etc. often have these)\n- Build a test campaign to gauge the learning curve\n- Check mobile responsiveness of templates\n\n## 5. Check Analytics & Reporting\n- Open/click rates, conversion tracking\n- Revenue attribution (critical for e-commerce)\n- Custom dashboard options\n\n## 6. Assess Support & Scalability\n- Live chat vs. email-only support\n- Documentation/community resources\n- Ability to upgrade features as you grow without switching platforms\n\n## 7. Popular Options by Use Case\n- **Beginners/small business:** Mailchimp, MailerLite, Constant Contact\n- **E-commerce focus:** Klaviyo, Omnisend\n- **Advanced automation/CRM blend:** ActiveCampaign, HubSpot\n- **Budget-conscious with good deliverability:** Brevo (formerly Sendinblue)\n- **Developers/transactional emails:** SendGrid, Postmark\n\n## Quick Decision Framework\n1. Shortlist 2-3 platforms based on your must-have features\n2. Run trials with real content\n3. Compare actual costs at your projected list size in 6-12 months\n4. Check reviews specifically about deliverability and customer support responsiveness\n\nWould you like recommendations tailored to a specific type of business (e-commerce, SaaS, blog, etc.) or budget range?",
+ "usage": {
+  "input": 2811,
+  "output": 1169,
+  "searches": 0,
+  "cost_usd": 0.0087
+ }
+}

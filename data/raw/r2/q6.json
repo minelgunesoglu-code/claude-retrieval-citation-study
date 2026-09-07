@@ -1,0 +1,171 @@
+{
+ "run": 2,
+ "qid": 6,
+ "intent": "comparison",
+ "query": "Notion vs Asana",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "Notion vs Asana comparison 2026",
+  "Notion pricing plans vs Asana pricing plans"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.nuclino.com/solutions/notion-vs-asana",
+   "title": "Notion vs Asana: Comparison and Review (2026)",
+   "page_age": null
+  },
+  {
+   "url": "https://www.cloudwards.net/notion-vs-asana/",
+   "title": "Notion vs Asana Comparison & Differences 2026: Which Is Better?",
+   "page_age": "May 11, 2026"
+  },
+  {
+   "url": "https://thedigitalprojectmanager.com/tools/asana-vs-notion/",
+   "title": "Asana vs. Notion: Comparison & Expert Reviews For 2026",
+   "page_age": "January 3, 2026"
+  },
+  {
+   "url": "https://www.rock.so/blog/asana-vs-notion",
+   "title": "Asana vs Notion (2026): Honest Comparison + Pricing - Rock",
+   "page_age": "May 5, 2026"
+  },
+  {
+   "url": "https://www.productivetemply.com/blog/notion-vs-asana",
+   "title": "Notion vs Asana: Honest Comparison for 2026 (I tried both)",
+   "page_age": "5 days ago"
+  },
+  {
+   "url": "https://minervatechno.com/notion-vs-asana/",
+   "title": "Notion vs Asana: Which Should You Use? (2026 Honest Comparison) - Minerva Techno",
+   "page_age": "June 29, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "nuclino.com",
+  "cloudwards.net",
+  "thedigitalprojectmanager.com",
+  "rock.so",
+  "productivetemply.com",
+  "minervatechno.com"
+ ],
+ "cited": [
+  {
+   "url": "https://www.nuclino.com/solutions/notion-vs-asana",
+   "title": "Notion vs Asana: Comparison and Review (2026)",
+   "cited_text": "The main difference between Notion and Asana is focus. Asana centers on structured project and task tracking, while Notion combines tasks with documen..."
+  },
+  {
+   "url": "https://www.cloudwards.net/notion-vs-asana/",
+   "title": "Notion vs Asana Comparison & Differences 2026: Which Is Better?",
+   "cited_text": "The main difference between Asana and Notion is that Asana has advanced project management capabilities and few collaboration tools, whereas Notion ha..."
+  },
+  {
+   "url": "https://www.rock.so/blog/asana-vs-notion",
+   "title": "Asana vs Notion (2026): Honest Comparison + Pricing - Rock",
+   "cited_text": "Asana arrives with structure. The hierarchy is decided, the field types are decided, the reporting views are decided.\n\n"
+  },
+  {
+   "url": "https://www.rock.so/blog/asana-vs-notion",
+   "title": "Asana vs Notion (2026): Honest Comparison + Pricing - Rock",
+   "cited_text": "New teammates open it and know where to log a task, where to set a due date, where to flag a blocker. Onboarding takes minutes for anyone who has used..."
+  },
+  {
+   "url": "https://www.rock.so/blog/asana-vs-notion",
+   "title": "Asana vs Notion (2026): Honest Comparison + Pricing - Rock",
+   "cited_text": "Notion arrives with components. Pages, databases, properties, views, relations, formulas. The team architect decides what a project tracker looks like..."
+  },
+  {
+   "url": "https://www.rock.so/blog/asana-vs-notion",
+   "title": "Asana vs Notion (2026): Honest Comparison + Pricing - Rock",
+   "cited_text": "Onboarding takes longer because every workspace looks different. \n\n"
+  },
+  {
+   "url": "https://www.nuclino.com/solutions/notion-vs-asana",
+   "title": "Notion vs Asana: Comparison and Review (2026)",
+   "cited_text": "Workflow complexity: Asana supports dependencies, milestones, and automation out of the box. Notion handles simpler task flows and relies more on manu..."
+  },
+  {
+   "url": "https://thedigitalprojectmanager.com/tools/asana-vs-notion/",
+   "title": "Asana vs. Notion: Comparison & Expert Reviews For 2026",
+   "cited_text": "Asana is a work management platform that excels in organizing complex projects with structured tools like timelines, Kanban boards, workload tracking,..."
+  },
+  {
+   "url": "https://www.cloudwards.net/notion-vs-asana/",
+   "title": "Notion vs Asana Comparison & Differences 2026: Which Is Better?",
+   "cited_text": "If you need robust real-time document creators, asset managers and wikis, Notion might be a better choice for you and your team. "
+  },
+  {
+   "url": "https://thedigitalprojectmanager.com/tools/asana-vs-notion/",
+   "title": "Asana vs. Notion: Comparison & Expert Reviews For 2026",
+   "cited_text": "Notion is a project management tool that provides a flexible, all-in-one workspace where you can customize pages to manage tasks, notes, wikis, and da..."
+  },
+  {
+   "url": "https://minervatechno.com/notion-vs-asana/",
+   "title": "Notion vs Asana: Which Should You Use? (2026 Honest Comparison) - Minerva Techno",
+   "cited_text": "Verdict: If your primary use of AI is operational (moving work forward, managing deadlines, automating workflows), Asana’s AI is more useful. If you u..."
+  },
+  {
+   "url": "https://minervatechno.com/notion-vs-asana/",
+   "title": "Notion vs Asana: Which Should You Use? (2026 Honest Comparison) - Minerva Techno",
+   "cited_text": "Here’s how their paid tiers compare as of 2026: Note: Notion AI is only fully included from the Business plan. The Plus plan includes only trial-level..."
+  },
+  {
+   "url": "https://www.rock.so/blog/asana-vs-notion",
+   "title": "Asana vs Notion (2026): Honest Comparison + Pricing - Rock",
+   "cited_text": "Worth flagging: Asana’s free tier was reduced to 2 users in 2025. Teams that joined Asana on the old 15-user free tier now face an upgrade cliff. "
+  },
+  {
+   "url": "https://minervatechno.com/notion-vs-asana/",
+   "title": "Notion vs Asana: Which Should You Use? (2026 Honest Comparison) - Minerva Techno",
+   "cited_text": "Notion’s free plan was made less generous in a 2025 update — some collaboration features and Slack automations now require paid plans."
+  },
+  {
+   "url": "https://www.rock.so/blog/asana-vs-notion",
+   "title": "Asana vs Notion (2026): Honest Comparison + Pricing - Rock",
+   "cited_text": "First, Notion Plus is the cheapest option below 9 people, beating both Asana tiers and Rock. Second, Asana Advanced doubles the cost of every other op..."
+  },
+  {
+   "url": "https://www.productivetemply.com/blog/notion-vs-asana",
+   "title": "Notion vs Asana: Honest Comparison for 2026 (I tried both)",
+   "cited_text": "Asana becomes expensive quickly because of the two-seat minimum and higher tiers for advanced features. For solo users or small teams, Notion usually ..."
+  },
+  {
+   "url": "https://www.rock.so/blog/asana-vs-notion",
+   "title": "Asana vs Notion (2026): Honest Comparison + Pricing - Rock",
+   "cited_text": "The flexibility is real and the trade-off is real. For agency owners running multiple client projects with similar shapes, Asana’s structured model ke..."
+  },
+  {
+   "url": "https://www.productivetemply.com/blog/notion-vs-asana",
+   "title": "Notion vs Asana: Honest Comparison for 2026 (I tried both)",
+   "cited_text": "This comparison doesn’t try to crown a universal winner. \n\nThe goal is to help you see which platform makes sense for your workflow, your team size, a..."
+  }
+ ],
+ "cited_hosts": [
+  "nuclino.com",
+  "cloudwards.net",
+  "rock.so",
+  "rock.so",
+  "rock.so",
+  "rock.so",
+  "nuclino.com",
+  "thedigitalprojectmanager.com",
+  "cloudwards.net",
+  "thedigitalprojectmanager.com",
+  "minervatechno.com",
+  "minervatechno.com",
+  "rock.so",
+  "minervatechno.com",
+  "rock.so",
+  "productivetemply.com",
+  "rock.so",
+  "productivetemply.com"
+ ],
+ "answer": "# Notion vs Asana: Key Differences\n\n## Core Philosophy\n\nThe fundamental difference between these tools comes down to focus and structure. The main difference between Notion and Asana is focus—Asana centers on structured project and task tracking, while Notion combines tasks with documents, databases, and team knowledge in a single workspace.\n\nLooking deeper at how each is built: Asana has advanced project management capabilities and few collaboration tools, whereas Notion has advanced collaboration features and basic project management tools.\n\n## How Work Gets Structured\n\n**Asana** takes an opinionated, ready-to-use approach: Asana arrives with structure—the hierarchy is decided, the field types are decided, the reporting views are decided. This means new teammates open it and know where to log a task, set a due date, or flag a blocker, and onboarding takes minutes for anyone who has used a PM tool before.\n\n**Notion** takes a building-blocks approach: Notion arrives with components—pages, databases, properties, views, relations, formulas—and the team architect decides what a project tracker looks like, what a meeting note template includes, how the wiki nests. The trade-off is that onboarding takes longer because every workspace looks different.\n\n## Workflow & Automation Capabilities\n\nFor complex project workflows, Asana has the edge: Asana supports dependencies, milestones, and automation out of the box, while Notion handles simpler task flows and relies more on manual configuration. Similarly, Asana excels in organizing complex projects with structured tools like timelines, Kanban boards, workload tracking, and automation features, making it well-suited for teams that follow structured workflows and need clear ownership, deadlines, and progress tracking.\n\n## Documentation & Knowledge Management\n\nThis is where Notion shines: if you need robust real-time document creators, asset managers and wikis, Notion might be a better choice for you and your team. More broadly, Notion provides a flexible, all-in-one workspace where you can customize pages to manage tasks, notes, wikis, and databases in one place.\n\n## AI Features (2026)\n\nThe AI capabilities diverge based on use case: if your primary use of AI is operational (moving work forward, managing deadlines, automating workflows), Asana's AI is more useful, but if you use AI to write, document, and organise knowledge, Notion's AI is better suited. Note that Notion AI is only fully included from the Business plan, while the Plus plan includes only trial-level AI access.\n\n## Pricing Considerations (2026)\n\nPricing has shifted for both tools recently:\n\n- **Asana's free tier got stingier**: Asana's free tier was reduced to 2 users in 2025, and teams that joined on the old 15-user free tier now face an upgrade cliff.\n- **Notion's free tier also tightened**: Notion's free plan was made less generous in a 2025 update — some collaboration features and Slack automations now require paid plans.\n- **Cost at scale**: One detailed 2026 pricing analysis found that Notion Plus is the cheapest option below 9 people, beating both Asana tiers, while Asana Advanced doubles the cost of every other option at every team size — a big premium for portfolios, workload views, and proofing.\n- **For solo users/small teams**: Asana becomes expensive quickly because of the two-seat minimum and higher tiers for advanced features, so for solo users or small teams, Notion usually delivers more value for the cost.\n\n## Bottom Line\n\n**Choose Asana if:** You need a structured, out-of-the-box project management system with dependencies, timelines, and team workflow tracking — especially for agencies or teams running similar recurring projects, since the flexibility trade-off is real — for agency owners running multiple client projects with similar shapes, Asana's structured model keeps everyone consistent.\n\n**Choose Notion if:** You want an all-in-one workspace combining tasks, docs, wikis, and databases with maximum customization — particularly valuable for solo users, small teams, or knowledge-heavy workflows where documentation matters as much as task tracking.\n\nUltimately, as one comparison puts it, this comparison doesn't try to crown a universal winner — the goal is to help you see which platform makes sense for your workflow, your team size, and how much structure you actually need.",
+ "usage": {
+  "input": 11863,
+  "output": 2017,
+  "searches": 1,
+  "cost_usd": 0.0319
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "run": 1,
+ "qid": 16,
+ "intent": "recommendation",
+ "query": "best e-signature software",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best e-signature software 2026",
+  "top electronic signature software comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://yousign.com/blog/best-e-signature-software-business-2025",
+   "title": "Best E-signature Software for Your Business in 2026",
+   "page_age": "March 13, 2026"
+  },
+  {
+   "url": "https://boldsign.com/best-esignature-software/",
+   "title": "Best eSignature Software 2026 | Unlimited Envelopes | Top 5",
+   "page_age": "July 10, 2026"
+  },
+  {
+   "url": "https://www.getaccept.com/blog/best-electronic-signature-software",
+   "title": "8 best electronic signature software in 2026 (Tested & Compared)",
+   "page_age": "April 10, 2026"
+  },
+  {
+   "url": "https://thedigitalprojectmanager.com/tools/best-e-signature-software/",
+   "title": "10 Best E-signature Software Reviewed For 2026",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://www.techradar.com/best/best-esign-software-solutions",
+   "title": "Best eSign software solution of 2026 | TechRadar",
+   "page_age": "February 27, 2026"
+  },
+  {
+   "url": "https://www.proposify.com/blog/best-e-signature-software",
+   "title": "10 Best E-Signature Software for Sales Teams in 2026",
+   "page_age": "March 20, 2026"
+  },
+  {
+   "url": "https://wesignature.com/blog/best-electronic-signature-software-2026/",
+   "title": "Best Electronic Signature Software in 2026",
+   "page_age": "March 5, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "yousign.com",
+  "boldsign.com",
+  "getaccept.com",
+  "thedigitalprojectmanager.com",
+  "techradar.com",
+  "proposify.com",
+  "wesignature.com"
+ ],
+ "cited": [
+  {
+   "url": "https://www.proposify.com/blog/best-e-signature-software",
+   "title": "10 Best E-Signature Software for Sales Teams in 2026",
+   "cited_text": "You&#x27;ll find two types of tools in this guide: standalone e-signature software, like DocuSign, and integrated proposal solutions with e-signature ..."
+  },
+  {
+   "url": "https://www.techradar.com/best/best-esign-software-solutions",
+   "title": "Best eSign software solution of 2026 | TechRadar",
+   "cited_text": "Adobe Acrobat Sign is our pick for best electronic signature software for most people and general users. Built into Acrobat, the company’s stellar PDF..."
+  },
+  {
+   "url": "https://www.techradar.com/best/best-esign-software-solutions",
+   "title": "Best eSign software solution of 2026 | TechRadar",
+   "cited_text": "With the former, you’re able to sign and collect signatures, track the progress of the docs you send out, include customized branding, send docs in bu..."
+  },
+  {
+   "url": "https://boldsign.com/best-esignature-software/",
+   "title": "Best eSignature Software 2026 | Unlimited Envelopes | Top 5",
+   "cited_text": "BoldSign is an excellent choice, offering affordable plans with robust features such as custom branding, unlimited envelopes, unlimited templates, and..."
+  },
+  {
+   "url": "https://boldsign.com/best-esignature-software/",
+   "title": "Best eSignature Software 2026 | Unlimited Envelopes | Top 5",
+   "cited_text": "BoldSign is ideal for non-profits, offering free options for small teams and a 50% discount for medium‑to‑large organizations, making it a cost‑effect..."
+  },
+  {
+   "url": "https://yousign.com/blog/best-e-signature-software-business-2025",
+   "title": "Best E-signature Software for Your Business in 2026",
+   "cited_text": "Add signature fields with drag-and-drop simplicity · Send to multiple signatories with customized messages ... For teams embracing flexible work arran..."
+  },
+  {
+   "url": "https://wesignature.com/blog/best-electronic-signature-software-2026/",
+   "title": "Best Electronic Signature Software in 2026",
+   "cited_text": "Other top brands include PandaDoc, Xodo Sign, DocuSign, and Adobe Acrobat Sign. Each offers a different blend of automation, integrations, and pricing..."
+  },
+  {
+   "url": "https://www.getaccept.com/blog/best-electronic-signature-software",
+   "title": "8 best electronic signature software in 2026 (Tested & Compared)",
+   "cited_text": "Some are simple, standalone signing solutions, while others streamline the entire sales workflow, integrate with CRMs, automate proposals, and provide..."
+  },
+  {
+   "url": "https://www.proposify.com/blog/best-e-signature-software",
+   "title": "10 Best E-Signature Software for Sales Teams in 2026",
+   "cited_text": "If you're signing simple contracts or one-off agreements, standalone tools work fine. But if you're sending complex proposals with pricing tables and ..."
+  },
+  {
+   "url": "https://wesignature.com/blog/best-electronic-signature-software-2026/",
+   "title": "Best Electronic Signature Software in 2026",
+   "cited_text": "To determine the top contenders, we compared leading platforms across six dimensions drawn from industry research and product documentation: Legality ..."
+  },
+  {
+   "url": "https://wesignature.com/blog/best-electronic-signature-software-2026/",
+   "title": "Best Electronic Signature Software in 2026",
+   "cited_text": "Ease of use: Is the signing experience intuitive for both sender and signer? \n\nSecurity and authentication: Does the software offer strong encryption,..."
+  },
+  {
+   "url": "https://www.proposify.com/blog/best-e-signature-software",
+   "title": "10 Best E-Signature Software for Sales Teams in 2026",
+   "cited_text": "Some platforms charge per user, others per document. Premium features, API access, and storage limits can also inflate your actual costs beyond the ad..."
+  }
+ ],
+ "cited_hosts": [
+  "proposify.com",
+  "techradar.com",
+  "techradar.com",
+  "boldsign.com",
+  "boldsign.com",
+  "yousign.com",
+  "wesignature.com",
+  "getaccept.com",
+  "proposify.com",
+  "wesignature.com",
+  "wesignature.com",
+  "proposify.com"
+ ],
+ "answer": "## Best E-Signature Software Options\n\nSince many results are from vendors promoting their own products, here's a balanced overview based on independent and vendor sources:\n\n### Top Contenders\n\n**DocuSign** – The most widely recognized name in the space, frequently mentioned as a benchmark that other tools compare themselves against. It's often used as the standalone e-signature software example, compared against integrated proposal solutions with e-signature built in.\n\n**Adobe Acrobat Sign** – A strong pick for general users, especially if you already use Adobe products. TechRadar names Adobe Acrobat Sign as their pick for best electronic signature software for most people and general users, noting it's built into Acrobat and available on subscription for personal and commercial use. With the small business plan, you can sign and collect signatures, track document progress, include customized branding, send documents in bulk, and collect signatures from your website.\n\n**BoldSign** – A budget-friendly option, particularly good for small businesses and nonprofits. It offers affordable plans with features such as custom branding, unlimited envelopes, and unlimited templates for just $15/month. It's also positioned well for non-profits, offering free options for small teams and a 50% discount for medium-to-large organizations.\n\n**Yousign** – Known for ease of use. It supports simple drag-and-drop signature field placement and sending to multiple signatories with customized messages, and its multi-device accessibility removes barriers for remote teams.\n\n**PandaDoc, Xodo Sign** – Mentioned as leading alternatives, each offering a different blend of automation, integrations, and pricing.\n\n**GetAccept** – Best if you want e-signatures integrated into a broader sales workflow. Some tools streamline the entire sales workflow, integrate with CRMs, automate proposals, and provide real-time engagement tracking rather than just standalone signing.\n\n**Proposify** – Best for sales teams sending complex proposals rather than simple contracts. If you're signing simple contracts or one-off agreements, standalone tools work fine, but if you're sending complex proposals with pricing tables and terms, integrated solutions make more sense.\n\n### How to Choose\nKey factors to weigh, according to industry guides: legality and compliance (does the tool comply with laws such as ESIGN, UETA, and eIDAS, and does it have ISO certifications?), ease of use for both sender and signer, and security/authentication features like encryption and audit trails.\n\nAlso consider: how pricing is structured (per user vs. per document), since premium features, API access, and storage limits can inflate costs beyond the advertised price — the best vendors show pricing upfront, and having to \"contact sales\" for basic pricing is a red flag.\n\n**Bottom line:** For most individuals/general use → **Adobe Acrobat Sign**. For budget-conscious small businesses/nonprofits → **BoldSign**. For enterprise-grade name recognition and integrations → **DocuSign**. For sales teams needing proposals + e-signature in one flow → **PandaDoc, GetAccept, or Proposify**.\n\nIf you tell me your specific use case (personal, small business, enterprise, sales team, legal/HR), I can narrow this down further.",
+ "usage": {
+  "input": 12414,
+  "output": 1455,
+  "searches": 1,
+  "cost_usd": 0.0297
+ }
+}

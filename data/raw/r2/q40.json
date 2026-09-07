@@ -1,0 +1,20 @@
+{
+ "run": 2,
+ "qid": 40,
+ "intent": "how-to",
+ "query": "how to reduce SaaS spend",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [],
+ "retrieved": [],
+ "retrieved_hosts": [],
+ "cited": [],
+ "cited_hosts": [],
+ "answer": "Reducing SaaS spend is a common challenge for growing companies. Here's a comprehensive approach:\n\n## 1. Get Visibility First\n- **Inventory everything**: Create a complete list of all SaaS subscriptions across departments (many go unnoticed via credit card purchases, not just centralized procurement)\n- **Use a SaaS management platform** (like Zylo, Torii, Productiv, or BetterCloud) to auto-discover apps through SSO, expense reports, and browser extensions\n- **Identify the owner** of each subscription and its business purpose\n\n## 2. Eliminate Waste\n- **Kill duplicate tools**: Different teams often buy overlapping tools (e.g., three project management apps)\n- **Remove unused licenses**: Audit login/usage data — often 20-30% of seats go unused\n- **Sunset shadow IT**: Cancel unauthorized tools purchased outside procurement processes\n- **Right-size tiers**: Downgrade from premium tiers if you're not using advanced features\n\n## 3. Optimize Contracts\n- **Negotiate at renewal**: Vendors are often willing to discount to retain customers — leverage competing quotes\n- **Consolidate to annual billing**: Usually 10-20% cheaper than monthly\n- **Align seat counts to actual headcount**: Avoid buying for projected growth that hasn't happened yet\n- **Push for usage-based pricing** where it fits better than flat-rate licensing\n- **Negotiate multi-year deals carefully**: Only if you're confident in long-term need; otherwise it limits flexibility\n\n## 4. Centralize Purchasing\n- Require all new SaaS purchases to go through IT/procurement approval\n- Set spending thresholds requiring sign-off\n- Create a preferred vendor list to reduce tool sprawl\n\n## 5. Consolidate Tools\n- **Look for platform overlap**: A single suite (e.g., Google Workspace, Microsoft 365) can often replace 3-5 point solutions\n- **Bundle vendors**: Some vendors offer discounts for using multiple products in their ecosystem\n\n## 6. Monitor Usage Continuously\n- Set calendar reminders **60-90 days before renewal** to reassess need\n- Track engagement metrics (DAU/MAU) per tool, not just license counts\n- Conduct **quarterly SaaS audits** rather than waiting for annual reviews\n\n## 7. Empower a SaaS Owner\n- Assign a single person or small team (IT, Finance, or Ops) to own SaaS spend accountability\n- Create a simple dashboard tracking cost-per-tool, utilization, and renewal dates\n\n## Quick Wins to Start Today\n1. Pull your last 3 months of company card statements and flag recurring SaaS charges\n2. Cross-reference active users vs. paid seats in your top 5 most expensive tools\n3. List all renewals in the next 90 days and start negotiations early\n\nWould you like me to go deeper on any specific area — like negotiation tactics, tool consolidation strategies, or how to build a SaaS management dashboard?",
+ "usage": {
+  "input": 2811,
+  "output": 1160,
+  "searches": 0,
+  "cost_usd": 0.0086
+ }
+}

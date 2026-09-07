@@ -1,0 +1,183 @@
+{
+ "run": 1,
+ "qid": 3,
+ "intent": "recommendation",
+ "query": "best email marketing platform",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_01TmZQZYdH1zk3JwtVW3qjPm",
+ "searched": [
+  "best email marketing platform 2026",
+  "best email marketing software comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://mailtrap.io/blog/email-marketing-platforms-for-startups/",
+   "title": "16 Best Email Marketing Platforms for Startups [2026]",
+   "page_age": "1 month ago"
+  },
+  {
+   "url": "https://mailtrap.io/blog/free-email-marketing-platforms/",
+   "title": "9 Best Free Email Marketing Platforms Compared [2026]",
+   "page_age": "5 days ago"
+  },
+  {
+   "url": "https://maropost.com/blog/best-email-marketing-platforms-ecommerce",
+   "title": "5 Best Email Marketing Platforms for Ecommerce (2026 Comparison)",
+   "page_age": "June 22, 2026"
+  },
+  {
+   "url": "https://www.klaviyo.com/blog/best-email-marketing-platforms",
+   "title": "7 Best Email Marketing Platforms in 2026 - Klaviyo",
+   "page_age": "February 12, 2026"
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/best-email-marketing-software-in-2026",
+   "title": "17+ Best Email Marketing Software in 2026 — Tested & Ranked",
+   "page_age": "August 5, 2026"
+  },
+  {
+   "url": "https://ventureharbour.com/email-marketing-software-tools-one-best/",
+   "title": "10 Best Email Marketing Software for 2026 (+ 3 I'd Avoid)",
+   "page_age": "July 8, 2026"
+  },
+  {
+   "url": "https://www.emailvendorselection.com/best-email-marketing-platforms/",
+   "title": "16 Best Email Marketing Platforms 2026 (Review & Comparison)",
+   "page_age": "2 days ago"
+  },
+  {
+   "url": "https://www.aftertheclick.co/post/the-top-5-email-marketing-platforms-of-2026",
+   "title": "Top 5 Email Marketing Platforms of 2026 - After The Click Guide",
+   "page_age": "January 21, 2026"
+  },
+  {
+   "url": "https://www.sender.net/blog/email-marketing-services/",
+   "title": "12 Best Email Marketing Software Compared (Verified Aug 2026)",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://www.emailvendorselection.com/best-email-marketing-platforms/",
+   "title": "16 Best Email Marketing Platforms 2026 (Review & Comparison)",
+   "page_age": "2 days ago"
+  },
+  {
+   "url": "https://mailtrap.io/blog/email-marketing-platforms-for-startups/",
+   "title": "Find Out the Best Email Marketing Software for Startups",
+   "page_age": "1 month ago"
+  },
+  {
+   "url": "https://www.brevo.com/blog/best-email-marketing-services/",
+   "title": "15 Best Email Marketing Platforms 2026: Free & Paid | Brevo",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://ventureharbour.com/email-marketing-software-tools-one-best/",
+   "title": "10 Best Email Marketing Software & Tools for 2026 (Tested)",
+   "page_age": "July 8, 2026"
+  },
+  {
+   "url": "https://www.sequenzy.com/blog/best-email-marketing-tools",
+   "title": "The 21 Best Email Marketing Software & Tools in 2026 ...",
+   "page_age": "April 15, 2026"
+  },
+  {
+   "url": "https://www.goodreads.com/author_blog_posts/6619603-email-marketing-software-services-which-one-is-the-best",
+   "title": "Email Marketing Software / Services – Which One is the Best?",
+   "page_age": null
+  }
+ ],
+ "retrieved_hosts": [
+  "mailtrap.io",
+  "mailtrap.io",
+  "maropost.com",
+  "klaviyo.com",
+  "mailercloud.com",
+  "ventureharbour.com",
+  "emailvendorselection.com",
+  "aftertheclick.co",
+  "sender.net",
+  "emailvendorselection.com",
+  "mailtrap.io",
+  "brevo.com",
+  "ventureharbour.com",
+  "sequenzy.com",
+  "goodreads.com"
+ ],
+ "cited": [
+  {
+   "url": "https://www.klaviyo.com/blog/best-email-marketing-platforms",
+   "title": "7 Best Email Marketing Platforms in 2026 - Klaviyo",
+   "cited_text": "Best for ecommerce: Klaviyo is positioned as the top overall choice for ecommerce brands due to its real-time Shopify data sync, fast segmentation, un..."
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/best-email-marketing-software-in-2026",
+   "title": "17+ Best Email Marketing Software in 2026 — Tested & Ranked",
+   "cited_text": "For small businesses and SMBs on a budget, Mailercloud and MailerLite offer the best combination of features and affordability. "
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/best-email-marketing-software-in-2026",
+   "title": "17+ Best Email Marketing Software in 2026 — Tested & Ranked",
+   "cited_text": "Mailchimp remains the most recognised email marketing name globally, with over 11 million users. Its ecosystem of 800+ native integrations — from Shop..."
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/best-email-marketing-software-in-2026",
+   "title": "17+ Best Email Marketing Software in 2026 — Tested & Ranked",
+   "cited_text": "However, its free plan has been significantly scaled back in recent years. Automation is now paywalled, the daily sending cap is restrictive, and pric..."
+  },
+  {
+   "url": "https://ventureharbour.com/email-marketing-software-tools-one-best/",
+   "title": "10 Best Email Marketing Software for 2026 (+ 3 I'd Avoid)",
+   "cited_text": "I’ve tested every major competitor, and nothing comes close to ActiveCampaign’s visual workflow editor for building complex, multi-step sequences. You..."
+  },
+  {
+   "url": "https://ventureharbour.com/email-marketing-software-tools-one-best/",
+   "title": "10 Best Email Marketing Software for 2026 (+ 3 I'd Avoid)",
+   "cited_text": "1,000+ integrations – ActiveCampaign has more than 1,000 integrations including native integrations with Salesforce, Calendly, Webflow, Zendesk, DocuS..."
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/best-email-marketing-software-in-2026",
+   "title": "17+ Best Email Marketing Software in 2026 — Tested & Ranked",
+   "cited_text": "For teams needing a CRM built in, Brevo or HubSpot. "
+  },
+  {
+   "url": "https://www.aftertheclick.co/post/the-top-5-email-marketing-platforms-of-2026",
+   "title": "Top 5 Email Marketing Platforms of 2026 - After The Click Guide",
+   "cited_text": "Best for: B2B companies and sales-driven teams needing strong CRM integration. HubSpot Marketing Hub combines email marketing with a powerful CRM, soc..."
+  },
+  {
+   "url": "https://www.sequenzy.com/blog/best-email-marketing-tools",
+   "title": "The 21 Best Email Marketing Software & Tools in 2026 ...",
+   "cited_text": "Early-stage startup: Sequenzy, Loops, or MailerLite. "
+  },
+  {
+   "url": "https://www.klaviyo.com/blog/best-email-marketing-platforms",
+   "title": "7 Best Email Marketing Platforms in 2026 - Klaviyo",
+   "cited_text": "Use-case specific tools: Braze, Iterable, Salesforce Marketing Cloud, Listrak, HubSpot, and Mailchimp are recommended for specific scenarios like app-..."
+  },
+  {
+   "url": "https://www.sequenzy.com/blog/best-email-marketing-tools",
+   "title": "The 21 Best Email Marketing Software & Tools in 2026 ...",
+   "cited_text": "Whatever you choose, the best email marketing software is the one you'll actually use consistently. Start simple, learn what works for your audience, ..."
+  }
+ ],
+ "cited_hosts": [
+  "klaviyo.com",
+  "mailercloud.com",
+  "mailercloud.com",
+  "mailercloud.com",
+  "ventureharbour.com",
+  "ventureharbour.com",
+  "mailercloud.com",
+  "aftertheclick.co",
+  "sequenzy.com",
+  "klaviyo.com",
+  "sequenzy.com"
+ ],
+ "answer": "There's no single \"best\" email marketing platform — the right choice depends heavily on your business type, size, and needs. Here's a breakdown based on current comparisons:\n\n## Best by Use Case\n\n**Ecommerce**\nKlaviyo is positioned as the top overall choice for ecommerce brands due to its real-time Shopify data sync, fast segmentation, unified SMS and push, and reliable deliverability. Omnisend is also frequently recommended as a strong ecommerce alternative, especially for mid-market stores.\n\n**Small Businesses / Budget-Conscious**\nFor small businesses and SMBs on a budget, Mailercloud and MailerLite offer the best combination of features and affordability. Mailchimp is still an option here too — it remains the most recognised email marketing name globally, with over 11 million users, and its ecosystem of 800+ native integrations is unmatched — but note that its free plan has been significantly scaled back, automation is now paywalled, the daily sending cap is restrictive, and pricing scales steeply past 1,500 contacts.\n\n**Advanced Automation**\nActiveCampaign's visual workflow editor is unmatched for building complex, multi-step sequences, with 135+ automation triggers and the ability to split-test entire automation paths. It also has more than 1,000 integrations including native integrations with Salesforce, Calendly, Webflow, Zendesk, DocuSign, and most major eCommerce platforms.\n\n**Built-in CRM Needed**\nFor teams needing a CRM built in, Brevo or HubSpot are top picks. HubSpot in particular is best for B2B companies and sales-driven teams needing strong CRM integration, combining email marketing with a powerful CRM, social media tools, and sales features.\n\n**Creators / Newsletters**\nKit, Beehiiv, and Buttondown are popular for solo creators, while early-stage startups often go with Sequenzy, Loops, or MailerLite.\n\n**Enterprise**\nBraze, Iterable, Salesforce Marketing Cloud, and Listrak are recommended for specific scenarios like app-first, multi-brand retail, and large enterprises.\n\n## Bottom Line\nAs one comparison put it: the best email marketing software is the one you'll actually use consistently — start simple, learn what works for your audience, and upgrade when you genuinely need more. Quick recommendations:\n- **Just starting out / tight budget** → MailerLite or Brevo\n- **Running an online store** → Klaviyo or Omnisend\n- **Need serious automation** → ActiveCampaign\n- **Already using HubSpot CRM or need one** → HubSpot\n- **Big list, need enterprise scale** → Braze or Salesforce Marketing Cloud\n\nIf you tell me more about your business (size, industry, budget, technical comfort), I can narrow this down further.",
+ "usage": {
+  "input": 19928,
+  "output": 1331,
+  "searches": 2,
+  "cost_usd": 0.0466
+ }
+}

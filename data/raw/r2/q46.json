@@ -1,0 +1,262 @@
+{
+ "run": 2,
+ "qid": 46,
+ "intent": "alternatives",
+ "query": "Zendesk alternatives",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_01ANcxggV8vMbENZtSA5c7Sy",
+ "searched": [
+  "best Zendesk alternatives 2026",
+  "Zendesk alternatives comparison pricing features"
+ ],
+ "retrieved": [
+  {
+   "url": "https://missiveapp.com/blog/zendesk-alternatives",
+   "title": "9 best Zendesk alternatives and competitors for 2026 · Missive Blog",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.bluetweak.com/blog/best-zendesk-alternatives",
+   "title": "25 Best Zendesk Alternatives in 2026: Compared & Reviewed",
+   "page_age": "July 29, 2026"
+  },
+  {
+   "url": "https://www.salesforce.com/compare/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026: Competitors Compared | Salesforce",
+   "page_age": "June 30, 2026"
+  },
+  {
+   "url": "https://kayako.com/tools/zendesk-alternatives/",
+   "title": "12 Best Zendesk Alternatives for 2026 (by Use Case) — Kayako",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://hiverhq.com/blog/zendesk-alternatives",
+   "title": "We Tested and Reviewed 15 Best Zendesk Alternatives (2026)",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://thecxlead.com/tools/best-zendesk-alternative/",
+   "title": "10 Best Zendesk Alternatives Reviewed in 2026",
+   "page_age": "July 23, 2026"
+  },
+  {
+   "url": "https://www.solarwinds.com/blog/best-zendesk-competitors-and-alternatives",
+   "title": "Best Zendesk Competitors and Alternatives in 2026 - SolarWinds Blog",
+   "page_age": "January 28, 2026"
+  },
+  {
+   "url": "https://www.proprofsdesk.com/blog/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026 (Updated List)",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.usepylon.com/blog/zendesk-competitors-2026",
+   "title": "Zendesk Competitors: Best 7 Alternatives Compared 2026 | Pylon",
+   "page_age": "January 14, 2026"
+  },
+  {
+   "url": "https://www.ringly.io/blog/zendesk-alternatives",
+   "title": "Zendesk Alternatives: 7 Best Help Desk Options Compared (2026)",
+   "page_age": "July 7, 2026"
+  },
+  {
+   "url": "https://www.helpscout.com/blog/zendesk-alternatives/",
+   "title": "The 9 Best Zendesk Alternatives in 2026: Detailed Reviews",
+   "page_age": null
+  },
+  {
+   "url": "https://www.bluetweak.com/blog/best-zendesk-alternatives",
+   "title": "25 Best Zendesk Alternatives in 2026: Compared & Reviewed",
+   "page_age": "July 29, 2026"
+  },
+  {
+   "url": "https://missiveapp.com/blog/zendesk-alternatives",
+   "title": "9 best Zendesk alternatives and competitors for 2026 · Missive Blog",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.salesforce.com/compare/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026: Competitors Compared | Salesforce",
+   "page_age": "June 30, 2026"
+  },
+  {
+   "url": "https://www.iubenda.com/en/blog/zendesk-alternatives/",
+   "title": "5 Zendesk Alternatives for Every Budget and Business Size | iubenda",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://kayako.com/tools/zendesk-alternatives/",
+   "title": "12 Best Zendesk Alternatives for 2026 (by Use Case) — Kayako",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://www.proprofsdesk.com/blog/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026 (Updated List)",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.ringly.io/blog/zendesk-alternatives",
+   "title": "Zendesk Alternatives: 7 Best Help Desk Options Compared (2026)",
+   "page_age": "July 7, 2026"
+  },
+  {
+   "url": "https://www.happyfox.com/zendesk-alternative/",
+   "title": "15 Best Zendesk Alternatives (2026): Free & Paid",
+   "page_age": "July 2, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "missiveapp.com",
+  "bluetweak.com",
+  "salesforce.com",
+  "kayako.com",
+  "hiverhq.com",
+  "thecxlead.com",
+  "solarwinds.com",
+  "proprofsdesk.com",
+  "usepylon.com",
+  "ringly.io",
+  "helpscout.com",
+  "bluetweak.com",
+  "missiveapp.com",
+  "salesforce.com",
+  "iubenda.com",
+  "kayako.com",
+  "proprofsdesk.com",
+  "ringly.io",
+  "happyfox.com"
+ ],
+ "search_errors": [],
+ "cited": [
+  {
+   "url": "https://missiveapp.com/blog/zendesk-alternatives",
+   "title": "9 best Zendesk alternatives and competitors for 2026 · Missive Blog",
+   "cited_text": "Each one handles the two complaints that push teams off Zendesk (the price and the complexity), but they’re built for different jobs. "
+  },
+  {
+   "url": "https://www.ringly.io/blog/zendesk-alternatives",
+   "title": "Zendesk Alternatives: 7 Best Help Desk Options Compared (2026)",
+   "cited_text": "Zendesk's own Suite starts at $55/agent/month (Suite Team) and $115 (Professional), with AI and QA as paid add-ons. "
+  },
+  {
+   "url": "https://www.ringly.io/blog/zendesk-alternatives",
+   "title": "Zendesk Alternatives: 7 Best Help Desk Options Compared (2026)",
+   "cited_text": "Freshdesk is one of the most direct Zendesk competitors, offering a similar breadth of features at a lower price point. It's part of the Freshworks su..."
+  },
+  {
+   "url": "https://www.happyfox.com/zendesk-alternative/",
+   "title": "15 Best Zendesk Alternatives (2026): Free & Paid",
+   "cited_text": "Teams choose Freshdesk for the free tier, lower entry cost, and an interface that requires less setup than Zendesk.\n\n"
+  },
+  {
+   "url": "https://www.ringly.io/blog/zendesk-alternatives",
+   "title": "Zendesk Alternatives: 7 Best Help Desk Options Compared (2026)",
+   "cited_text": "Their Freddy AI can auto-solve queries in over 20 languages, and the visual workflow builder makes automation accessible without coding. "
+  },
+  {
+   "url": "https://kayako.com/tools/zendesk-alternatives/",
+   "title": "12 Best Zendesk Alternatives for 2026 (by Use Case) — Kayako",
+   "cited_text": "Help Scout keeps support feeling like email. Shared inboxes, Docs for self-service, and the Beacon widget cover what a small team needs without a sing..."
+  },
+  {
+   "url": "https://kayako.com/tools/zendesk-alternatives/",
+   "title": "12 Best Zendesk Alternatives for 2026 (by Use Case) — Kayako",
+   "cited_text": "Cons: Reporting is shallow for larger teams. No native voice. Outgrown quickly past 20 agents. "
+  },
+  {
+   "url": "https://kayako.com/tools/zendesk-alternatives/",
+   "title": "12 Best Zendesk Alternatives for 2026 (by Use Case) — Kayako",
+   "cited_text": "Intercom pairs a polished support inbox with in-app messaging and the Fin AI agent. SaaS companies that guide users through onboarding inside the prod..."
+  },
+  {
+   "url": "https://kayako.com/tools/zendesk-alternatives/",
+   "title": "12 Best Zendesk Alternatives for 2026 (by Use Case) — Kayako",
+   "cited_text": "Cons: Seat fees plus per-resolution Fin fees stack quickly. Costs are hard to forecast at volume. "
+  },
+  {
+   "url": "https://kayako.com/tools/zendesk-alternatives/",
+   "title": "12 Best Zendesk Alternatives for 2026 (by Use Case) — Kayako",
+   "cited_text": "Zoho Desk delivers a surprising share of Zendesk’s feature set at a fraction of the price, and it connects natively to the"
+  },
+  {
+   "url": "https://www.ringly.io/blog/zendesk-alternatives",
+   "title": "Zendesk Alternatives: 7 Best Help Desk Options Compared (2026)",
+   "cited_text": "Alternatives like Gorgias (from $10/month) and Help Scout (from $25/seat) cost less, while others differentiate on AI-first or voice support. "
+  },
+  {
+   "url": "https://www.proprofsdesk.com/blog/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026 (Updated List)",
+   "cited_text": "LiveAgent is a solid Zendesk alternative for teams that want phone support bundled in without paying enterprise prices for it. "
+  },
+  {
+   "url": "https://www.proprofsdesk.com/blog/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026 (Updated List)",
+   "cited_text": "... LiveAgent undercuts Zendesk significantly on price, starting at $15 per agent per month against Zendesk’s $55 Suite Team plan, and it includes IVR..."
+  },
+  {
+   "url": "https://www.salesforce.com/compare/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026: Competitors Compared | Salesforce",
+   "cited_text": "Agentforce for Service has emerged as one of the strongest alternatives to Zendesk for organizations that want a deeply integrated, AI‑driven service ..."
+  },
+  {
+   "url": "https://www.salesforce.com/compare/zendesk-alternatives/",
+   "title": "7 Best Zendesk Alternatives in 2026: Competitors Compared | Salesforce",
+   "cited_text": "Agentforce for Service goes further with autonomous AI agents that work directly with your business data. "
+  },
+  {
+   "url": "https://missiveapp.com/blog/zendesk-alternatives",
+   "title": "9 best Zendesk alternatives and competitors for 2026 · Missive Blog",
+   "cited_text": "Freshdesk is the closest feature-for-feature competitor; the others win on a specific strength, like CRM integration (HubSpot, Salesforce), chat AI (I..."
+  },
+  {
+   "url": "https://www.happyfox.com/zendesk-alternative/",
+   "title": "15 Best Zendesk Alternatives (2026): Free & Paid",
+   "cited_text": "Zendesk's AI costs $50/agent/month as a separate add-on, with additional per-resolution charges - a structure that significantly affects total cost at..."
+  },
+  {
+   "url": "https://missiveapp.com/blog/zendesk-alternatives",
+   "title": "9 best Zendesk alternatives and competitors for 2026 · Missive Blog",
+   "cited_text": "It depends on how much you’ve built. If you’re using Zendesk as a shared inbox with a handful of rules, migration takes a day or two. \n\nIf you’ve buil..."
+  },
+  {
+   "url": "https://missiveapp.com/blog/zendesk-alternatives",
+   "title": "9 best Zendesk alternatives and competitors for 2026 · Missive Blog",
+   "cited_text": "Zendesk Suite Team (the realistic starting tier) is $55 per agent per month. Freshdesk Growth is $19. Zoho Desk Standard is $14. "
+  },
+  {
+   "url": "https://missiveapp.com/blog/zendesk-alternatives",
+   "title": "9 best Zendesk alternatives and competitors for 2026 · Missive Blog",
+   "cited_text": "For a 10-person team, switching from Zendesk Suite Team to Freshdesk or Zoho saves roughly $360 to $410 per month on the base plan, before AI and add-..."
+  }
+ ],
+ "cited_hosts": [
+  "missiveapp.com",
+  "ringly.io",
+  "ringly.io",
+  "happyfox.com",
+  "ringly.io",
+  "kayako.com",
+  "kayako.com",
+  "kayako.com",
+  "kayako.com",
+  "kayako.com",
+  "ringly.io",
+  "proprofsdesk.com",
+  "proprofsdesk.com",
+  "salesforce.com",
+  "salesforce.com",
+  "missiveapp.com",
+  "happyfox.com",
+  "missiveapp.com",
+  "missiveapp.com",
+  "missiveapp.com"
+ ],
+ "answer": "## Best Zendesk Alternatives\n\nCompanies typically look for Zendesk alternatives due to two recurring issues: the price and the complexity of the platform. Zendesk's Suite pricing starts around $55/agent/month (Suite Team) and $115 (Professional), with AI and QA as paid add-ons. Here's a breakdown of the top alternatives based on different needs:\n\n### 1. **Freshdesk** — Best Overall / SMB-Friendly\nFreshdesk is one of the most direct Zendesk competitors, offering a similar breadth of features at a lower price point, serving over 74,000 businesses including Pearson and Decathlon. It's praised because teams choose Freshdesk for the free tier, lower entry cost, and an interface that requires less setup than Zendesk. Its AI assistant, Freddy, can auto-solve queries in over 20 languages, and the visual workflow builder makes automation accessible without coding.\n\n### 2. **Help Scout** — Best for Simplicity\nIdeal for smaller teams, Help Scout keeps support feeling like email, with shared inboxes, Docs for self-service, and the Beacon widget covering what a small team needs without complex configuration. The trade-off: reporting is shallow for larger teams, there's no native voice support, and it's outgrown quickly past 20 agents.\n\n### 3. **Intercom** — Best for AI/SaaS Companies\nIntercom pairs a polished support inbox with in-app messaging and the Fin AI agent, making it ideal for SaaS companies that guide users through onboarding inside the product. However, seat fees plus per-resolution Fin fees stack quickly, making costs hard to forecast at volume.\n\n### 4. **Zoho Desk** — Best Value\nZoho Desk delivers a surprising share of Zendesk's feature set at a fraction of the price, especially attractive if you're already using other Zoho products.\n\n### 5. **Gorgias** — Best for E-commerce\nStarting around $10/month, Gorgias costs less than Zendesk while others differentiate on AI-first or voice support — it's particularly strong for Shopify/e-commerce brands.\n\n### 6. **LiveAgent** — Best for Bundled Phone Support\nLiveAgent is a solid Zendesk alternative for teams that want phone support bundled in, undercutting Zendesk significantly on price at $15/agent/month vs. Zendesk's $55 Suite Team plan, including IVR and a call center on its base tiers.\n\n### 7. **Salesforce Agentforce for Service** — Best for Enterprise/CRM Integration\nAgentforce for Service has emerged as one of the strongest alternatives for organizations wanting a deeply integrated, AI-driven service platform, going further with autonomous AI agents that work directly with business data — best suited for companies already invested in the Salesforce ecosystem.\n\n### 8. **HubSpot Service Hub** — Best for CRM-Centric Teams\nWins on CRM integration if you're already using HubSpot for sales and marketing.\n\n## Key Considerations When Choosing\n\n- **Team size**: Help Scout is great under 20 agents but gets outgrown quickly; Freshdesk and Zoho scale further.\n- **AI pricing model**: Watch out for per-resolution AI fees — Zendesk's AI costs $50/agent/month as a separate add-on, with additional per-resolution charges, which can significantly increase costs at scale.\n- **Migration effort**: If you're using Zendesk as a shared inbox with a handful of rules, migration takes a day or two, but if you've built custom workflows, extensive automations, and integrations, plan on weeks.\n- **Cost savings**: Zendesk Suite Team is $55/agent/month vs. Freshdesk Growth at $19 or Zoho Desk Standard at $14 — for a 10-person team, switching saves roughly $360 to $410 per month on the base plan.\n\n**Bottom line**: For most small-to-mid-sized teams, **Freshdesk** offers the closest feature match at a lower price. If simplicity is your priority, go with **Help Scout**. For AI-heavy, in-app support (especially SaaS), **Intercom** stands out. Enterprises already on Salesforce should strongly consider **Agentforce for Service**.",
+ "usage": {
+  "input": 23159,
+  "output": 2015,
+  "searches": 2,
+  "cost_usd": 0.0532
+ }
+}

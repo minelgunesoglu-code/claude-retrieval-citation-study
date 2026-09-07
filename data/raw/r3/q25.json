@@ -1,0 +1,171 @@
+{
+ "run": 3,
+ "qid": 25,
+ "intent": "recommendation",
+ "query": "best knowledge base software",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [
+  "best knowledge base software 2026",
+  "top knowledge base software comparison"
+ ],
+ "retrieved": [
+  {
+   "url": "https://www.g2.com/categories/knowledge-base-software",
+   "title": "Best Knowledge Base Software: User Reviews from August 2026",
+   "page_age": "June 3, 2026"
+  },
+  {
+   "url": "https://www.guideflow.com/blog/best-knowledge-base-software",
+   "title": "15 best knowledge base software tools for 2026 - Guideflow Blog",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://www.featurebase.app/blog/best-knowledge-base-software",
+   "title": "20 Best Knowledge Base Software for Businesses in 2026",
+   "page_age": "June 4, 2026"
+  },
+  {
+   "url": "https://slite.com/learn/knowledge-base-softwares",
+   "title": "12 Best Knowledge Base Software for 2026 (Tested & Compared)",
+   "page_age": null
+  },
+  {
+   "url": "https://peoplemanagingpeople.com/tools/best-knowledge-base-software/",
+   "title": "10 Best Knowledge Base Software Reviewed in 2026",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://www.helpscout.com/blog/knowledge-base-software/",
+   "title": "The 10 Best Knowledge Base Software in 2026",
+   "page_age": null
+  },
+  {
+   "url": "https://www.knowledgeowl.com/blog/posts/find-best-knowledge-base-software",
+   "title": "The 12 best knowledge base software solutions for 2026 | KnowledgeOwl",
+   "page_age": "November 21, 2025"
+  },
+  {
+   "url": "https://assembly.com/blog/best-knowledge-base-software",
+   "title": "The 7 Best Knowledge Base Software Platforms for 2026 | Assembly",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://www.zendesk.com/service/help-center/knowledge-base-software/",
+   "title": "Best 10 knowledge base software for 2026",
+   "page_age": "July 30, 2026"
+  },
+  {
+   "url": "https://www.desk365.io/blog/best-knowledge-base-software/",
+   "title": "10 Best Knowledge Base Software for 2026",
+   "page_age": "July 16, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "g2.com",
+  "guideflow.com",
+  "featurebase.app",
+  "slite.com",
+  "peoplemanagingpeople.com",
+  "helpscout.com",
+  "knowledgeowl.com",
+  "assembly.com",
+  "zendesk.com",
+  "desk365.io"
+ ],
+ "cited": [
+  {
+   "url": "https://slite.com/learn/knowledge-base-softwares",
+   "title": "12 Best Knowledge Base Software for 2026 (Tested & Compared)",
+   "cited_text": "Notion is a great all-in-one tool perfect for smaller teams, widely used across the board, which makes the adoption fast, but with reduced scalability..."
+  },
+  {
+   "url": "https://slite.com/learn/knowledge-base-softwares",
+   "title": "12 Best Knowledge Base Software for 2026 (Tested & Compared)",
+   "cited_text": "Confluence is great for enterprises already deep in the Atlassian ecosystem. "
+  },
+  {
+   "url": "https://www.featurebase.app/blog/best-knowledge-base-software",
+   "title": "20 Best Knowledge Base Software for Businesses in 2026",
+   "cited_text": "👇 ... Confluence - Best for internal team collaboration and structured documentation, especially for Jira users. "
+  },
+  {
+   "url": "https://slite.com/learn/knowledge-base-softwares",
+   "title": "12 Best Knowledge Base Software for 2026 (Tested & Compared)",
+   "cited_text": "Slite is the first self-maintaining knowledge base: a structured, verified wiki paired with an AI agent that keeps documentation in sync with reality...."
+  },
+  {
+   "url": "https://slite.com/learn/knowledge-base-softwares",
+   "title": "12 Best Knowledge Base Software for 2026 (Tested & Compared)",
+   "cited_text": "Nuclino is ideal for small to medium-sized businesses seeking an all-in-one tool that merges knowledge management, project management, and document co..."
+  },
+  {
+   "url": "https://www.featurebase.app/blog/best-knowledge-base-software",
+   "title": "20 Best Knowledge Base Software for Businesses in 2026",
+   "cited_text": "Zendesk - Best for customer support teams needing an integrated help desk and knowledge base.\n\n"
+  },
+  {
+   "url": "https://assembly.com/blog/best-knowledge-base-software",
+   "title": "The 7 Best Knowledge Base Software Platforms for 2026 | Assembly",
+   "cited_text": "If you need deep documentation structure, version control, and content governance, Document360 might be a better fit.\n\n"
+  },
+  {
+   "url": "https://www.guideflow.com/blog/best-knowledge-base-software",
+   "title": "15 best knowledge base software tools for 2026 - Guideflow Blog",
+   "cited_text": "Top picks include Guideflow for interactive product education, Document360 for structured SaaS documentation, and Notion for flexible internal wikis. "
+  },
+  {
+   "url": "https://www.desk365.io/blog/best-knowledge-base-software/",
+   "title": "10 Best Knowledge Base Software for 2026",
+   "cited_text": "A helpdesk combined with a knowledge base is a powerful tool because it makes support quicker and easier. The helpdesk lets you manage and respond to ..."
+  },
+  {
+   "url": "https://www.g2.com/categories/knowledge-base-software",
+   "title": "Best Knowledge Base Software: User Reviews from August 2026",
+   "cited_text": "G2’s top-rated knowledge base software, based on verified reviews, includes Slack, Confluence, Notion, ClickUp, and IT Glue.\n\n"
+  },
+  {
+   "url": "https://www.guideflow.com/blog/best-knowledge-base-software",
+   "title": "15 best knowledge base software tools for 2026 - Guideflow Blog",
+   "cited_text": "AI-powered search and deep integrations with your existing stack are the features that separate good tools from great ones. "
+  },
+  {
+   "url": "https://www.zendesk.com/service/help-center/knowledge-base-software/",
+   "title": "Best 10 knowledge base software for 2026",
+   "cited_text": "Seamless tool integrations: A top-tier knowledge base system must integrate with the knowledge management tools your team already uses, allowing users..."
+  },
+  {
+   "url": "https://www.zendesk.com/service/help-center/knowledge-base-software/",
+   "title": "Best 10 knowledge base software for 2026",
+   "cited_text": "Access control and performance insights: Granular permissions ensure that sensitive internal standard operating procedures (SOPs) stay private while g..."
+  },
+  {
+   "url": "https://www.knowledgeowl.com/blog/posts/find-best-knowledge-base-software",
+   "title": "The 12 best knowledge base software solutions for 2026 | KnowledgeOwl",
+   "cited_text": "Here's the thing: not every solution is right for every team. What works brilliantly for a 10-person non-profit organization might be completely wrong..."
+  }
+ ],
+ "cited_hosts": [
+  "slite.com",
+  "slite.com",
+  "featurebase.app",
+  "slite.com",
+  "slite.com",
+  "featurebase.app",
+  "assembly.com",
+  "guideflow.com",
+  "desk365.io",
+  "g2.com",
+  "guideflow.com",
+  "zendesk.com",
+  "zendesk.com",
+  "knowledgeowl.com"
+ ],
+ "answer": "## Best Knowledge Base Software (2026)\n\nThe right choice depends heavily on whether you need an **internal team wiki**, a **customer-facing help center**, or a hybrid solution. Here's a breakdown based on current reviews and comparisons:\n\n### Top All-Around Picks\n\n**Notion** – A great all-in-one tool perfect for smaller teams, widely used across the board, which makes the adoption fast, but with reduced scalability. It's flexible for internal wikis and comes with helpful templates for common use cases.\n\n**Confluence** – Great for enterprises already deep in the Atlassian ecosystem. Also noted as best for internal team collaboration and structured documentation, especially for Jira users.\n\n**Slite** – Positioned as a newer AI-forward option: the first self-maintaining knowledge base: a structured, verified wiki paired with an AI agent that keeps documentation in sync with reality. Slite Agent detects when docs have drifted, proposes the fix, and routes every change through human approval before anything is applied.\n\n**Nuclino** – Ideal for small to medium-sized businesses seeking an all-in-one tool that merges knowledge management, project management, and document collaboration.\n\n### Best for Customer Support / Help Centers\n\n**Zendesk** – Best for customer support teams needing an integrated help desk and knowledge base.\n\n**Document360** – Recommended if you need deep documentation structure, version control, and content governance. Also called out for structured SaaS documentation.\n\n**Desk365** – Combines helpdesk + KB, since a helpdesk combined with a knowledge base is a powerful tool because it makes support quicker and easier. The helpdesk lets you manage and respond to requests, while the knowledge base helps customers find answers on their own.\n\n### Highly-Rated on G2 (based on verified user reviews)\nG2's top-rated knowledge base software, based on verified reviews, includes Slack, Confluence, Notion, ClickUp, and IT Glue.\n\n### Key Features to Look For\nWhen evaluating options, prioritize:\n- **AI-powered search**: AI-powered search and deep integrations with your existing stack are the features that separate good tools from great ones.\n- **Integrations**: A top-tier knowledge base system must integrate with the knowledge management tools your team already uses, allowing users to pull information into their active workspace without switching tabs.\n- **Analytics**: Access control and performance insights matter—granular permissions ensure sensitive internal SOPs stay private while general FAQs remain public, and insightful analytics track content gaps and article ratings.\n\n### Bottom Line\nAs one review site notes, not every solution is right for every team—what works brilliantly for a 10-person non-profit organization might be completely wrong for a 10,000-person software enterprise.\n\n**Quick recommendation guide:**\n- **Small team/startup wiki** → Notion or Nuclino\n- **Enterprise + Jira users** → Confluence\n- **Customer-facing help center** → Zendesk or Document360\n- **AI-forward self-maintaining docs** → Slite\n- **Combined helpdesk + KB** → Desk365 or Zoho Desk\n\nWould you like me to dig deeper into pricing or a specific use case (e.g., IT documentation, customer support, or internal HR knowledge base)?",
+ "usage": {
+  "input": 13592,
+  "output": 1547,
+  "searches": 1,
+  "cost_usd": 0.0313
+ }
+}

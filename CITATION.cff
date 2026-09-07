@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: >-
+  The Claude Retrieval and Citation Study: retrieval and selection in the
+  Claude API's web search tool
+message: If you use this dataset, please cite it.
+type: dataset
+authors:
+  - given-names: Minel
+    family-names: Gunesoglu
+    affiliation: Is My Brand in AI
+    email: minel@ismybrandinai.com
+abstract: >-
+  Fifty B2B-SaaS buyer questions were put to the Claude API three times each,
+  150 requests in total, with the web search server tool called directly so that
+  the search result blocks return alongside the answer. Each request records two
+  lists separately: every domain the search returned, and every domain Claude
+  cited. Across the 127 runs in which a search fired, no cited domain fell
+  outside the retrieved set, while 68.3 per cent of retrieved domains were
+  cited. How-to queries triggered a search in 1 of 24 runs against 100 per cent
+  for recommendation, comparison and alternatives queries. Repeating a query
+  returned cited-domain sets overlapping at a mean Jaccard of 0.506, falling to
+  0.370 on comparison queries. The repository carries the per-request responses,
+  the runner, the protocol and a record of a defect found and corrected during
+  collection.
+keywords:
+  - AI search
+  - retrieval
+  - citation
+  - generative engine optimization
+  - large language models
+  - web search tool
+license: CC-BY-4.0
+date-released: '2026-09-07'
+url: https://ismybrandinai.com/claude-retrieval-and-citation-study

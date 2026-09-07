@@ -1,0 +1,291 @@
+{
+ "run": 1,
+ "qid": 7,
+ "intent": "comparison",
+ "query": "Mailchimp vs Klaviyo",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_01TmZQZYdH1zk3JwtVW3qjPm",
+ "searched": [
+  "Mailchimp vs Klaviyo comparison 2026",
+  "Klaviyo vs Mailchimp pricing features"
+ ],
+ "retrieved": [
+  {
+   "url": "https://learn.g2.com/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs. Mailchimp: I Tested Both Email Platforms for 2026",
+   "page_age": "May 19, 2026"
+  },
+  {
+   "url": "https://moosend.com/blog/klaviyo-vs-mailchimp/",
+   "title": "Klaviyo vs Mailchimp: 2026 Comparison [Honest Opinions]",
+   "page_age": "February 4, 2026"
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp (2026): Which Is Better?",
+   "page_age": "June 10, 2026"
+  },
+  {
+   "url": "https://www.klaviyo.com/compare/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp (2026): Compare Email Marketing Platforms - Klaviyo",
+   "page_age": "November 21, 2025"
+  },
+  {
+   "url": "https://jellyreach.com/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp (2026): Side-by-Side Comparison - Jellyreach",
+   "page_age": "December 16, 2025"
+  },
+  {
+   "url": "https://www.emailsoftwareinsights.com/compare/klaviyo-vs-mailchimp/",
+   "title": "Klaviyo vs Mailchimp: Which Is Better for Ecommerce in 2026?",
+   "page_age": "June 22, 2026"
+  },
+  {
+   "url": "https://amelitabaltar.com/mailchimp-vs-klaviyo/",
+   "title": "Mailchimp vs Klaviyo 2026: Which Email Platform Wins for Ecommerce?",
+   "page_age": "June 20, 2026"
+  },
+  {
+   "url": "https://www.mparticle.com/blog/klaviyo-vs-mailchimp/",
+   "title": "Klaviyo vs. Mailchimp: How to choose the right email solution for your team - mParticle",
+   "page_age": null
+  },
+  {
+   "url": "https://mailchimp.com/resources/mailchimp-vs-klaviyo/",
+   "title": "Why choose Mailchimp over Klaviyo? | Mailchimp",
+   "page_age": null
+  },
+  {
+   "url": "https://learn.g2.com/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs. Mailchimp: I Tested Both Email Platforms for 2026",
+   "page_age": "May 19, 2026"
+  },
+  {
+   "url": "https://www.20northmarketing.com/blog/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp | Email Marketing and SEO | 20North | 20North",
+   "page_age": "February 27, 2026"
+  },
+  {
+   "url": "https://www.emailtooltester.com/en/blog/klaviyo-vs-mailchimp/",
+   "title": "Klaviyo vs Mailchimp: Why One Beats the Other in Ecommerce",
+   "page_age": "January 11, 2024"
+  },
+  {
+   "url": "https://www.klaviyo.com/compare/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp (2026): Compare Email Marketing Platforms - Klaviyo",
+   "page_age": "November 21, 2025"
+  },
+  {
+   "url": "https://abhyashsuchi.in/mailchimp-vs-klaviyo-2026-comparison/",
+   "title": "Mailchimp vs Klaviyo (2026 Email Marketing Comparison): Pricing, Features & Which Is Best for Ecommerce",
+   "page_age": "March 29, 2026"
+  },
+  {
+   "url": "https://www.attnagency.com/blog/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp for Ecommerce: Which Email Platform is Better in 2026? | ATTN Agency",
+   "page_age": "February 5, 2026"
+  },
+  {
+   "url": "https://marketingautomationinsider.com/klaviyo-vs-mailchimp/",
+   "title": "Klaviyo vs. Mailchimp: Pros, Cons, Pricing & Ratings (2026)",
+   "page_age": null
+  },
+  {
+   "url": "https://g2.com/compare/intuit-mailchimp-all-in-one-marketing-platform-vs-klaviyo",
+   "title": "intuit mailchimp all in one marketing platform vs klaviyo",
+   "page_age": null
+  }
+ ],
+ "retrieved_hosts": [
+  "learn.g2.com",
+  "moosend.com",
+  "mailercloud.com",
+  "klaviyo.com",
+  "jellyreach.com",
+  "emailsoftwareinsights.com",
+  "amelitabaltar.com",
+  "mparticle.com",
+  "mailchimp.com",
+  "learn.g2.com",
+  "20northmarketing.com",
+  "emailtooltester.com",
+  "klaviyo.com",
+  "abhyashsuchi.in",
+  "attnagency.com",
+  "marketingautomationinsider.com",
+  "g2.com"
+ ],
+ "cited": [
+  {
+   "url": "https://learn.g2.com/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs. Mailchimp: I Tested Both Email Platforms for 2026",
+   "cited_text": "In this comparison, Mailchimp stands out for ease of use and faster campaign setup, while Klaviyo stands out for e-commerce-focused segmentation, auto..."
+  },
+  {
+   "url": "https://jellyreach.com/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp (2026): Side-by-Side Comparison - Jellyreach",
+   "cited_text": "Klaviyo is built around a unified customer data foundation (positioned as a B2C CRM) designed to power highly targeted, behavior-led lifecycle marketi..."
+  },
+  {
+   "url": "https://jellyreach.com/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp (2026): Side-by-Side Comparison - Jellyreach",
+   "cited_text": "That tradeoff exists because Klaviyo was founded in 2012 to “solve the customer data problem,” starting as a customer database and evolving into a pla..."
+  },
+  {
+   "url": "https://www.attnagency.com/blog/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp for Ecommerce: Which Email Platform is Better in 2026? | ATTN Agency",
+   "cited_text": "Founded: 2001 Focus: Small businesses across all industries (retail, services, content, etc.) "
+  },
+  {
+   "url": "https://learn.g2.com/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs. Mailchimp: I Tested Both Email Platforms for 2026",
+   "cited_text": "Mailchimp is easier to get started with. Its list management, navigation, and campaign workflow felt more straightforward in my testing. "
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp (2026): Which Is Better?",
+   "cited_text": "The dashboard is friendly, the campaign builder is linear, and a non-technical user can send a decent first campaign in under 20 minutes. Its onboardi..."
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp (2026): Which Is Better?",
+   "cited_text": "Klaviyo is more powerful but steeper. The interface assumes you understand lists, segments, flows, and metrics, and the first-run experience pushes yo..."
+  },
+  {
+   "url": "https://www.emailsoftwareinsights.com/compare/klaviyo-vs-mailchimp/",
+   "title": "Klaviyo vs Mailchimp: Which Is Better for Ecommerce in 2026?",
+   "cited_text": "... \n\nFor ecommerce, Klaviyo really does feel like it was built around the store first. You get catalog-driven product blocks, single-use Shopify coup..."
+  },
+  {
+   "url": "https://abhyashsuchi.in/mailchimp-vs-klaviyo-2026-comparison/",
+   "title": "Mailchimp vs Klaviyo (2026 Email Marketing Comparison): Pricing, Features & Which Is Best for Ecommerce",
+   "cited_text": "Where it falls short is the depth of ecommerce-native automation that Klaviyo provides as a default feature set.” — Marcus Reid, Ecommerc\n\nKlaviyo’s S..."
+  },
+  {
+   "url": "https://abhyashsuchi.in/mailchimp-vs-klaviyo-2026-comparison/",
+   "title": "Mailchimp vs Klaviyo (2026 Email Marketing Comparison): Pricing, Features & Which Is Best for Ecommerce",
+   "cited_text": "Klaviyo also integrates natively with review platforms (Yotpo, Okendo, Stamped), loyalty platforms (LoyaltyLion, Smile.io), subscription billing (Rech..."
+  },
+  {
+   "url": "https://learn.g2.com/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs. Mailchimp: I Tested Both Email Platforms for 2026",
+   "cited_text": "Klaviyo gave me more segment paths right away. I could start from list status, marketing permission, location, properties, behavior, or predictive fil..."
+  },
+  {
+   "url": "https://abhyashsuchi.in/mailchimp-vs-klaviyo-2026-comparison/",
+   "title": "Mailchimp vs Klaviyo (2026 Email Marketing Comparison): Pricing, Features & Which Is Best for Ecommerce",
+   "cited_text": "However, compared to Klaviyo’s real-time behavioral data architecture, Mailchimp’s ecommerce automation remains more limited in both trigger complexit..."
+  },
+  {
+   "url": "https://www.20northmarketing.com/blog/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp | Email Marketing and SEO | 20North | 20North",
+   "cited_text": "Mailchimp pricing follows a tiered structure where the plan you choose determines which features you can access: Free: Up to 250 contacts, 1,000 email..."
+  },
+  {
+   "url": "https://www.20northmarketing.com/blog/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp | Email Marketing and SEO | 20North | 20North",
+   "cited_text": "Mailchimp pricing follows a tiered structure where the plan you choose determines which features you can access: Free: Up to 250 contacts, 1,000 email..."
+  },
+  {
+   "url": "https://learn.g2.com/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs. Mailchimp: I Tested Both Email Platforms for 2026",
+   "cited_text": "Pricing: From what I saw, both platforms use usage-based pricing, but they scale differently. Mailchimp follows a tiered-feature model, where you sele..."
+  },
+  {
+   "url": "https://learn.g2.com/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs. Mailchimp: I Tested Both Email Platforms for 2026",
+   "cited_text": "You pay for the core marketing plan, then add analytics, reviews, or service products separately, with pricing tied to active profiles, orders, ticket..."
+  },
+  {
+   "url": "https://www.mparticle.com/blog/klaviyo-vs-mailchimp/",
+   "title": "Klaviyo vs. Mailchimp: How to choose the right email solution for your team - mParticle",
+   "cited_text": "Klaviyo is subscriber based, meaning you only pay for your active subscribers. In contrast, Mailchimp charges based on email lists. That means if you ..."
+  },
+  {
+   "url": "https://www.mparticle.com/blog/klaviyo-vs-mailchimp/",
+   "title": "Klaviyo vs. Mailchimp: How to choose the right email solution for your team - mParticle",
+   "cited_text": "Also, Klaviyo offers all features in its pricing plans, whereas Mailchimp requires you to purchase the premium pricing plan to get all the features. "
+  },
+  {
+   "url": "https://www.emailsoftwareinsights.com/compare/klaviyo-vs-mailchimp/",
+   "title": "Klaviyo vs Mailchimp: Which Is Better for Ecommerce in 2026?",
+   "cited_text": "After Mailchimp’s latest slashing of its free plan, you now have to squint to spot the actual difference between the two: Klaviyo’s free tier is limit..."
+  },
+  {
+   "url": "https://www.attnagency.com/blog/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp for Ecommerce: Which Email Platform is Better in 2026? | ATTN Agency",
+   "cited_text": "Premium features (multivariate testing, advanced automation) → upgrade to Premium tier (2-3x base price) Support (phone/priority support) → upgrade re..."
+  },
+  {
+   "url": "https://www.klaviyo.com/compare/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp (2026): Compare Email Marketing Platforms - Klaviyo",
+   "cited_text": "Klaviyo AI is native and proactive: helping you build cohesive omnichannel journeys across channels like email, SMS, WhatsApp, and web chat to provide..."
+  },
+  {
+   "url": "https://www.klaviyo.com/compare/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp (2026): Compare Email Marketing Platforms - Klaviyo",
+   "cited_text": "Klaviyo Marketing Agent and Customer Agent plan, personalize, and resolve 24/7 with the full context of your brand. "
+  },
+  {
+   "url": "https://amelitabaltar.com/mailchimp-vs-klaviyo/",
+   "title": "Mailchimp vs Klaviyo 2026: Which Email Platform Wins for Ecommerce?",
+   "cited_text": "Independent deliverability tests in 2025 placed both platforms in the 88–94% inbox placement range.\n\n"
+  },
+  {
+   "url": "https://amelitabaltar.com/mailchimp-vs-klaviyo/",
+   "title": "Mailchimp vs Klaviyo 2026: Which Email Platform Wins for Ecommerce?",
+   "cited_text": "Klaviyo’s smart sending feature (which suppresses emails to contacts who recently received a message) slightly reduces list fatigue, which can improve..."
+  },
+  {
+   "url": "https://amelitabaltar.com/mailchimp-vs-klaviyo/",
+   "title": "Mailchimp vs Klaviyo 2026: Which Email Platform Wins for Ecommerce?",
+   "cited_text": "Revenue attribution is weak — Mailchimp cannot easily tell you exactly how much revenue a specific email or flow generated · Price jumps sharply at sc..."
+  },
+  {
+   "url": "https://www.mailercloud.com/blog/klaviyo-vs-mailchimp",
+   "title": "Klaviyo vs Mailchimp (2026): Which Is Better?",
+   "cited_text": "If you run a Shopify or WooCommerce store and care about revenue per email, choose Klaviyo. "
+  },
+  {
+   "url": "https://amelitabaltar.com/mailchimp-vs-klaviyo/",
+   "title": "Mailchimp vs Klaviyo 2026: Which Email Platform Wins for Ecommerce?",
+   "cited_text": "Stores that migrate from Mailchimp to Klaviyo routinely report 20–40% increases in email-attributed revenue within the first 90 days. "
+  }
+ ],
+ "cited_hosts": [
+  "learn.g2.com",
+  "jellyreach.com",
+  "jellyreach.com",
+  "attnagency.com",
+  "learn.g2.com",
+  "mailercloud.com",
+  "mailercloud.com",
+  "emailsoftwareinsights.com",
+  "abhyashsuchi.in",
+  "abhyashsuchi.in",
+  "learn.g2.com",
+  "abhyashsuchi.in",
+  "20northmarketing.com",
+  "20northmarketing.com",
+  "learn.g2.com",
+  "learn.g2.com",
+  "mparticle.com",
+  "mparticle.com",
+  "emailsoftwareinsights.com",
+  "attnagency.com",
+  "klaviyo.com",
+  "klaviyo.com",
+  "amelitabaltar.com",
+  "amelitabaltar.com",
+  "amelitabaltar.com",
+  "mailercloud.com",
+  "amelitabaltar.com"
+ ],
+ "answer": "## Mailchimp vs Klaviyo: Overview\n\nBoth are leading email marketing platforms, but they're built for different use cases. Mailchimp stands out for ease of use and faster campaign setup, while Klaviyo stands out for e-commerce-focused segmentation, automation, and multi-channel marketing.\n\n### Core Positioning\n\nKlaviyo is built around a unified customer data foundation (positioned as a B2C CRM) designed to power highly targeted, behavior-led lifecycle marketing, while Mailchimp emphasizes an all-in-one marketing platform experience that helps you organize contacts, segment audiences, and launch campaigns quickly without needing an especially complex data layer.\n\n**Klaviyo** was founded in 2012 to \"solve the customer data problem,\" starting as a customer database and evolving into a platform that consolidates real-time behavior into unified profiles for segmentation and automation.\n\n**Mailchimp**, founded in 2001, focuses on small businesses across all industries (retail, services, content, etc.).\n\n## Ease of Use\n\nMailchimp is easier to get started with. Its list management, navigation, and campaign workflow felt more straightforward in testing. The dashboard is friendly, the campaign builder is linear, and a non-technical user can send a decent first campaign in under 20 minutes, with an onboarding wizard that walks you through audience setup and branding without jargon.\n\nKlaviyo, by contrast, is more powerful but steeper — the interface assumes you understand lists, segments, flows, and metrics, and the first-run experience pushes you toward connecting a store before anything feels useful.\n\n## Ecommerce & Segmentation\n\nThis is where Klaviyo really separates itself. For ecommerce, Klaviyo feels like it was built around the store first — you get catalog-driven product blocks, single-use Shopify coupon codes, and predictive metrics like CLV, churn risk, and expected next-order dates.\n\nKlaviyo's Shopify integration ingests over 20 distinct event types (product viewed, checkout started, order placed, refund issued, price drop, back-in-stock) in real time, making every event available as a flow trigger, segment condition, and personalization variable simultaneously. It also integrates natively with review platforms (Yotpo, Okendo, Stamped), loyalty platforms (LoyaltyLion, Smile.io), subscription billing (Recharge, Bold), and customer service tools (Gorgias, Zendesk).\n\nFor segmentation specifically, Klaviyo gives more segment paths right away — you can start from list status, marketing permission, location, properties, behavior, or predictive filters.\n\nMailchimp's ecommerce automation, meanwhile, remains more limited in both trigger complexity (no browse abandonment, no price drop triggers, no native predictive replenishment) and personalization depth (no dynamic product recommendation blocks powered by purchase history AI).\n\n## Pricing\n\nPricing structures work very differently between the two platforms.\n\n**Mailchimp** uses a tiered model: Free: Up to 250 contacts, 1,000 emails/mo, basic templates, single-step automation. Essentials: Starts at $13/mo for 500 contacts. Standard: Starts at $20/mo for 500 contacts. Premium: Starts at $350/mo for 10,000 contacts (advanced segmentation, multivariate testing, phone support). Worth noting: Mailchimp charges for unsubscribed contacts that are still in your account.\n\n**Klaviyo** is more modular: both platforms use usage-based pricing, but Mailchimp follows a tiered-feature model where you select a plan based on the specific tools you need, while Klaviyo splits pricing into Email, Email plus Mobile, and additional data and service layers, with pricing tied to active profiles, orders, tickets, or conversations.\n\nA key structural difference: Klaviyo is subscriber-based, meaning you only pay for active subscribers, whereas Mailchimp charges based on email lists — so one subscriber in three lists means paying three times for the same contact. Also, Klaviyo offers all features in its pricing plans, whereas Mailchimp requires you to purchase the premium pricing plan to get all the features.\n\nRecent free-plan changes have narrowed the gap: Klaviyo's free tier is limited to 250 contacts, while Mailchimp now also caps free accounts at 250 contacts with 500 emails per month.\n\nAt scale, costs can flip in Klaviyo's favor for ecommerce brands: one analysis found Mailchimp at $81/month for 5,000 contacts BUT requires Premium ($160/month) for automation features ecommerce brands need, while Klaviyo runs $100/month for 5,000 contacts with all features included.\n\n## AI & Automation\n\nKlaviyo AI is native and proactive, helping build cohesive omnichannel journeys across channels like email, SMS, WhatsApp, and web chat with features like personalized campaigns, channel affinity, and AI product recommendations. It also offers Marketing Agent and Customer Agent that plan, personalize, and resolve 24/7 with the full context of your brand.\n\n## Deliverability\n\nBoth platforms perform similarly here: independent deliverability tests in 2025 placed both platforms in the 88–94% inbox placement range, though Klaviyo's smart sending feature, which suppresses emails to contacts who recently received a message, slightly reduces list fatigue and can improve long-term engagement rates.\n\n## Bottom Line\n\n- **Choose Mailchimp if:** You run a newsletter, blog, nonprofit, or general small business and want an easy-to-use platform — best for bloggers, newsletters, nonprofits, local businesses, and any brand that does not primarily sell products online.\n- **Choose Klaviyo if:** You run an ecommerce store (especially Shopify/WooCommerce) and want deep behavioral data, revenue attribution, and advanced automation. As one source puts it: if you run a Shopify or WooCommerce store and care about revenue per email, choose Klaviyo.\n\nSome agencies report meaningful upside from switching: stores that migrate from Mailchimp to Klaviyo routinely report 20–40% increases in email-attributed revenue within the first 90 days — though this is a vendor/agency claim rather than independently verified data, so treat it as directional rather than guaranteed.",
+ "usage": {
+  "input": 21507,
+  "output": 2854,
+  "searches": 2,
+  "cost_usd": 0.0558
+ }
+}

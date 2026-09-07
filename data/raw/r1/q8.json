@@ -1,0 +1,20 @@
+{
+ "run": 1,
+ "qid": 8,
+ "intent": "how-to",
+ "query": "how to choose a CRM",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_01TmZQZYdH1zk3JwtVW3qjPm",
+ "searched": [],
+ "retrieved": [],
+ "retrieved_hosts": [],
+ "cited": [],
+ "cited_hosts": [],
+ "answer": "Choosing the right CRM (Customer Relationship Management) system is an important decision that can significantly impact your sales, marketing, and customer service efficiency. Here's a structured approach:\n\n## 1. Define Your Goals & Requirements\n- **Identify pain points**: What problems are you trying to solve? (e.g., lost leads, poor follow-up, siloed data)\n- **List must-have features**: Contact management, pipeline tracking, email integration, reporting, automation, etc.\n- **Determine your budget**: Include licensing, implementation, training, and ongoing support costs.\n\n## 2. Consider Your Business Size & Type\n- **Small business**: Look for simplicity, affordability, and quick setup (e.g., HubSpot CRM, Zoho CRM, Pipedrive).\n- **Mid-market**: Balance of features and scalability (e.g., HubSpot, Zoho, Freshsales).\n- **Enterprise**: Robust customization, integrations, and support (e.g., Salesforce, Microsoft Dynamics 365, SAP).\n\n## 3. Key Features to Evaluate\n- **Ease of use**: Intuitive interface reduces training time and boosts adoption.\n- **Customization**: Ability to tailor fields, workflows, and dashboards to your process.\n- **Integration capabilities**: Compatibility with email, calendar, marketing tools, accounting software, etc.\n- **Mobile access**: Important for sales teams on the go.\n- **Automation**: Workflow automation for tasks like follow-ups, lead scoring, and data entry.\n- **Reporting & analytics**: Custom reports and dashboards for tracking KPIs.\n- **Scalability**: Can it grow with your business (more users, more data, more complexity)?\n\n## 4. Deployment Options\n- **Cloud-based (SaaS)**: Lower upfront cost, easier maintenance, accessible anywhere.\n- **On-premise**: More control and customization, but higher IT overhead.\n\n## 5. Evaluate Vendor Support & Community\n- Check for **customer support quality** (live chat, phone, documentation).\n- Look at **user community and resources** (forums, tutorials, third-party consultants).\n- Review **vendor reputation** through case studies, reviews (G2, Capterra, TrustRadius), and references.\n\n## 6. Test Before You Buy\n- **Free trials/demos**: Most CRMs offer trial periods—test with real use cases.\n- **Pilot with your team**: Get feedback from actual users (sales, support, marketing).\n- **Check data migration**: Ensure you can easily import/export your existing data.\n\n## 7. Total Cost of Ownership\n- Look beyond the sticker price: implementation, training, customization, and add-on costs.\n- Consider **per-user pricing tiers** and what features are locked behind higher tiers.\n\n## 8. Security & Compliance\n- Data encryption, access controls, and compliance with regulations (GDPR, HIPAA, etc.) if relevant to your industry.\n\n## Quick Checklist\n| Factor | Questions to Ask |\n|---|---|\n| Usability | Will my team actually use it? |\n| Fit | Does it match my sales/marketing process? |\n| Integration | Does it connect with tools I already use? |\n| Scalability | Can it grow with my business? |\n| Support | Is help available when I need it? |\n| Cost | Does the ROI justify the investment? |\n\nWould you like recommendations based on your specific industry, team size, or budget? I can help narrow down options if you share more details.",
+ "usage": {
+  "input": 2808,
+  "output": 1542,
+  "searches": 0,
+  "cost_usd": 0.0105
+ }
+}

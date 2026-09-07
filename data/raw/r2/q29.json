@@ -1,0 +1,245 @@
+{
+ "run": 2,
+ "qid": 29,
+ "intent": "comparison",
+ "query": "QuickBooks vs Xero",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_01ANcxggV8vMbENZtSA5c7Sy",
+ "searched": [
+  "QuickBooks vs Xero comparison 2026",
+  "QuickBooks Online pricing plans 2026",
+  "Xero pricing plans 2026 Early Growing Established"
+ ],
+ "retrieved": [
+  {
+   "url": "https://quickbooks.intuit.com/compare/xero-vs-quickbooks/",
+   "title": "Xero vs QuickBooks: 2026 Comparison - Intuit",
+   "page_age": "April 16, 2020"
+  },
+  {
+   "url": "https://unibee.dev/blog/xero-vs-quickbooks-online-ultimate-comparison/",
+   "title": "Xero vs. QuickBooks Online: The Ultimate 2026 Comparison",
+   "page_age": "January 16, 2026"
+  },
+  {
+   "url": "https://www.layer3labs.io/comparisons/quickbooks-vs-xero",
+   "title": "QuickBooks vs Xero: 2026 Comparison for Accounting Firms",
+   "page_age": "August 4, 2026"
+  },
+  {
+   "url": "https://stephsbooks.com/blog/quickbooks-vs-xero-small-business",
+   "title": "QuickBooks vs Xero for Small Business: 2026 Comparison",
+   "page_age": "April 10, 2026"
+  },
+  {
+   "url": "https://www.runeleven.com/blog/quickbooks-vs-xero",
+   "title": "QuickBooks vs. Xero: Best Fit for Your Practice (2026)",
+   "page_age": "May 5, 2026"
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/xero-vs-quickbooks/",
+   "title": "Xero Vs. QuickBooks (2026 Comparison) – Forbes Advisor",
+   "page_age": "January 5, 2026"
+  },
+  {
+   "url": "https://kurums.com/quickbooks-vs-xero/",
+   "title": "QuickBooks vs Xero 2026: Full Comparison - Kurums | Business Intelligence",
+   "page_age": "3 weeks ago"
+  },
+  {
+   "url": "https://www.dancingnumbers.com/how-much-is-quickbooks-online-per-month/",
+   "title": "QuickBooks Online Pricing: $38–$340 Plans Compared (2026)",
+   "page_age": "5 days ago"
+  },
+  {
+   "url": "https://fitsmallbusiness.com/quickbooks-online-comparison/",
+   "title": "QuickBooks Online Comparison: Plans & Pricing 2026",
+   "page_age": "6 days ago"
+  },
+  {
+   "url": "https://www.workforce.com/news/quickbooks-online-price-increase",
+   "title": "QuickBooks Price Increase 2026: What Hourly Employers Should Know | Workforce.com",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://costbench.com/software/accounting/quickbooks-online/",
+   "title": "QuickBooks Online Pricing 2026: Free, $20–$275/mo",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://www.certumsolutions.com/library/quickbooks-online-plans-compared",
+   "title": "QuickBooks Online Plans Compared 2026: All 5 Tiers Reviewed",
+   "page_age": "4 days ago"
+  },
+  {
+   "url": "https://ezqgroup.com/blog/how-much-does-quickbooks-cost-2026-pricing-breakdown/",
+   "title": "QuickBooks Online Cost 2026: All 5 Plans + Hidden Fees",
+   "page_age": "July 7, 2026"
+  },
+  {
+   "url": "https://comparedge.com/tools/quickbooks/pricing",
+   "title": "QuickBooks Online Pricing 2026: Free & Solopreneur from $20/mo",
+   "page_age": "July 8, 2026"
+  },
+  {
+   "url": "https://www.vendr.com/marketplace/xero",
+   "title": "Xero Software Pricing & Plans 2026: See Your Cost",
+   "page_age": null
+  },
+  {
+   "url": "https://www.hireinsouth.com/post/xero-pricing",
+   "title": "Xero Pricing 2026: Plans, Hidden Fees & Real Monthly Costs | South",
+   "page_age": "July 2, 2026"
+  },
+  {
+   "url": "https://saascrmreview.com/xero-pricing/",
+   "title": "Xero Pricing 2026: Compare Plans, Limits & Real Costs",
+   "page_age": "March 2, 2026"
+  },
+  {
+   "url": "https://costbench.com/software/accounting/xero/",
+   "title": "Xero Pricing 2026: $25–$90/mo (All Plans)",
+   "page_age": "August 1, 2026"
+  },
+  {
+   "url": "https://goforfreetrial.com/xero-pricing/",
+   "title": "Xero Pricing Guide 2026: Plans, Free Trial & Real Costs",
+   "page_age": "June 29, 2026"
+  },
+  {
+   "url": "https://toolsreviews.businesswebstrategies.com/xero-pricing-2026.html",
+   "title": "Xero Pricing 2026: Avoid Overpaying — Exact Plan Costs",
+   "page_age": "February 25, 2026"
+  },
+  {
+   "url": "https://aitoolpick.org/pricing/xero/",
+   "title": "Xero Pricing 2026 — Plans, Costs & Free Trial | AIToolPick",
+   "page_age": null
+  },
+  {
+   "url": "https://comparedge.com/tools/xero/pricing",
+   "title": "Xero Pricing 2026: Early, Growing & Established Plans from $25/mo",
+   "page_age": "May 28, 2026"
+  }
+ ],
+ "retrieved_hosts": [
+  "quickbooks.intuit.com",
+  "unibee.dev",
+  "layer3labs.io",
+  "stephsbooks.com",
+  "runeleven.com",
+  "forbes.com",
+  "kurums.com",
+  "dancingnumbers.com",
+  "fitsmallbusiness.com",
+  "workforce.com",
+  "costbench.com",
+  "certumsolutions.com",
+  "ezqgroup.com",
+  "comparedge.com",
+  "vendr.com",
+  "hireinsouth.com",
+  "saascrmreview.com",
+  "costbench.com",
+  "goforfreetrial.com",
+  "toolsreviews.businesswebstrategies.com",
+  "aitoolpick.org",
+  "comparedge.com"
+ ],
+ "search_errors": [],
+ "cited": [
+  {
+   "url": "https://costbench.com/software/accounting/quickbooks-online/",
+   "title": "QuickBooks Online Pricing 2026: Free, $20–$275/mo",
+   "cited_text": "As of August 2026, QuickBooks Online costs $38/month for Simple Start, $75/month for Essentials, $115/month for Plus, and $275/month for Advanced at l..."
+  },
+  {
+   "url": "https://www.workforce.com/news/quickbooks-online-price-increase",
+   "title": "QuickBooks Price Increase 2026: What Hourly Employers Should Know | Workforce.com",
+   "cited_text": "QuickBooks Online pricing changed in August 2026, affecting Essentials, Plus, and Advanced plans. Plus is now $140/month, while Advanced is $340/month..."
+  },
+  {
+   "url": "https://costbench.com/software/accounting/xero/",
+   "title": "Xero Pricing 2026: $25–$90/mo (All Plans)",
+   "cited_text": "Xero offers three flat-rate US plans: Early at $25/month (capped at 20 invoices and 5 bills), Growing at $55/month (unlimited invoicing and bills), an..."
+  },
+  {
+   "url": "https://costbench.com/software/accounting/xero/",
+   "title": "Xero Pricing 2026: $25–$90/mo (All Plans)",
+   "cited_text": "The defining commercial feature is unlimited users on every plan — a five-person business pays the same Xero subscription as a sole proprietor, while ..."
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/xero-vs-quickbooks/",
+   "title": "Xero Vs. QuickBooks (2026 Comparison) – Forbes Advisor",
+   "cited_text": "QuickBooks supports banks in 33 countries, and according to a survey conducted by QuickBooks, customers save an average of 10 hours per week. Xero can..."
+  },
+  {
+   "url": "https://stephsbooks.com/blog/quickbooks-vs-xero-small-business",
+   "title": "QuickBooks vs Xero for Small Business: 2026 Comparison",
+   "cited_text": "Xero connects to roughly 12,000 institutions globally. Its bank feed matching is arguably more intuitive — the “Find & Match” workflow for reconciling..."
+  },
+  {
+   "url": "https://stephsbooks.com/blog/quickbooks-vs-xero-small-business",
+   "title": "QuickBooks vs Xero for Small Business: 2026 Comparison",
+   "cited_text": "Winner: Tie. QBO for customization and batch operations. Xero for recurring billing and approval workflows. "
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/xero-vs-quickbooks/",
+   "title": "Xero Vs. QuickBooks (2026 Comparison) – Forbes Advisor",
+   "cited_text": "Xero and QuickBooks also offer mileage tracking, inventory management (Xero requires an additional inventory plan) and project tracking. "
+  },
+  {
+   "url": "https://kurums.com/quickbooks-vs-xero/",
+   "title": "QuickBooks vs Xero 2026: Full Comparison - Kurums | Business Intelligence",
+   "cited_text": "QuickBooks is stronger for payroll and inventory out of the box. It offers native US payroll as an add-on and includes inventory tracking in its Plus ..."
+  },
+  {
+   "url": "https://www.runeleven.com/blog/quickbooks-vs-xero",
+   "title": "QuickBooks vs. Xero: Best Fit for Your Practice (2026)",
+   "cited_text": "QuickBooks is the stronger choice for US-focused firms that need native payroll, 1099 handling, and deep domestic tax compliance.\n\n"
+  },
+  {
+   "url": "https://www.runeleven.com/blog/quickbooks-vs-xero",
+   "title": "QuickBooks vs. Xero: Best Fit for Your Practice (2026)",
+   "cited_text": "Xero wins on user access, interface quality, and international coverage, and its unlimited-user model makes it the better fit for larger teams. "
+  },
+  {
+   "url": "https://www.layer3labs.io/comparisons/quickbooks-vs-xero",
+   "title": "QuickBooks vs Xero: 2026 Comparison for Accounting Firms",
+   "cited_text": "QuickBooks Online holds the larger US market share and the deeper third-party app ecosystem. Xero built its practice tools around unlimited users and ..."
+  },
+  {
+   "url": "https://www.layer3labs.io/comparisons/quickbooks-vs-xero",
+   "title": "QuickBooks vs Xero: 2026 Comparison for Accounting Firms",
+   "cited_text": "Xero organizes firm-side work through Xero HQ, a free dashboard for partners that lists every client file, staff access, and subscription in one place..."
+  },
+  {
+   "url": "https://kurums.com/quickbooks-vs-xero/",
+   "title": "QuickBooks vs Xero 2026: Full Comparison - Kurums | Business Intelligence",
+   "cited_text": "Neither QuickBooks Online nor Xero handles multiple entities within a single subscription; each business needs its own separate account and plan. If y..."
+  }
+ ],
+ "cited_hosts": [
+  "costbench.com",
+  "workforce.com",
+  "costbench.com",
+  "costbench.com",
+  "forbes.com",
+  "stephsbooks.com",
+  "stephsbooks.com",
+  "forbes.com",
+  "kurums.com",
+  "runeleven.com",
+  "runeleven.com",
+  "layer3labs.io",
+  "layer3labs.io",
+  "kurums.com"
+ ],
+ "answer": "## QuickBooks vs Xero: 2026 Comparison\n\nBoth are top-tier cloud accounting platforms, but they suit different needs. Here's how they stack up:\n\n### 💰 Pricing\n\n**QuickBooks Online** as of August 2026, QuickBooks Online costs $38/month for Simple Start, $75/month for Essentials, $115/month for Plus, and $275/month for Advanced at list price, with a $0 Free plan (1 user, 2 invoices a month) and a $20/month Solopreneur plan. Note that pricing has been in flux — QuickBooks Online pricing changed in August 2026, affecting Essentials, Plus, and Advanced plans, with Plus now $140/month and Advanced $340/month on some renewal cycles (sources vary slightly by timing, so check current site pricing).\n\n**Xero** offers three flat-rate US plans: Early at $25/month (capped at 20 invoices and 5 bills), Growing at $55/month (unlimited invoicing and bills), and Established at $90/month (adds multi-currency, project tracking, expenses, and analytics).\n\n**Key pricing difference — user limits:** Xero's defining commercial feature is unlimited users on every plan — a five-person business pays the same subscription as a sole proprietor, while QBO Plus charges by seat (up to 5 included). This makes Xero significantly cheaper for teams, while QuickBooks' per-tier user caps can force costly upgrades.\n\n### 🏦 Banking & Bank Feeds\n\nQuickBooks supports banks in 33 countries and customers save an average of 10 hours per week, while Xero connects with over 21,000 global financial institutions and users save roughly five and a half hours weekly. On the reconciliation side, Xero connects to roughly 12,000 institutions globally, and its bank feed matching is arguably more intuitive — the \"Find & Match\" workflow for reconciling multiple transactions against a single deposit is smoother than QBO's approach.\n\n### 🧾 Core Features & Ease of Use\n\nBoth platforms are strong generalists: for daily-use features, it's a tie — QBO wins for customization and batch operations, while Xero wins for recurring billing and approval workflows.\n\nBoth offer mileage tracking, inventory management (though Xero requires an additional inventory plan), and project tracking.\n\n### 💼 Payroll & Inventory\n\nQuickBooks is stronger for payroll and inventory out of the box — it offers native US payroll as an add-on and includes inventory tracking in its Plus and Advanced tiers, so a product business can run everything in one system. Xero, by contrast, typically relies on third-party integrations (like Gusto for payroll) in the US market.\n\n### 👥 Best For\n\n- QuickBooks is the stronger choice for US-focused firms that need native payroll, 1099 handling, and deep domestic tax compliance.\n- Xero wins on user access, interface quality, and international coverage, and its unlimited-user model makes it the better fit for larger teams.\n\n### 🏢 For Accounting Firms/Multi-Client Use\n\nQuickBooks Online holds the larger US market share and the deeper third-party app ecosystem, while Xero built its practice tools around unlimited users and a cleaner multi-client dashboard from day one. On the practice management side, Xero organizes firm-side work through Xero HQ, a free dashboard for partners that lists every client file, staff access, and subscription in one place, and larger firms can add Xero Practice Manager for job tracking, timesheets, and client billing, plus Xero Workpapers for compliance.\n\n### ⚠️ Shared Limitation\n\nNeither QuickBooks Online nor Xero handles multiple entities within a single subscription — each business needs its own separate account and plan, so if you run several companies, you'll pay for a subscription per entity on both platforms.\n\n---\n\n### Bottom Line\n\n- **Choose QuickBooks** if you're US-based, need robust native payroll/tax compliance, or want the largest app ecosystem and market share (especially if working with accountants/bookkeepers familiar with it).\n- **Choose Xero** if you have a larger team (thanks to unlimited users), operate internationally, or prefer a cleaner, more modern interface with strong bank reconciliation tools.\n\nPricing changes frequently for both platforms (including recent QuickBooks increases), so it's worth checking current rates directly on each vendor's site before committing.",
+ "usage": {
+  "input": 44873,
+  "output": 2072,
+  "searches": 3,
+  "cost_usd": 0.0852
+ }
+}

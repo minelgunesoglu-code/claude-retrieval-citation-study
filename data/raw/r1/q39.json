@@ -1,0 +1,20 @@
+{
+ "run": 1,
+ "qid": 39,
+ "intent": "how-to",
+ "query": "how to evaluate a help desk tool",
+ "model": "claude-sonnet-5",
+ "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "searched": [],
+ "retrieved": [],
+ "retrieved_hosts": [],
+ "cited": [],
+ "cited_hosts": [],
+ "answer": "Evaluating a help desk (ticketing/customer support) tool involves looking at several dimensions: functionality, usability, integration, cost, and scalability. Here's a structured framework to guide your evaluation:\n\n## 1. Define Your Requirements First\n- **Team size & ticket volume**: A 3-person team has different needs than a 50-agent operation.\n- **Channels needed**: Email, live chat, phone, social media, SMS, self-service portal.\n- **Internal vs. external support**: IT help desk (internal) vs. customer support (external) tools often differ.\n- **Must-have vs. nice-to-have features**: Prioritize before you start comparing vendors.\n\n## 2. Core Functionality to Assess\n- **Ticket management**: Creation, routing, prioritization, merging duplicates, SLA tracking.\n- **Automation & workflows**: Auto-assignment, canned responses, triggers, escalation rules.\n- **Knowledge base/self-service**: Can customers find answers without submitting a ticket?\n- **Multi-channel support**: Unified inbox across email, chat, social, phone.\n- **Collaboration features**: Internal notes, tagging teammates, shared ownership.\n- **Reporting & analytics**: Response times, resolution rates, CSAT, agent performance.\n\n## 3. Usability\n- **Agent experience**: Is the interface intuitive? Can agents work efficiently without excessive clicks?\n- **Customer experience**: Is the ticket submission process and self-service portal easy to use?\n- **Learning curve**: How long until your team is productive?\n- Try a **free trial or demo** with real use cases, not just a canned demo.\n\n## 4. Integration & Extensibility\n- **CRM integration** (Salesforce, HubSpot, etc.)\n- **Communication tools** (Slack, Teams)\n- **API availability** for custom integrations\n- **Existing tech stack compatibility**\n\n## 5. Scalability & Performance\n- Can it handle growth in ticket volume and team size?\n- Uptime/reliability guarantees (check SLA from the vendor itself)\n- Performance under peak load\n\n## 6. Customization\n- Custom fields, ticket statuses, workflows\n- Branding options for customer-facing portals\n- Role-based permissions\n\n## 7. Security & Compliance\n- Data encryption, access controls\n- Compliance with regulations relevant to your industry (GDPR, HIPAA, SOC 2)\n\n## 8. Support & Vendor Reliability\n- Quality of the vendor's own customer support\n- Frequency of updates/new features\n- Community, documentation, training resources\n\n## 9. Total Cost of Ownership\n- Per-agent vs. flat pricing\n- Hidden costs (add-ons, overages, integrations)\n- Implementation and onboarding costs\n- Long-term contract flexibility\n\n## 10. Practical Evaluation Steps\n1. **Shortlist 3-5 tools** based on requirements.\n2. **Run a pilot** with actual tickets/scenarios from your team.\n3. **Involve end users** (agents) in testing, not just decision-makers.\n4. **Check reviews** on sites like G2, Capterra, TrustRadius for real user feedback.\n5. **Score each tool** against a weighted rubric of your must-have criteria.\n6. **Negotiate pricing** based on your team size and contract length.\n\nWould you like me to help you build a comparison scorecard/rubric, or are you evaluating specific tools (e.g., Zendesk, Freshdesk, Jira Service Management) that I can help you compare directly?",
+ "usage": {
+  "input": 2812,
+  "output": 1189,
+  "searches": 0,
+  "cost_usd": 0.0088
+ }
+}

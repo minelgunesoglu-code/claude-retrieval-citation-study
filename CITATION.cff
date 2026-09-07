@@ -9,6 +9,7 @@ authors:
     family-names: Gunesoglu
     affiliation: Is My Brand in AI
     email: minel@ismybrandinai.com
+    orcid: 'https://orcid.org/0009-0009-4823-6016'
 abstract: >-
   Fifty B2B SaaS buyer questions were each run three times through the Claude
   API's web search tool, 150 runs in total, logging the domains the search

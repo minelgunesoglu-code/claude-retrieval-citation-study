@@ -1,15 +1,16 @@
 {
   "upload_type": "dataset",
   "title": "The Claude Retrieval and Citation Study, round one: retrieval and selection in the Claude API's web search tool",
-  "version": "round-1",
-  "publication_date": "2026-09-07",
+  "version": "1.0.0",
+  "publication_date": "2026-09-08",
   "access_right": "open",
   "license": "cc-by-4.0",
   "language": "eng",
   "creators": [
     {
       "name": "Gunesoglu, Minel",
-      "affiliation": "Is My Brand in AI"
+      "affiliation": "Is My Brand in AI",
+      "orcid": "0009-0009-4823-6016"
     }
   ],
   "description": "<p>Fifty B2B SaaS buyer questions were each put three times through the Claude API's web search tool, 150 runs in total, collected on 7 September 2026 against <code>claude-sonnet-5</code>. Every run logs the domains the search returned separately from the domains the answer cited, so retrieval and selection can be told apart.</p><p>Main results. Where the query itself named a brand, that brand's own site was among the retrieved domains in 36 of 108 run-brand pairs, 33.3 per cent, and in 3 of 30 on alternatives phrasings. Twelve of the 25 named brands were never retrieved in any run. How-to questions triggered a search in 1 of 24 runs, while recommendation, comparison and alternatives questions searched in every run. A median of 12 domains was retrieved per searching run and 7 cited, a per-run mean citation share of 62.7 per cent. Two runs of the same query overlapped at a mean Jaccard of 0.555 on the cited domain set, 0.435 on comparison queries. Across the study 458 unique domains were retrieved and 333 cited, with 2,138 citations; 107 of the cited domains, 32 per cent, appeared in exactly one run.</p><p>Matching rule. A brand counts as retrieved when a retrieved host equals one of its known domains or is a subdomain of one. Three narrower rules give 30.6, 27.8 and 25.0 per cent; the finding holds across the whole band.</p><p>Defects. Two collection defects were found and corrected before publication. Twenty runs whose searches failed silently were re-run, and 42 runs where searches issued exceeded searches billed, meaning partial retrieval, were re-run about twenty hours later in three batches of 14. Every run in this deposit has searches issued equal to searches billed. Because a re-run is a fresh live search, the dataset spans two collection times on the same day. Both defects and their effect on every published figure are recorded in <code>notes/defect-record.md</code>.</p><p>Total collection cost, read from the Anthropic Console, was 0.92 US dollars.</p>",

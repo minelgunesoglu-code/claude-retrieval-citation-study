@@ -4,16 +4,66 @@
  "intent": "comparison",
  "query": "Shopify vs WooCommerce",
  "model": "claude-sonnet-5",
- "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "batch": "msgbatch_01DRJdf4SeXLe1fYv5pH1hrk",
  "searched": [
-  "Shopify vs WooCommerce 2026 comparison",
+  "Shopify vs WooCommerce comparison 2026",
   "Shopify pricing plans 2026"
  ],
  "retrieved": [
   {
+   "url": "https://scandiweb.com/blog/shopify-vs-woocommerce-ecommerce-platform-comparison/",
+   "title": "WooCommerce vs Shopify: Complete 2026 eCommerce Platform Comparison WooCommerce vs Shopify: 2026 Platform Comparison",
+   "page_age": "June 19, 2026"
+  },
+  {
+   "url": "https://metorik.com/blog/shopify-vs-woocommerce-comparison-which-ecommerce-giant-reigns-supreme-in-2026",
+   "title": "Shopify vs WooCommerce: Which Platform in 2026?",
+   "page_age": "December 27, 2025"
+  },
+  {
+   "url": "https://www.websitebuilderexpert.com/ecommerce-website-builders/comparisons/woocommerce-vs-shopify/",
+   "title": "Shopify vs WooCommerce: What To Know for 2026",
+   "page_age": "March 12, 2026"
+  },
+  {
+   "url": "https://www.digitalapplied.com/blog/woocommerce-vs-shopify-2026-platform-comparison",
+   "title": "WooCommerce vs Shopify 2026: Platform Comparison",
+   "page_age": "February 3, 2026"
+  },
+  {
+   "url": "https://www.digitalapplied.com/blog/shopify-vs-woocommerce-2026-ecommerce-platform-comparison",
+   "title": "Shopify vs WooCommerce 2026: eCommerce Comparison",
+   "page_age": "January 1, 2026"
+  },
+  {
+   "url": "https://wearepresta.com/shopify-vs-woocommerce-the-ultimate-2026-e-commerce-platform-comparison/",
+   "title": "Shopify vs WooCommerce (2026): Which Is Better for Your Store?",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://tech-insider.org/shopify-vs-woocommerce-2026/",
+   "title": "Shopify vs WooCommerce 2026: 38% vs 27% Market Share [Tested]",
+   "page_age": "June 4, 2026"
+  },
+  {
+   "url": "https://witscode.com/blogs/shopify-vs-woocommerce-2026-honest-comparison",
+   "title": "Shopify vs WooCommerce 2026: An Honest Comparison",
+   "page_age": "June 9, 2026"
+  },
+  {
+   "url": "https://www.forbes.com/advisor/business/software/woocommerce-vs-shopify/",
+   "title": "WooCommerce vs. Shopify (2026 Comparison) – Forbes Advisor",
+   "page_age": "April 21, 2026"
+  },
+  {
+   "url": "https://letsmetrix.com/blogs/shopify-vs-woocommerce",
+   "title": "Shopify vs WooCommerce 2026: The Honest Truth About Which Fits - LetsMetrix | Shopify app store metrics",
+   "page_age": "April 27, 2026"
+  },
+  {
    "url": "https://www.blackbeltcommerce.com/discover-shopifys-pricing-plans-comprehensive-breakdown-of-features-in-each-option/",
    "title": "Shopify Pricing Plans 2026: Real Costs & Fees for Every Tier",
-   "page_age": "4 weeks ago"
+   "page_age": "1 month ago"
   },
   {
    "url": "https://sherocommerce.com/blogs/insights/shopify-pricing",
@@ -42,6 +92,16 @@
   }
  ],
  "retrieved_hosts": [
+  "scandiweb.com",
+  "metorik.com",
+  "websitebuilderexpert.com",
+  "digitalapplied.com",
+  "digitalapplied.com",
+  "wearepresta.com",
+  "tech-insider.org",
+  "witscode.com",
+  "forbes.com",
+  "letsmetrix.com",
   "blackbeltcommerce.com",
   "sherocommerce.com",
   "wearepresta.com",
@@ -49,11 +109,37 @@
   "arslanemre.com",
   "dropshippingchampions.com"
  ],
+ "search_errors": [],
  "cited": [
+  {
+   "url": "https://scandiweb.com/blog/shopify-vs-woocommerce-ecommerce-platform-comparison/",
+   "title": "WooCommerce vs Shopify: Complete 2026 eCommerce Platform Comparison WooCommerce vs Shopify: 2026 Platform Comparison",
+   "cited_text": "Shopify is a fully hosted SaaS (Software as a Service) platform – you pay a monthly subscription and Shopify handles hosting, security and infrastruct..."
+  },
+  {
+   "url": "https://tech-insider.org/shopify-vs-woocommerce-2026/",
+   "title": "Shopify vs WooCommerce 2026: 38% vs 27% Market Share [Tested]",
+   "cited_text": "Shopify commands 27% of the global e-commerce platform market while WooCommerce holds 38.76%, yet these raw numbers tell only half the story. "
+  },
+  {
+   "url": "https://www.digitalapplied.com/blog/woocommerce-vs-shopify-2026-platform-comparison",
+   "title": "WooCommerce vs Shopify 2026: Platform Comparison",
+   "cited_text": "... WooCommerce leads on market share but Shopify dominates revenue per merchant: WooCommerce powers 36% of all eCommerce sites globally, but Shopify ..."
+  },
+  {
+   "url": "https://scandiweb.com/blog/shopify-vs-woocommerce-ecommerce-platform-comparison/",
+   "title": "WooCommerce vs Shopify: Complete 2026 eCommerce Platform Comparison WooCommerce vs Shopify: 2026 Platform Comparison",
+   "cited_text": "Also read: Magento vs Shopify eCommerce Platform Comparison · Setting up an online store with Shopify is generally quicker and more straightforward th..."
+  },
+  {
+   "url": "https://www.digitalapplied.com/blog/shopify-vs-woocommerce-2026-ecommerce-platform-comparison",
+   "title": "Shopify vs WooCommerce 2026: eCommerce Comparison",
+   "cited_text": "... Shopify wins on simplicity: Shopify launches stores in hours with zero server management. WooCommerce requires WordPress hosting setup, plugin con..."
+  },
   {
    "url": "https://sherocommerce.com/blogs/insights/shopify-pricing",
    "title": "Shopify Pricing (2026): Plans, Fees & Real Costs",
-   "cited_text": "Basic: $39/month: The entry-level plan for a full online store (best for solo entrepreneurs). Grow (formerly called &#x27;Shopify&#x27; plan in many g..."
+   "cited_text": "Basic: $39/month: The entry-level plan for a full online store (best for solo entrepreneurs). "
   },
   {
    "url": "https://sherocommerce.com/blogs/insights/shopify-pricing",
@@ -61,14 +147,14 @@
    "cited_text": "Grow (formerly called 'Shopify' plan in many guides): $105/month: Built for growing businesses and small teams that need stronger reporting and more o..."
   },
   {
-   "url": "https://dropshippingchampions.com/blog/shopify-pricing",
-   "title": "Shopify Pricing Explained (2026): Plans, Fees & Real Costs",
-   "cited_text": "There's also a $5/month Starter plan and a free trial to test everything first. "
-  },
-  {
    "url": "https://sherocommerce.com/blogs/insights/shopify-pricing",
    "title": "Shopify Pricing (2026): Plans, Fees & Real Costs",
-   "cited_text": "Shopify Plus: from $2,300+/month: Enterprise plan; listed as $2,300/month (3-year term) or $2,500/month (1-year term) for standard setups, with variab..."
+   "cited_text": "Advanced: $399/month: Designed for scaling brands that need deeper reporting, more automation options, and advanced capabilities. \n\n"
+  },
+  {
+   "url": "https://arslanemre.com/blog/shopify-plus-pricing-2026-guide",
+   "title": "Shopify Pricing Plans 2026: Plus Fees & Hidden Costs",
+   "cited_text": "The base monthly fee for Shopify Plus in 2026 is $2,500 for a standard one-year contract.\n\n"
   },
   {
    "url": "https://wearepresta.com/shopify-pricing-plans-2026/",
@@ -76,42 +162,124 @@
    "cited_text": "First, annual billing cuts roughly 25 percent off Basic, Grow, and Advanced. "
   },
   {
-   "url": "https://www.demandsage.com/shopify-pricing/",
-   "title": "Shopify Pricing (2026) – Plans, Fees & Cost Breakdown",
-   "cited_text": "Priced at $39 per month, this Shopify plan also offers the Shopify POS Lite, inventory for 10 locations, and shipping discounts of up to 77% At 2%, th..."
+   "url": "https://www.digitalapplied.com/blog/woocommerce-vs-shopify-2026-platform-comparison",
+   "title": "WooCommerce vs Shopify 2026: Platform Comparison",
+   "cited_text": "Total cost of ownership diverges dramatically at scale: WooCommerce starts cheaper ($20-100/month hosting + plugins) but scales in complexity. \n\n"
+  },
+  {
+   "url": "https://tech-insider.org/shopify-vs-woocommerce-2026/",
+   "title": "Shopify vs WooCommerce 2026: 38% vs 27% Market Share [Tested]",
+   "cited_text": "In 2026, the real divide comes down to total cost of ownership at scale: a store doing $500K in annual revenue pays roughly $4,800–$9,600 per year on ..."
+  },
+  {
+   "url": "https://tech-insider.org/shopify-vs-woocommerce-2026/",
+   "title": "Shopify vs WooCommerce 2026: 38% vs 27% Market Share [Tested]",
+   "cited_text": "In 2026, the real divide comes down to total cost of ownership at scale: a store doing $500K in annual revenue pays roughly $4,800–$9,600 per year on ..."
+  },
+  {
+   "url": "https://wearepresta.com/shopify-vs-woocommerce-the-ultimate-2026-e-commerce-platform-comparison/",
+   "title": "Shopify vs WooCommerce (2026): Which Is Better for Your Store?",
+   "cited_text": "Total Cost of Ownership (TCO): In 2026, the free nature of WooCommerce is often more expensive than Shopify’s subscription due to hosting, security, a..."
+  },
+  {
+   "url": "https://wearepresta.com/shopify-vs-woocommerce-the-ultimate-2026-e-commerce-platform-comparison/",
+   "title": "Shopify vs WooCommerce (2026): Which Is Better for Your Store?",
+   "cited_text": "The primary financial advantage of Shopify is the reduction in “Emergency Spend.” Because Shopify handles the server uptime and core security, you don..."
+  },
+  {
+   "url": "https://tech-insider.org/shopify-vs-woocommerce-2026/",
+   "title": "Shopify vs WooCommerce 2026: 38% vs 27% Market Share [Tested]",
+   "cited_text": "But Shopify counters with a 1.8-second average page load out of the box, while only 51% of WooCommerce stores achieve sub-second speeds after optimiza..."
+  },
+  {
+   "url": "https://www.digitalapplied.com/blog/shopify-vs-woocommerce-2026-ecommerce-platform-comparison",
+   "title": "Shopify vs WooCommerce 2026: eCommerce Comparison",
+   "cited_text": "SEO parity in 2026: Both platforms achieve comparable SEO results when properly configured. Shopify eliminated the /collections/ URL duplication issue..."
+  },
+  {
+   "url": "https://witscode.com/blogs/shopify-vs-woocommerce-2026-honest-comparison",
+   "title": "Shopify vs WooCommerce 2026: An Honest Comparison",
+   "cited_text": "WooCommerce gives you more control. Shopify gives you more guardrails. Which one is the advantage depends on whether your requirements fit inside Shop..."
+  },
+  {
+   "url": "https://witscode.com/blogs/shopify-vs-woocommerce-2026-honest-comparison",
+   "title": "Shopify vs WooCommerce 2026: An Honest Comparison",
+   "cited_text": "Checkout customization in 2026 happens through Checkout UI extensions, Shopify Functions, and the checkout editor, which together cover most of what m..."
+  },
+  {
+   "url": "https://wearepresta.com/shopify-vs-woocommerce-the-ultimate-2026-e-commerce-platform-comparison/",
+   "title": "Shopify vs WooCommerce (2026): Which Is Better for Your Store?",
+   "cited_text": "Scalability for Agentic Commerce: Shopify’s infrastructure is natively optimized for AI-driven shopping agents and global API performance, whereas Woo..."
   },
   {
    "url": "https://sherocommerce.com/blogs/insights/shopify-pricing",
    "title": "Shopify Pricing (2026): Plans, Fees & Real Costs",
-   "cited_text": "Shopify Basic costs you 75 cents more per $100 sale than Shopify Plus. Small per order difference but large at volume. "
+   "cited_text": "Grow (formerly called &#x27;Shopify&#x27; plan in many guides): $105/month: Built for growing businesses and small ...\n\nAgentic: $0/month: The new 202..."
   },
   {
-   "url": "https://wearepresta.com/shopify-pricing-plans-2026/",
-   "title": "Shopify Pricing Plans 2026: Full Cost Breakdown – Presta",
-   "cited_text": "Checkout extensibility, Shopify Functions, and native B2B price lists are Plus-only. If your growth plan depends on custom checkout logic or wholesale..."
+   "url": "https://metorik.com/blog/shopify-vs-woocommerce-comparison-which-ecommerce-giant-reigns-supreme-in-2026",
+   "title": "Shopify vs WooCommerce: Which Platform in 2026?",
+   "cited_text": "Our verdict for 2026: If you're launching your first online store and want to focus on selling rather than technical management, Shopify is the safer,..."
   },
   {
-   "url": "https://wearepresta.com/shopify-pricing-plans-2026/",
-   "title": "Shopify Pricing Plans 2026: Full Cost Breakdown – Presta",
-   "cited_text": "If you want the short answer: most stores under roughly $10,000 in monthly revenue belong on Basic, growing stores with a small team belong on Grow, s..."
+   "url": "https://www.digitalapplied.com/blog/woocommerce-vs-shopify-2026-platform-comparison",
+   "title": "WooCommerce vs Shopify 2026: Platform Comparison",
+   "cited_text": "Pure commerce businesses benefit from Shopify's conversion-optimized defaults. "
+  },
+  {
+   "url": "https://www.digitalapplied.com/blog/woocommerce-vs-shopify-2026-platform-comparison",
+   "title": "WooCommerce vs Shopify 2026: Platform Comparison",
+   "cited_text": "If you already run WordPress and need deep content integration, WooCommerce is the natural fit. "
+  },
+  {
+   "url": "https://witscode.com/blogs/shopify-vs-woocommerce-2026-honest-comparison",
+   "title": "Shopify vs WooCommerce 2026: An Honest Comparison",
+   "cited_text": "WooCommerce wins in specific, identifiable situations: when content is your primary growth channel, when you need control over URLs, data models, or c..."
+  },
+  {
+   "url": "https://www.digitalapplied.com/blog/woocommerce-vs-shopify-2026-platform-comparison",
+   "title": "WooCommerce vs Shopify 2026: Platform Comparison",
+   "cited_text": "Neither platform is universally better. The right choice depends on your technical capacity, content strategy, budget model, and growth trajectory. \n\n"
+  },
+  {
+   "url": "https://scandiweb.com/blog/shopify-vs-woocommerce-ecommerce-platform-comparison/",
+   "title": "WooCommerce vs Shopify: Complete 2026 eCommerce Platform Comparison WooCommerce vs Shopify: 2026 Platform Comparison",
+   "cited_text": "Note: WooCommerce discontinued its own POS in February 2026. Merchants needing in-person selling must now use a third-party app such as Lightspeed POS..."
   }
  ],
  "cited_hosts": [
+  "scandiweb.com",
+  "tech-insider.org",
+  "digitalapplied.com",
+  "scandiweb.com",
+  "digitalapplied.com",
   "sherocommerce.com",
   "sherocommerce.com",
-  "dropshippingchampions.com",
   "sherocommerce.com",
+  "arslanemre.com",
   "wearepresta.com",
-  "demandsage.com",
-  "sherocommerce.com",
+  "digitalapplied.com",
+  "tech-insider.org",
+  "tech-insider.org",
   "wearepresta.com",
-  "wearepresta.com"
+  "wearepresta.com",
+  "tech-insider.org",
+  "digitalapplied.com",
+  "witscode.com",
+  "witscode.com",
+  "wearepresta.com",
+  "sherocommerce.com",
+  "metorik.com",
+  "digitalapplied.com",
+  "digitalapplied.com",
+  "witscode.com",
+  "digitalapplied.com",
+  "scandiweb.com"
  ],
- "answer": "Here's a breakdown of how Shopify and WooCommerce compare across the factors that matter most when choosing an ecommerce platform:\n\n## 1. Hosting & Setup\n\n**Shopify** is a fully hosted SaaS platform — everything (servers, security, backups, updates) is managed for you. You just sign up and start building.\n\n**WooCommerce** is a free WordPress plugin, meaning you need your own WordPress installation, hosting provider, SSL certificate, and you're responsible for updates, backups, and security yourself. This gives more control but requires more technical involvement.\n\n## 2. Pricing\n\nShopify's pricing has shifted in 2026. Basic is $39/month for solo entrepreneurs, Grow (formerly the \"Shopify\" plan) is $105/month for growing businesses, and Advanced is $399/month for scaling brands needing deeper reporting and automation. There's also a $5/month Starter plan for very light selling, and enterprise-level Shopify Plus starting around $2,300–$2,500/month for standard setups, with variable platform fees for higher-volume businesses. Annual billing cuts roughly 25 percent off Basic, Grow, and Advanced plans.\n\nWooCommerce itself is free, but real costs come from hosting (~$5–$30/month), a domain, a premium theme, and paid extensions (payment gateways, shipping, SEO tools, etc.) — which can add up to a similar or sometimes lower total cost than Shopify, depending on your needs.\n\n## 3. Transaction Fees\n\nShopify only waives transaction fees if you use Shopify Payments; otherwise it charges extra on top of your payment gateway's rate. The Basic plan has the highest percentage of third-party transaction fees at 2% if you don't use Shopify Payments, with online credit card rates at 2.9% + 30¢ USD. Notably, Shopify Basic costs 75 cents more per $100 sale than Shopify Plus — a small per-order difference but a large one at volume.\n\nWooCommerce doesn't charge its own transaction fees — you only pay whatever your chosen payment gateway (Stripe, PayPal, etc.) charges, which is often a competitive advantage for high-volume stores.\n\n## 4. Ease of Use\n\nShopify wins clearly here — intuitive drag-and-drop store builder, guided setup, and no coding needed for a functional store out of the box.\n\nWooCommerce has a steeper learning curve since it requires familiarity with WordPress, plugin management, and sometimes basic troubleshooting when plugins conflict.\n\n## 5. Customization & Flexibility\n\nWooCommerce is generally considered more flexible long-term because it's open-source — you can modify core code, choose any hosting environment, and tap into WordPress's massive plugin/theme ecosystem for virtually unlimited customization.\n\nShopify is more locked-down; deep customization (like custom checkout logic) is often gated behind higher tiers. Checkout extensibility, Shopify Functions, and native B2B price lists are Plus-only, so if your growth plan depends on custom checkout logic or wholesale, no amount of volume math keeps you on the Advanced plan.\n\n## 6. Apps & Extensions\n\nBoth have large ecosystems — Shopify's App Store and WooCommerce's WordPress plugin directory. Shopify's apps tend to be more polished and tightly integrated; WooCommerce's are more numerous and varied but quality/compatibility can be inconsistent.\n\n## 7. SEO & Content\n\nWooCommerce, riding on WordPress, is often favored for content-heavy sites and blogging-driven SEO strategies, since WordPress is the industry standard for content management.\n\nShopify's SEO has improved significantly and is solid out of the box, though it historically had some URL structure limitations compared to WordPress's flexibility.\n\n## 8. Scalability\n\nShopify scales smoothly since infrastructure is managed for you — from small stores to Shopify Plus for large enterprises. Stores where payment volume makes processing rates the biggest line item belong on Advanced, and Plus starts to pay for itself somewhere north of $1 million in annual sales.\n\nWooCommerce can scale too, but performance depends heavily on your hosting choice and how well the site is optimized — it requires more active management as traffic/sales grow.\n\n## 9. Support\n\nShopify offers 24/7 official support (chat, email, phone depending on plan).\n\nWooCommerce has no centralized official support — you rely on community forums, documentation, or your hosting/plugin providers.\n\n## Bottom Line\n\n- **Choose Shopify** if you want a fast, hassle-free setup, predictable costs, strong built-in support, and don't need deep customization.\n- **Choose WooCommerce** if you already use WordPress, want maximum control and customization, plan to blend heavy content/blogging with ecommerce, or want to avoid platform transaction fees.\n\nWould you like me to go deeper into any specific angle — like total cost of ownership, migration considerations, or which is better for a particular business type (dropshipping, subscriptions, digital products, etc.)?",
+ "answer": "## Shopify vs WooCommerce: 2026 Comparison\n\n### The Fundamental Difference\n\nShopify is a fully hosted SaaS platform where you pay a monthly subscription and Shopify handles hosting, security and infrastructure, while WooCommerce is a free open-source plugin for WordPress where you own the code, choose your own hosting, and manage everything yourself.\n\n### Market Share\n\nShopify commands 27% of the global e-commerce platform market while WooCommerce holds 38.76%, though WooCommerce leads in sheer number of stores, Shopify merchants generate significantly higher average revenue per store.\n\n### Ease of Use & Setup\n\nSetting up an online store with Shopify is generally quicker and more straightforward than using WooCommerce — Shopify offers an intuitive onboarding process and handles most technical aspects, while WooCommerce requires more technical knowledge and familiarity with WordPress. In practical terms, Shopify launches stores in hours with zero server management, while WooCommerce requires WordPress hosting setup, plugin configuration, and ongoing maintenance — adding 10-40 hours of initial setup time.\n\n### Pricing\n\n**Shopify (2026 tiers):**\n- Basic: $39/month — the entry-level plan for a full online store, best for solo entrepreneurs\n- Grow (formerly the \"Shopify\" plan): $105/month — built for growing businesses and small teams needing stronger reporting\n- Advanced: $399/month — designed for scaling brands needing deeper reporting, automation, and advanced capabilities\n- Shopify Plus: $2,500/month for a standard one-year contract (enterprise tier)\n- Annual billing helps too: annual billing cuts roughly 25 percent off Basic, Grow, and Advanced.\n\n**WooCommerce:** The software itself is free, but WooCommerce starts cheaper at $20-100/month for hosting + plugins, but scales in complexity as your store grows.\n\n**Total Cost of Ownership at scale** is where it gets interesting: a store doing $500K in annual revenue pays roughly $4,800–$9,600 per year on Shopify versus $2,400–$5,400 on WooCommerce — but this doesn't factor in developer time. Other analysts note the free nature of WooCommerce is often more expensive than Shopify's subscription due to hosting, security, and developer dependencies once you account for emergency fixes — Shopify handles server uptime and core security, so you don't face the $5,000 \"Hot Fix\" bill when a WordPress update breaks your checkout mid-sale.\n\n### Performance\n\nShopify counters with a 1.8-second average page load out of the box, while only 51% of WooCommerce stores achieve sub-second speeds after optimization.\n\n### SEO\n\nBy 2026, both platforms achieve comparable SEO results when properly configured — Shopify eliminated the /collections/ URL duplication issue, though WooCommerce still offers more granular control over URL structures and technical SEO.\n\n### Customization & Control\n\nWooCommerce gives you more control while Shopify gives you more guardrails — Shopify's model is themes plus apps plus a defined set of extension points. On the checkout side, checkout customization in 2026 happens through Checkout UI extensions, Shopify Functions, and the checkout editor.\n\n### AI & Emerging Features\n\nShopify's infrastructure is natively optimized for AI-driven shopping agents and global API performance, whereas WooCommerce requires significant custom engineering to match. Shopify even launched an \"Agentic\" $0/month plan in 2026 that sells your catalog through AI assistants like ChatGPT, Gemini, Copilot, Perplexity, and the Shop app, with no storefront and pay-per-completed-sale pricing.\n\n### The Bottom Line — Who Should Choose What\n\n**Choose Shopify if:**\n- You want to focus on selling, not technical management — if you're launching your first online store and want to focus on selling rather than technical management, Shopify is the safer, faster choice.\n- You run a pure commerce business that benefits from Shopify's conversion-optimized defaults.\n\n**Choose WooCommerce if:**\n- You already run WordPress and need deep content integration — WooCommerce is the natural fit.\n- Content is your primary growth channel, you need control over URLs, data models, or checkout that Shopify won't give you, or you already run your business on WordPress.\n\n### Quick Verdict\n\nNeither platform is universally better — the right choice depends on your technical capacity, content strategy, budget model, and growth trajectory. Note one operational change: WooCommerce discontinued its own POS in February 2026, so merchants needing in-person selling must now use a third-party app such as Lightspeed POS ($249/year).",
  "usage": {
-  "input": 12124,
-  "output": 2113,
-  "searches": 1,
-  "cost_usd": 0.0327
+  "input": 20851,
+  "output": 2394,
+  "searches": 2
  }
 }

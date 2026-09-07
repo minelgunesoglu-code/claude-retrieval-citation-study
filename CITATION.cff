@@ -10,18 +10,16 @@ authors:
     affiliation: Is My Brand in AI
     email: minel@ismybrandinai.com
 abstract: >-
-  Fifty B2B-SaaS buyer questions were put to the Claude API three times each,
-  150 requests in total, with the web search server tool called directly so that
-  the search result blocks return alongside the answer. Each request records two
-  lists separately: every domain the search returned, and every domain Claude
-  cited. Across the 127 runs in which a search fired, no cited domain fell
-  outside the retrieved set, while 68.3 per cent of retrieved domains were
-  cited. How-to queries triggered a search in 1 of 24 runs against 100 per cent
-  for recommendation, comparison and alternatives queries. Repeating a query
-  returned cited-domain sets overlapping at a mean Jaccard of 0.506, falling to
-  0.370 on comparison queries. The repository carries the per-request responses,
-  the runner, the protocol and a record of a defect found and corrected during
-  collection.
+  Fifty B2B SaaS buyer questions were each run three times through the Claude
+  API's web search tool, 150 runs in total, logging the domains the search
+  returned separately from the domains the answer cited. Where the query itself
+  named a brand, that brand's own site was among the retrieved domains in 36 of
+  108 run-brand pairs, 33.3 per cent. How-to questions triggered a search in 1
+  of 24 runs while every recommendation, comparison and alternatives run
+  searched. Two runs of the same query overlapped at a mean Jaccard of 0.555 on
+  the cited domain set, falling to 0.435 on comparison queries. Per-run data,
+  the runner and a record of two collection defects and their re-runs are
+  included.
 keywords:
   - AI search
   - retrieval

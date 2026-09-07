@@ -178,7 +178,6 @@
  "usage": {
   "input": 20086,
   "output": 1406,
-  "searches": 2,
-  "cost_usd": 0.0471
+  "searches": 2
  }
 }

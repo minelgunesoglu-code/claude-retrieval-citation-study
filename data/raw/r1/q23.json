@@ -4,17 +4,16 @@
  "intent": "recommendation",
  "query": "best applicant tracking system for small companies",
  "model": "claude-sonnet-5",
- "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "batch": "msgbatch_01DhR5fpn1DB9PtQNRtRRA7W",
  "searched": [
   "best applicant tracking system for small companies 2026",
-  "best ATS small business reviews",
-  "best applicant tracking system for small businesses 2026"
+  "best ATS small business affordable"
  ],
  "retrieved": [
   {
    "url": "https://www.sparkhire.com/guides/the-best-applicant-tracking-system-for-small-business/",
    "title": "The Best Applicant Tracking System for Small Business in 2026 | Spark Hire",
-   "page_age": "4 weeks ago"
+   "page_age": "1 month ago"
   },
   {
    "url": "https://www.mokahr.io/articles/en/the-best-applicant-tracking-system-for-small-business",
@@ -27,11 +26,6 @@
    "page_age": "1 week ago"
   },
   {
-   "url": "https://peoplemanagingpeople.com/tools/best-applicant-tracking-system-for-small-business/",
-   "title": "10 Best ATS For Small Businesses In 2026",
-   "page_age": "1 week ago"
-  },
-  {
    "url": "https://www.selectsoftwarereviews.com/buyer-guide/best-applicant-tracking-system-for-small-business",
    "title": "17 Best Applicant Tracking Systems for Small Businesses (2026)",
    "page_age": "July 2, 2026"
@@ -40,46 +34,97 @@
    "url": "https://jugglehire.com/blog/ats/best-applicant-tracking-systems-for-small-businesses",
    "title": "7 Best ATS for Small Businesses in 2026 — Affordable & Easy to Set Up - JuggleHire App",
    "page_age": "July 22, 2026"
+  },
+  {
+   "url": "https://www.leonar.app/blog/best-ats-recruitment/",
+   "title": "12 Best Applicant Tracking Systems (ATS) 2026 | Leonar",
+   "page_age": "1 week ago"
+  },
+  {
+   "url": "https://juicebox.ai/blog/applicant-tracking-system-for-small-business",
+   "title": "back to blog",
+   "page_age": null
+  },
+  {
+   "url": "https://www.uschamber.com/co/run/human-resources/best-small-business-applicant-tracking-systems",
+   "title": "4 Best Applicant Tracking Systems for Small Businesses | CO- by US Chamber of Commerce",
+   "page_age": "April 10, 2026"
+  },
+  {
+   "url": "https://www.dover.com/blog/best-ats-for-small-business",
+   "title": "11 Best ATS For Small Business (March 2026) | Dover",
+   "page_age": "March 30, 2026"
+  },
+  {
+   "url": "https://www.rippling.com/blog/applicant-tracking-system-for-small-business",
+   "title": "Top 10 Applicant Tracking System for Small Businesses",
+   "page_age": null
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=PmC_40rPGjE",
+   "title": "Best Easy-to-Use ATS for Small Businesses | Top 10 Affordable Applicant Tracking Systems - YouTube",
+   "page_age": "August 15, 2025"
+  },
+  {
+   "url": "https://www.sparkhire.com/guides/the-best-applicant-tracking-system-for-small-business/",
+   "title": "The Best Applicant Tracking System for Small Business in 2026 | Spark Hire",
+   "page_age": "1 month ago"
+  },
+  {
+   "url": "https://jugglehire.com/blog/ats/best-applicant-tracking-systems-for-small-businesses",
+   "title": "7 Best ATS for Small Businesses in 2026 — Affordable & Easy to Set Up - JuggleHire App",
+   "page_age": "July 22, 2026"
+  },
+  {
+   "url": "https://www.selectsoftwarereviews.com/buyer-guide/best-applicant-tracking-system-for-small-business",
+   "title": "17 Best Applicant Tracking Systems for Small Businesses (2026)",
+   "page_age": "July 2, 2026"
+  },
+  {
+   "url": "https://www.klearskill.com/blog/best-ats-for-small-business",
+   "title": "Best ATS for Small Business in 2026 (Reviewed) | Klearskill<!-- --> | Klearskill Blog",
+   "page_age": null
+  },
+  {
+   "url": "https://www.klearskill.com/resources/blog/best-ats-for-small-business",
+   "title": "12 Best ATS for Small Business 2026 (Under $100) | Klearskill",
+   "page_age": "March 17, 2026"
   }
  ],
  "retrieved_hosts": [
   "sparkhire.com",
   "mokahr.io",
   "peoplemanagingpeople.com",
-  "peoplemanagingpeople.com",
   "selectsoftwarereviews.com",
-  "jugglehire.com"
+  "jugglehire.com",
+  "leonar.app",
+  "juicebox.ai",
+  "uschamber.com",
+  "dover.com",
+  "rippling.com",
+  "youtube.com",
+  "sparkhire.com",
+  "jugglehire.com",
+  "selectsoftwarereviews.com",
+  "klearskill.com",
+  "klearskill.com"
  ],
+ "search_errors": [],
  "cited": [
   {
-   "url": "https://www.sparkhire.com/guides/the-best-applicant-tracking-system-for-small-business/",
-   "title": "The Best Applicant Tracking System for Small Business in 2026 | Spark Hire",
-   "cited_text": "Teamtailor is the strongest pick if employer branding and candidate experience are the priority, and Breezy HR is the lowest-cost entry point for a co..."
+   "url": "https://www.dover.com/blog/best-ats-for-small-business",
+   "title": "11 Best ATS For Small Business (March 2026) | Dover",
+   "cited_text": "Breezy HR is a visual applicant tracking system with drag-and-drop pipelines and a free Bootstrap tier designed for small businesses with minimal hiri..."
   },
   {
-   "url": "https://peoplemanagingpeople.com/tools/best-applicant-tracking-system-for-small-business/",
-   "title": "10 Best ATS For Small Businesses In 2026",
-   "cited_text": "Workable is a recruitment software platform designed to improve the hiring process for businesses of all sizes. With its comprehensive suite of tools,..."
+   "url": "https://www.dover.com/blog/best-ats-for-small-business",
+   "title": "11 Best ATS For Small Business (March 2026) | Dover",
+   "cited_text": "The platform offers one-click job posting to 50+ free and premium job boards, drag-and-drop kanban-style candidate pipeline with customizable stages, ..."
   },
   {
-   "url": "https://peoplemanagingpeople.com/tools/best-applicant-tracking-system-for-small-business/",
-   "title": "10 Best ATS For Small Businesses In 2026",
-   "cited_text": "Workable allows users to post job listings to hundreds of job boards and social media platforms with just a few clicks, which is useful for small busi..."
-  },
-  {
-   "url": "https://jugglehire.com/blog/ats/best-applicant-tracking-systems-for-small-businesses",
-   "title": "7 Best ATS for Small Businesses in 2026 — Affordable & Easy to Set Up - JuggleHire App",
-   "cited_text": "... Zoho Recruit offers a comprehensive range of features to streamline your recruitment process, from sourcing and screening candidates to scheduling..."
-  },
-  {
-   "url": "https://peoplemanagingpeople.com/tools/best-applicant-tracking-systems/",
-   "title": "10 Best Applicant Tracking Systems (ATS) of 2026 - People Managing People",
-   "cited_text": "BambooHR is an HR platform with a built-in applicant tracking system for small and midsize businesses that want to simplify hiring, manage candidates ..."
-  },
-  {
-   "url": "https://peoplemanagingpeople.com/tools/best-applicant-tracking-systems/",
-   "title": "10 Best Applicant Tracking Systems (ATS) of 2026 - People Managing People",
-   "cited_text": "BambooHR is one of the best on my shortlist because it handles the offer stage of hiring well. I like that you can generate offer letters automaticall..."
+   "url": "https://www.uschamber.com/co/run/human-resources/best-small-business-applicant-tracking-systems",
+   "title": "4 Best Applicant Tracking Systems for Small Businesses | CO- by US Chamber of Commerce",
+   "cited_text": "However, the free ATS software only supports one active position at a time. "
   },
   {
    "url": "https://www.sparkhire.com/guides/the-best-applicant-tracking-system-for-small-business/",
@@ -89,36 +134,80 @@
   {
    "url": "https://www.sparkhire.com/guides/the-best-applicant-tracking-system-for-small-business/",
    "title": "The Best Applicant Tracking System for Small Business in 2026 | Spark Hire",
-   "cited_text": "Teamtailor is the strongest pick if employer branding and candidate experience are the priority, and Breezy HR is the lowest-cost entry point for a co..."
+   "cited_text": "It manages job postings, candidate pipelines, hiring manager collaboration, structured evaluations, and offer letters in a single system, and it’s rat..."
   },
   {
-   "url": "https://www.selectsoftwarereviews.com/buyer-guide/best-applicant-tracking-system-for-small-business",
-   "title": "17 Best Applicant Tracking Systems for Small Businesses (2026)",
-   "cited_text": "Homebase — Best for small businesses hiring hourly workers across the U.S. Keka — Flexible ATS with automation and optional HR/payroll integration · M..."
+   "url": "https://www.sparkhire.com/guides/the-best-applicant-tracking-system-for-small-business/",
+   "title": "The Best Applicant Tracking System for Small Business in 2026 | Spark Hire",
+   "cited_text": "Spark Hire’s workflow builder is drag-and-drop and fully customizable per job, s"
+  },
+  {
+   "url": "https://www.sparkhire.com/guides/the-best-applicant-tracking-system-for-small-business/",
+   "title": "The Best Applicant Tracking System for Small Business in 2026 | Spark Hire",
+   "cited_text": "Pinpoint ... JazzHR is an affordable, entry-level ATS built for small businesses making their first structured hiring purchase, with self-serve setup ..."
+  },
+  {
+   "url": "https://www.uschamber.com/co/run/human-resources/best-small-business-applicant-tracking-systems",
+   "title": "4 Best Applicant Tracking Systems for Small Businesses | CO- by US Chamber of Commerce",
+   "cited_text": "Workable is an all-in-one platform to attract, hire, onboard, and manage employees. Pricing starts at $360 monthly or $299 monthly with annual billing..."
+  },
+  {
+   "url": "https://www.leonar.app/blog/best-ats-recruitment/",
+   "title": "12 Best Applicant Tracking Systems (ATS) 2026 | Leonar",
+   "cited_text": "BambooHR is primarily an HRIS (Human Resource Information System) with a built-in ATS module. If you need a single platform for both HR management and..."
+  },
+  {
+   "url": "https://www.leonar.app/blog/best-ats-recruitment/",
+   "title": "12 Best Applicant Tracking Systems (ATS) 2026 | Leonar",
+   "cited_text": "... Pricing: Per the BambooHR pricing page (checked August 31, 2026), the Core plan starts at $10 per employee per month and the Pro plan at $17 (the ..."
   },
   {
    "url": "https://jugglehire.com/blog/ats/best-applicant-tracking-systems-for-small-businesses",
    "title": "7 Best ATS for Small Businesses in 2026 — Affordable & Easy to Set Up - JuggleHire App",
-   "cited_text": "ATS automates manual tasks like resume screening, candidate communication, interview scheduling, and workflow management. This frees up 5-10 hours per..."
+   "cited_text": "Its user-friendly interface and affordable pricing make it a great option for small businesses just getting started with ATS technology—especially if ..."
+  },
+  {
+   "url": "https://www.leonar.app/blog/best-ats-recruitment/",
+   "title": "12 Best Applicant Tracking Systems (ATS) 2026 | Leonar",
+   "cited_text": "Manatal is an AI-native ATS that delivers surprisingly powerful features at a fraction of the price of competitors.\n\n"
+  },
+  {
+   "url": "https://www.rippling.com/blog/applicant-tracking-system-for-small-business",
+   "title": "Top 10 Applicant Tracking System for Small Businesses",
+   "cited_text": "Most ATS systems are affordable these days. While a basic paid plan typically starts from $100 per month, pricing depends on how many jobs you&#x27;re..."
+  },
+  {
+   "url": "https://www.klearskill.com/blog/best-ats-for-small-business",
+   "title": "Best ATS for Small Business in 2026 (Reviewed) | Klearskill<!-- --> | Klearskill Blog",
+   "cited_text": "The good news is that many top-rated systems are surprisingly affordable, with some plans starting as low as $49 per month. "
+  },
+  {
+   "url": "https://www.selectsoftwarereviews.com/buyer-guide/best-applicant-tracking-system-for-small-business",
+   "title": "17 Best Applicant Tracking Systems for Small Businesses (2026)",
+   "cited_text": "Based on our research and experience, the best ATS platforms for small businesses tend to excel in resume parsing, job posting, pipeline management/us..."
   }
  ],
  "cited_hosts": [
+  "dover.com",
+  "dover.com",
+  "uschamber.com",
   "sparkhire.com",
-  "peoplemanagingpeople.com",
-  "peoplemanagingpeople.com",
+  "sparkhire.com",
+  "sparkhire.com",
+  "sparkhire.com",
+  "uschamber.com",
+  "leonar.app",
+  "leonar.app",
   "jugglehire.com",
-  "peoplemanagingpeople.com",
-  "peoplemanagingpeople.com",
-  "sparkhire.com",
-  "sparkhire.com",
-  "selectsoftwarereviews.com",
-  "jugglehire.com"
+  "leonar.app",
+  "rippling.com",
+  "klearskill.com",
+  "selectsoftwarereviews.com"
  ],
- "answer": "Based on current reviews and comparisons, there's no single universal \"best\" ATS for small companies — the right choice depends on your team size, budget, and priorities. Here's a rundown of the top contenders in 2026:\n\n## Top Picks by Use Case\n\n**Breezy HR** – Frequently cited as the lowest-cost entry point for a company running its first structured hiring process. It's a favorite across multiple guides for very small teams just starting out.\n\n**Workable** – A recruitment software platform designed to improve the hiring process for businesses of all sizes, with a comprehensive suite of tools that simplifies job posting, candidate sourcing, and applicant tracking. Its standout feature is that it allows users to post job listings to hundreds of job boards and social media platforms with just a few clicks, which is useful for small businesses with limited time for manual effort.\n\n**Zoho Recruit** – Shows up on nearly every shortlist as a well-rounded, affordable option. Zoho Recruit offers a comprehensive range of features to streamline your recruitment process, from sourcing and screening candidates to scheduling interviews and managing offers.\n\n**BambooHR** – Best if you want ATS + broader HR tools combined. It's an HR platform with a built-in applicant tracking system for small and midsize businesses that want to simplify hiring, manage candidates in one place, and improve collaboration between recruiters and hiring managers, and is a strong fit for teams that need a people-first HR platform with hiring tools built in from the start. It particularly shines at the offer stage — it handles the offer stage of hiring well, letting you generate offer letters automatically using pre-built templates, then send them for e-signature without leaving the platform.\n\n**Spark Hire** – Positioned by some reviewers as the best overall pick, though it's really built for companies that expect to scale — it's built for HR and talent acquisition teams at organizations with 50 to 500 employees, the range most small businesses grow into within their first few years of structured hiring.\n\n**Teamtailor** – The pick if branding matters most to you: Teamtailor is the strongest pick if employer branding and candidate experience are the priority.\n\n**Homebase** – Best if you're hiring hourly/shift workers, per SelectSoftwareReviews: Homebase — Best for small businesses hiring hourly workers across the U.S.\n\n## How to Choose\nA good ATS should save you real time. As one guide notes, ATS automates manual tasks like resume screening, candidate communication, interview scheduling, and workflow management, which frees up 5-10 hours per week for more strategic hiring activities.\n\n### Quick recommendation:\n- **Just hiring your first few employees, tight budget** → Breezy HR or Zoho Recruit\n- **Want ATS bundled with full HR software** → BambooHR\n- **Hiring hourly/shift staff** → Homebase\n- **Care a lot about candidate experience/branding** → Teamtailor\n- **Need heavy job-board distribution** → Workable\n\nIf you let me know your team size, budget, and industry (e.g., hourly retail staff vs. office hires), I can narrow this down further.",
+ "answer": "## Best ATS for Small Companies (2026)\n\nThere's no single \"best\" — the right pick depends on your budget, team size, and priorities. Here's how the top options break down based on multiple 2026 buyer's guides:\n\n### Top Overall Picks\n\n**Breezy HR** — Consistently the go-to budget entry point. It's a visual applicant tracking system with drag-and-drop pipelines and a free Bootstrap tier designed for small businesses with minimal hiring volume. Features include one-click job posting to 50+ free and premium job boards, drag-and-drop kanban-style candidate pipeline with customizable stages, automated interview scheduling and candidate messaging templates, and a branded career site builder. Note: the free ATS software only supports one active position at a time.\n\n**Spark Hire** — Positioned as best overall for scaling teams. It's built for HR and talent acquisition teams at organizations with 50 to 500 employees, the range most small businesses grow into within their first few years of structured hiring. It's rated 4.7/5 on G2 from over 700 reviews and its workflow builder is drag-and-drop and fully customizable per job.\n\n**JazzHR** — Great for a first ATS purchase. JazzHR is an affordable, entry-level ATS built for small businesses making their first structured hiring purchase, with self-serve setup and flat-rate pricing.\n\n**Workable** — Best if you want stronger support and AI features, though pricier. Workable is an all-in-one platform to attract, hire, onboard, and manage employees, with pricing starting at $360 monthly or $299 monthly with annual billing, and it stands out for offering customer support response times within 25 seconds by phone or chat.\n\n**BambooHR** — Best if you want HR + ATS combined. BambooHR is primarily an HRIS with a built-in ATS module, and is hard to beat for small and mid-sized businesses if you need a single platform for both HR management and recruitment. Pricing: the Core plan starts at $10 per employee per month and the Pro plan at $17, though companies with 25 or fewer employees pay a flat monthly minimum starting at $250/month.\n\n**Zoho Recruit** — Good if already using Zoho products. Its user-friendly interface and affordable pricing make it a great option for small businesses just getting started with ATS technology—especially if you're already using other Zoho products.\n\n**Manatal** — Best budget AI option. Manatal is an AI-native ATS that delivers surprisingly powerful features at a fraction of the price of competitors.\n\n### Pricing Reality Check\nMost ATS systems are affordable these days — a basic paid plan typically starts from $100 per month, with pricing depending on how many jobs you're posting and how many people need to use it. Some budget tools start even lower: many top-rated systems are surprisingly affordable, with some plans starting as low as $49 per month.\n\n### How to Choose\nThe best ATS platforms for small businesses tend to excel in resume parsing, job posting, pipeline management/user experience, and integration capacity — this is especially critical since a small business can't afford a bad hire but also can't spend countless hours going through hundreds of resumes.\n\n**My recommendation:** If you're hiring your first employee(s) with a tight budget, start with **Breezy HR's free tier** or **JazzHR**. If you're scaling past 20-50 employees and want more structure, **Spark Hire** or **Workable** are stronger long-term bets. If you already use Zoho or want HR bundled in, **Zoho Recruit** or **BambooHR** make sense.",
  "usage": {
-  "input": 14466,
-  "output": 1478,
-  "searches": 1,
-  "cost_usd": 0.0319
+  "input": 18410,
+  "output": 1645,
+  "searches": 2
  }
 }

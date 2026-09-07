@@ -4,11 +4,10 @@
  "intent": "recommendation",
  "query": "best payroll software for small business",
  "model": "claude-sonnet-5",
- "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "batch": "msgbatch_01DRJdf4SeXLe1fYv5pH1hrk",
  "searched": [
   "best payroll software for small business 2026",
-  "top small business payroll software comparison",
-  "best payroll software for small business 2026"
+  "top small business payroll software comparison"
  ],
  "retrieved": [
   {
@@ -24,7 +23,7 @@
   {
    "url": "https://myhrprofessionals.com/best-payroll-service-624323/",
    "title": "Best Payroll Service: Complete Guide for Small Businesses 2026",
-   "page_age": "6 days ago"
+   "page_age": "1 week ago"
   },
   {
    "url": "https://edgewatercpa.com/blog/top-5-payroll-software-options-for-small-businesses-2026/",
@@ -39,7 +38,7 @@
   {
    "url": "https://www.forbes.com/advisor/business/software/best-payroll-services/",
    "title": "Best Payroll Software And Services for Small Business (2026) – Forbes Advisor",
-   "page_age": "4 days ago"
+   "page_age": "5 days ago"
   },
   {
    "url": "https://www.techradar.com/uk/in/best/best-payroll-software",
@@ -49,6 +48,41 @@
   {
    "url": "https://www.adp.com/resources/articles-and-insights/articles/t/the-best-payroll-software-providers-for-small-businesses.aspx",
    "title": "the best payroll software providers for small businesses",
+   "page_age": null
+  },
+  {
+   "url": "https://www.joinhomebase.com/blog/payroll-software-for-small-business",
+   "title": "Payroll Software for Small Business: The 2026 Guide",
+   "page_age": "August 4, 2026"
+  },
+  {
+   "url": "https://www.paylocity.com/why-paylocity/compare/lists/best-payroll-software/",
+   "title": "Top 10 Best Payroll Software for Small Businesses [2026] | Paylocity",
+   "page_age": "June 3, 2026"
+  },
+  {
+   "url": "https://onpay.com/insights/best-small-business-payroll-software-picks/",
+   "title": "Best payroll software: 9 top picks for small businesses (2026) | OnPay",
+   "page_age": "January 1, 2026"
+  },
+  {
+   "url": "https://www.patriotsoftware.com/payroll/best-payroll-software-for-small-businesses/",
+   "title": "Best Payroll Software for Small Businesses in 2026 | Overview",
+   "page_age": "July 24, 2026"
+  },
+  {
+   "url": "https://technologyadvice.com/payroll-software/",
+   "title": "Best Payroll Software for Small Business",
+   "page_age": "July 29, 2026"
+  },
+  {
+   "url": "https://www.equalpaytoday.org/best-payroll-software-small-businesses/",
+   "title": "Best Payroll Software for Small Businesses (2026) | Equal Pay Today",
+   "page_age": null
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20240226027804/en",
+   "title": "www.businesswire.com",
    "page_age": null
   }
  ],
@@ -60,28 +94,46 @@
   "equalpaytoday.org",
   "forbes.com",
   "techradar.com",
-  "adp.com"
+  "adp.com",
+  "joinhomebase.com",
+  "paylocity.com",
+  "onpay.com",
+  "patriotsoftware.com",
+  "technologyadvice.com",
+  "equalpaytoday.org",
+  "businesswire.com"
  ],
+ "search_errors": [],
  "cited": [
+  {
+   "url": "https://myhrprofessionals.com/best-payroll-service-624323/",
+   "title": "Best Payroll Service: Complete Guide for Small Businesses 2026",
+   "cited_text": "A leading payroll service provider in this space is Gusto, which has garnered strong ratings from independent reviews. According to Business.org, Gust..."
+  },
   {
    "url": "https://gusto.com/product/solutions/size/small-business",
    "title": "Payroll Software for Small Business | Gusto",
    "cited_text": "&quot;Gusto is the best payroll software solution for many small and midsize businesses thanks to its thorough automation, comprehensive payroll tools..."
   },
   {
-   "url": "https://myhrprofessionals.com/best-payroll-service-624323/",
-   "title": "Best Payroll Service: Complete Guide for Small Businesses 2026",
-   "cited_text": "Gusto’s platform automates complex tasks like deduction management for health, dental, vision, and supplemental benefits, pulling employee selections ..."
+   "url": "https://onpay.com/insights/best-small-business-payroll-software-picks/",
+   "title": "Best payroll software: 9 top picks for small businesses (2026) | OnPay",
+   "cited_text": "... Gusto is cloud-based payroll for small- to medium-sized businesses. It offers unlimited pay runs (included with most plans) and next-day direct de..."
+  },
+  {
+   "url": "https://www.joinhomebase.com/blog/payroll-software-for-small-business",
+   "title": "Payroll Software for Small Business: The 2026 Guide",
+   "cited_text": "Capterra: 4.6/5 (4,217 reviews) | G2: 4.6/5 (12,068 reviews) Pricing: $49/month + $6/person (Simple plan) Gusto is the payroll software for small busi..."
+  },
+  {
+   "url": "https://technologyadvice.com/payroll-software/",
+   "title": "Best Payroll Software for Small Business",
+   "cited_text": "... \n\nMicro (0-49), Small (50-249), Medium (250-999), Large (1,000-4,999), Enterprise (5,000+) Micro, Small, Medium Sized Companies · Core Features Lo..."
   },
   {
    "url": "https://onpay.com/insights/best-small-business-payroll-software-picks/",
    "title": "Best payroll software: 9 top picks for small businesses (2026) | OnPay",
-   "cited_text": "OnPay is a cloud-based payroll software that’s designed for small businesses with budgets in mind and is the top choice based on expert reviews and pu..."
-  },
-  {
-   "url": "https://www.equalpaytoday.org/best-payroll-software-small-businesses/",
-   "title": "Best Payroll Software for Small Businesses (2026) | Equal Pay Today",
-   "cited_text": "...\n\nADP RUN takes our top spot for small businesses that want a payroll platform built to scale. It's designed to accommodate growth, offering not ju..."
+   "cited_text": "Pricing starts at $49 per month plus $6 per worker.\n\n"
   },
   {
    "url": "https://www.equalpaytoday.org/best-payroll-software-small-businesses/",
@@ -89,9 +141,14 @@
    "cited_text": "If price is the thing standing between you and getting off spreadsheets, Patriot Software is the most affordable serious option on this list. \n\nFull S..."
   },
   {
-   "url": "https://www.forbes.com/advisor/business/software/best-payroll-services/",
-   "title": "Best Payroll Software And Services for Small Business (2026) – Forbes Advisor",
-   "cited_text": "Patriot Software is generally well-regarded for its user-friendly, affordable payroll services, making it a popular choice for small businesses. Many ..."
+   "url": "https://www.equalpaytoday.org/best-payroll-software-small-businesses/",
+   "title": "Best Payroll Software for Small Businesses (2026) | Equal Pay Today",
+   "cited_text": "...\n\nADP RUN takes our top spot for small businesses that want a payroll platform built to scale. It's designed to accommodate growth, offering not ju..."
+  },
+  {
+   "url": "https://www.joinhomebase.com/blog/payroll-software-for-small-business",
+   "title": "Payroll Software for Small Business: The 2026 Guide",
+   "cited_text": "It's scheduling, time tracking, hiring, team communication, and payroll in one app — built specifically for hourly teams. The key difference from ever..."
   },
   {
    "url": "https://www.equalpaytoday.org/best-payroll-software-small-businesses/",
@@ -100,19 +157,21 @@
   }
  ],
  "cited_hosts": [
-  "gusto.com",
   "myhrprofessionals.com",
+  "gusto.com",
+  "onpay.com",
+  "joinhomebase.com",
+  "technologyadvice.com",
   "onpay.com",
   "equalpaytoday.org",
   "equalpaytoday.org",
-  "forbes.com",
+  "joinhomebase.com",
   "equalpaytoday.org"
  ],
- "answer": "## Best Payroll Software for Small Business (2026)\n\nBased on current expert reviews, there's no single universal \"best\" — it depends on your business size, budget, and needs. Here are the top contenders:\n\n### 🏆 **Gusto** — Best All-in-One Payroll & HR Platform\nWidely considered a top pick, \"Gusto is the best payroll software solution for many small and midsize businesses thanks to its thorough automation, comprehensive payroll tools and optional employee benefits with built-in administration.\" It's earned strong accolades, including a **#1 Best payroll software** ranking from TrustRadius in 2025 and a 4.6 rating on G2.\n\nIt's especially good for benefits management — Gusto's platform automates complex tasks like deduction management for health, dental, vision, and supplemental benefits, pulling employee selections directly into the payroll system, and during open enrollment, it seamlessly syncs benefit changes, eliminating manual data entry errors.\n\n### 💰 **OnPay** — Best Value/Budget Option\nOnPay is a cloud-based payroll software designed for small businesses with budgets in mind, with pricing starting at $49 per month plus $6 per worker. It's praised in expert reviews as a top-rated provider with decades of payroll experience.\n\n### 🚀 **ADP RUN** — Best for Scaling/Growing Businesses\nADP RUN is designed to accommodate growth, offering not just payroll but also HR support, benefits administration, and compliance assistance, with a flexible platform that lets you add services as needs evolve, backed by ADP's long-standing industry reputation and mobile access.\n\n### 💵 **Patriot Software** — Best Affordable Full-Service Option\nIf price is the main concern, Patriot Software is the most affordable serious option, with Full Service Payroll starting at $37/month plus $5 per worker, including federal, state, and most local tax filing and deposits, W-2s at year end, and free direct deposit. It's also praised for ease of use — Patriot Software is generally well-regarded for its user-friendly, affordable payroll services, with users praising the simplicity of onboarding, ease of navigation, and effective customer support.\n\n### 🤝 **Paychex Flex** — Best for Personalized Support\nPaychex Flex stands out for personalized customer service, assigning a dedicated payroll specialist, while the platform itself offers payroll processing, benefits administration, compliance management, and mobile access.\n\n### 🆓 **Homebase** — Best Free Option\nGood for very small teams needing basic payroll plus scheduling/team management at no cost.\n\n---\n\n**Quick recommendation:**\n- **Just starting out / very simple needs** → Homebase or Patriot\n- **Want the best all-around features + HR tools** → Gusto\n- **Tightest budget with solid features** → OnPay\n- **Planning to scale fast** → ADP RUN\n- **Want hands-on human support** → Paychex Flex\n\nWould you like a deeper comparison based on your specific business size, employee count, or budget?",
+ "answer": "## Best Payroll Software for Small Business (2026)\n\nBased on current reviews and comparisons, here are the top options depending on your priorities:\n\n### 🏆 Top Overall Picks\n\n**Gusto** consistently ranks as the top pick for most small businesses. A leading payroll service provider in this space is Gusto, which has garnered strong ratings from independent reviews, and according to Business.org, Gusto is recognized as the best overall payroll company for small business owners, offering a user-friendly experience that unifies payroll processing with automated tax administration. One review notes \"Gusto is the best payroll software solution for many small and midsize businesses thanks to its thorough automation, comprehensive payroll tools and optional employee benefits with built-in administration.\"\n\nGusto's standout features: Gusto is cloud-based payroll for small- to medium-sized businesses, offering unlimited pay runs (included with most plans) and next-day direct deposit. It automates federal, state, and local payroll tax filings and payments, including forms W-2, 1099, 941, and 940, and also manages child support garnishments. Pricing runs $49/month + $6/person for the Simple plan.\n\n**OnPay** is praised for ease of use and support: OnPay has an intuitive interface and uncomplicated payroll workflows that can accommodate multiple payroll schedules, worker types, and pay methods, making it the easiest payroll software to learn and use thanks to its clean layout, guided payroll process, and straightforward employee updates. It also includes useful HR tools in its base plan instead of spreading them across tiers, giving you basic onboarding, document management, and employee records without extra cost. Pricing starts at $49 per month plus $6 per worker.\n\n### 💰 Best Budget Option\n\n**Patriot Software** is the go-to for cost-conscious businesses: If price is the thing standing between you and getting off spreadsheets, Patriot Software is the most affordable serious option — Full Service Payroll starts at $37/month plus $5 per worker, including federal, state, and most local tax filing, W-2s, and free direct deposit. If you'd rather handle your own tax filings, Basic Payroll drops to $17/month plus $4 per worker.\n\n### 📈 Best for Scaling/Growth\n\n**ADP RUN** is favored by businesses planning to grow: ADP RUN takes the top spot for small businesses that want a payroll platform built to scale — designed to accommodate growth with payroll, HR support, benefits administration, and compliance assistance. The platform is flexible, allowing you to add services as your needs evolve, and ADP has a long-standing reputation providing a sense of security, plus mobile access to manage payroll on the go.\n\n### ⏰ Best for Hourly/Shift-Based Teams\n\n**Homebase** stands out if time tracking is a pain point: Homebase isn't a payroll-only tool — it's scheduling, time tracking, hiring, team communication, and payroll in one app built specifically for hourly teams. The key difference is that hours flow from the clock directly into payroll without re-entry, which for restaurants, retailers, and service businesses is where most payroll errors either get caught or created.\n\n### 🤝 Best for Dedicated Support\n\n**Paychex Flex** offers a more personal touch: Paychex Flex stands out for its personalized customer service, assigning a dedicated payroll specialist who gets to know your business inside and out. The platform is comprehensive, offering payroll processing, benefits administration, and compliance management, and it's user-friendly with mobile access.\n\n### Quick Recommendation Summary\n- **Just want simple, reliable payroll + benefits?** → Gusto\n- **Want the easiest setup with great support?** → OnPay\n- **Tightest budget?** → Patriot Software\n- **Planning to scale fast?** → ADP RUN\n- **Hourly/shift workforce?** → Homebase\n- **Already using QuickBooks?** → QuickBooks Payroll (built-in integration)\n\n**Bottom line:** For most small businesses, **Gusto or OnPay** are the safest starting points — both are affordable, easy to use, and handle tax filing automatically. If budget is your #1 constraint, **Patriot Software** is hard to beat.",
  "usage": {
-  "input": 15056,
-  "output": 1465,
-  "searches": 1,
-  "cost_usd": 0.0324
+  "input": 18811,
+  "output": 1819,
+  "searches": 2
  }
 }

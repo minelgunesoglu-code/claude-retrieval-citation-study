@@ -4,21 +4,21 @@
  "intent": "comparison",
  "query": "Zendesk vs Freshdesk",
  "model": "claude-sonnet-5",
- "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "batch": "msgbatch_01DVQwRjR1x9U5Dv1mgauUWL",
  "searched": [
-  "Zendesk vs Freshdesk 2026 comparison pricing features",
-  "Zendesk vs Freshdesk pros cons"
+  "Zendesk vs Freshdesk comparison 2026",
+  "Zendesk vs Freshdesk pricing features"
  ],
  "retrieved": [
   {
-   "url": "https://www.getmacha.com/blog/freshdesk-vs-zendesk-comparison",
-   "title": "Freshdesk vs Zendesk (2026): The Honest Breakdown of Pricing, AI & Admin",
-   "page_age": "July 14, 2026"
+   "url": "https://www.lorikeetcx.ai/articles/zendesk-vs-freshdesk",
+   "title": "Zendesk vs Freshdesk 2026: Pricing, AI, and Resolution Compared | Lorikeet",
+   "page_age": "June 18, 2026"
   },
   {
-   "url": "https://www.freshworks.com/freshdesk/compare-helpdesks/zendesk-vs-freshdesk/",
-   "title": "Freshdesk vs. Zendesk: 2026 Comparison Guide | Freshworks",
-   "page_age": null
+   "url": "https://www.goworkwize.com/blog/freshdesk-vs-zendesk",
+   "title": "Freshdesk vs Zendesk: Complete 2026 Comparison Guide",
+   "page_age": "July 24, 2026"
   },
   {
    "url": "https://www.kustomer.com/resources/blog/freshdesk-vs-zendesk/",
@@ -26,9 +26,34 @@
    "page_age": "January 29, 2026"
   },
   {
-   "url": "https://www.zendesk.com/service/comparison/zendesk-vs-freshdesk/",
-   "title": "Zendesk vs. Freshdesk",
-   "page_age": "May 19, 2023"
+   "url": "https://www.freshworks.com/freshdesk/compare-helpdesks/zendesk-vs-freshdesk/",
+   "title": "Freshdesk vs. Zendesk: 2026 Comparison Guide | Freshworks",
+   "page_age": null
+  },
+  {
+   "url": "https://hiverhq.com/blog/freshdesk-vs-zendesk",
+   "title": "Freshdesk vs Zendesk : The 2026 Comparison Guide",
+   "page_age": "1 month ago"
+  },
+  {
+   "url": "https://www.getmacha.com/blog/zendesk-vs-freshdesk",
+   "title": "Zendesk vs. Freshdesk (2026): Pricing, Features & AI Compared",
+   "page_age": "June 23, 2026"
+  },
+  {
+   "url": "https://www.getmacha.com/blog/freshdesk-vs-zendesk-comparison",
+   "title": "Freshdesk vs Zendesk (2026): The Honest Breakdown of Pricing, AI & Admin",
+   "page_age": "July 14, 2026"
+  },
+  {
+   "url": "https://gurusup.com/blog/freshdesk-vs-zendesk",
+   "title": "Freshdesk vs Zendesk: Honest Comparison for 2026",
+   "page_age": "April 27, 2026"
+  },
+  {
+   "url": "https://www.lorikeetcx.ai/articles/zendesk-vs-freshdesk",
+   "title": "Zendesk vs Freshdesk 2026: Pricing, AI, and Resolution Compared | Lorikeet",
+   "page_age": "June 18, 2026"
   },
   {
    "url": "https://www.helpdesk.com/blog/freshdesk-vs-zendesk/",
@@ -36,124 +61,177 @@
    "page_age": null
   },
   {
-   "url": "https://hiverhq.com/blog/freshdesk-vs-zendesk",
-   "title": "Freshdesk vs Zendesk : The 2026 Comparison Guide",
-   "page_age": "4 weeks ago"
+   "url": "https://www.desk365.io/blog/freshdesk-vs-zendesk/",
+   "title": "Freshdesk vs Zendesk: A Comparison Guide for 2026",
+   "page_age": "June 15, 2026"
   },
   {
-   "url": "https://cloudfresh.com/en/blog/freshdesk-vs-zendesk/",
-   "title": "Freshdesk vs Zendesk: Features, Pricing, Pros and Cons - Cloudfresh",
-   "page_age": "May 1, 2026"
+   "url": "https://www.bolddesk.com/blogs/freshdesk-vs-zendesk",
+   "title": "Freshdesk vs Zendesk 2026: Pricing, Features & Which to Pick",
+   "page_age": "3 weeks ago"
   },
   {
-   "url": "https://www.g2.com/compare/freshdesk-vs-atlassian-confluence",
-   "title": "Compare Freshdesk and Zendesk for Customer Service",
-   "page_age": null
+   "url": "https://www.getmacha.com/blog/zendesk-vs-freshdesk",
+   "title": "Zendesk vs. Freshdesk (2026): Pricing, Features & AI Compared",
+   "page_age": "June 23, 2026"
   }
  ],
  "retrieved_hosts": [
-  "getmacha.com",
-  "freshworks.com",
+  "lorikeetcx.ai",
+  "goworkwize.com",
   "kustomer.com",
-  "zendesk.com",
-  "helpdesk.com",
+  "freshworks.com",
   "hiverhq.com",
-  "cloudfresh.com",
-  "g2.com"
+  "getmacha.com",
+  "getmacha.com",
+  "gurusup.com",
+  "lorikeetcx.ai",
+  "helpdesk.com",
+  "desk365.io",
+  "bolddesk.com",
+  "getmacha.com"
  ],
+ "search_errors": [],
  "cited": [
   {
-   "url": "https://www.kustomer.com/resources/blog/freshdesk-vs-zendesk/",
-   "title": "Freshdesk vs. Zendesk: 2026 Comparison & Better Options | Kustomer",
-   "cited_text": "Zendesk is known in the industry as a heavyweight customer service solution, recognized for its extensive feature set and its capacity to adapt to com..."
+   "url": "https://gurusup.com/blog/freshdesk-vs-zendesk",
+   "title": "Freshdesk vs Zendesk: Honest Comparison for 2026",
+   "cited_text": "Freshdesk (by Freshworks) launched in 2010 as a budget-friendly Zendesk alternative. Zendesk, founded in 2007, positioned itself as the enterprise sta..."
   },
   {
-   "url": "https://www.kustomer.com/resources/blog/freshdesk-vs-zendesk/",
-   "title": "Freshdesk vs. Zendesk: 2026 Comparison & Better Options | Kustomer",
-   "cited_text": "Freshdesk leans towards a more integrated, all-in-one platform feel, aiming to provide a comprehensive suite of tools within a more unified structure ..."
-  },
-  {
-   "url": "https://www.kustomer.com/resources/blog/freshdesk-vs-zendesk/",
-   "title": "Freshdesk vs. Zendesk: 2026 Comparison & Better Options | Kustomer",
-   "cited_text": "Complexity vs. ease of use: Zendesk is often seen as the more powerful and deeply customizable option, which inherently comes with a steeper learning ..."
+   "url": "https://gurusup.com/blog/freshdesk-vs-zendesk",
+   "title": "Freshdesk vs Zendesk: Honest Comparison for 2026",
+   "cited_text": "The core difference: Zendesk is built for scale and complexity, while Freshdesk prioritizes simplicity and affordability. "
   },
   {
    "url": "https://hiverhq.com/blog/freshdesk-vs-zendesk",
    "title": "Freshdesk vs Zendesk : The 2026 Comparison Guide",
-   "cited_text": "Setup and Onboarding: Freshdesk gets teams running in a week or two, while Zendesk often takes a month or more to configure and train around. "
+   "cited_text": "Here’s a quick snapshot of how their pricing compares in 2026: Note: Zendesk Support Team at $19/agent/month is a basic ticketing system that lacks om..."
+  },
+  {
+   "url": "https://www.desk365.io/blog/freshdesk-vs-zendesk/",
+   "title": "Freshdesk vs Zendesk: A Comparison Guide for 2026",
+   "cited_text": "Free for up to 10 agents: A basic set of features with email and social media support, basic ticketing, self-service options, and 24/7 support is perf..."
+  },
+  {
+   "url": "https://www.lorikeetcx.ai/articles/zendesk-vs-freshdesk",
+   "title": "Zendesk vs Freshdesk 2026: Pricing, AI, and Resolution Compared | Lorikeet",
+   "cited_text": "A 20-agent team pays roughly $3,600/year on Freshdesk Growth versus $13,200/year on Zendesk Suite Team - a $9,600 annual difference before AI add-ons...."
+  },
+  {
+   "url": "https://www.bolddesk.com/blogs/freshdesk-vs-zendesk",
+   "title": "Freshdesk vs Zendesk 2026: Pricing, Features & Which to Pick",
+   "cited_text": "Freshdesk’s Freddy AI Copilot is $29 per agent/month, Zendesk’s Copilot is $50. "
+  },
+  {
+   "url": "https://gurusup.com/blog/freshdesk-vs-zendesk",
+   "title": "Freshdesk vs Zendesk: Honest Comparison for 2026",
+   "cited_text": "Zendesk Advanced AI ($50/agent/month extra) offers intent detection, AI-generated replies, and intelligent triage. "
+  },
+  {
+   "url": "https://www.bolddesk.com/blogs/freshdesk-vs-zendesk",
+   "title": "Freshdesk vs Zendesk 2026: Pricing, Features & Which to Pick",
+   "cited_text": "Freshdesk’s Freddy AI Copilot is $29 per agent/month, Zendesk’s Copilot is $50. "
   },
   {
    "url": "https://www.helpdesk.com/blog/freshdesk-vs-zendesk/",
    "title": "Freshdesk vs. Zendesk (2026): Pricing, Features & Verdict",
-   "cited_text": "Freshdesk is the cheaper option, it onboards faster, and it comes with a free starter plan. Zendesk is the deeper, more customizable omnichannel suppo..."
+   "cited_text": "Best for budget & small businesses: Freshdesk (free plan plus lower cost) Best for enterprise omnichannel & customization: Zendesk ·\n\nIts AI assistant..."
+  },
+  {
+   "url": "https://www.lorikeetcx.ai/articles/zendesk-vs-freshdesk",
+   "title": "Zendesk vs Freshdesk 2026: Pricing, AI, and Resolution Compared | Lorikeet",
+   "cited_text": "Neither platform autonomously resolves tickets through backend systems - both primarily route issues to human agents, with AI that suggests responses ..."
+  },
+  {
+   "url": "https://www.lorikeetcx.ai/articles/zendesk-vs-freshdesk",
+   "title": "Zendesk vs Freshdesk 2026: Pricing, AI, and Resolution Compared | Lorikeet",
+   "cited_text": "Zendesk wins on enterprise features, marketplace breadth, and workflow customization depth. If your team runs complex multi-brand, multi-language supp..."
+  },
+  {
+   "url": "https://www.getmacha.com/blog/zendesk-vs-freshdesk",
+   "title": "Zendesk vs. Freshdesk (2026): Pricing, Features & AI Compared",
+   "cited_text": "Zendesk's side conversations let an agent loop in a teammate, a supplier, or another department on a side thread attached to the ticket without forwar..."
+  },
+  {
+   "url": "https://www.lorikeetcx.ai/articles/zendesk-vs-freshdesk",
+   "title": "Zendesk vs Freshdesk 2026: Pricing, AI, and Resolution Compared | Lorikeet",
+   "cited_text": "Freshdesk wins on price-to-value ratio, setup simplicity, and time to productivity for small and mid-sized teams. "
+  },
+  {
+   "url": "https://gurusup.com/blog/freshdesk-vs-zendesk",
+   "title": "Freshdesk vs Zendesk: Honest Comparison for 2026",
+   "cited_text": "Freshdesk counters with parent-child ticketing and simpler workflow automation. "
+  },
+  {
+   "url": "https://www.lorikeetcx.ai/articles/zendesk-vs-freshdesk",
+   "title": "Zendesk vs Freshdesk 2026: Pricing, AI, and Resolution Compared | Lorikeet",
+   "cited_text": "Zendesk's app marketplace has 1,500+ integrations versus Freshdesk's 1,000+ in its marketplace · For teams needing AI that acts on backend systems, ne..."
+  },
+  {
+   "url": "https://www.goworkwize.com/blog/freshdesk-vs-zendesk",
+   "title": "Freshdesk vs Zendesk: Complete 2026 Comparison Guide",
+   "cited_text": "Superior routing, native QA/WFM tools, and over 2,000 integrations make it the enterprise choice. "
+  },
+  {
+   "url": "https://www.lorikeetcx.ai/articles/zendesk-vs-freshdesk",
+   "title": "Zendesk vs Freshdesk 2026: Pricing, AI, and Resolution Compared | Lorikeet",
+   "cited_text": "Freshdesk's interface requires less training. Most agents are productive within a day versus 3-5 days on Zendesk. "
+  },
+  {
+   "url": "https://www.getmacha.com/blog/freshdesk-vs-zendesk-comparison",
+   "title": "Freshdesk vs Zendesk (2026): The Honest Breakdown of Pricing, AI & Admin",
+   "cited_text": "On G2, Freshdesk carries a 4.4/5 rating across roughly 3,738 reviews with \"Ease of Use\" its single most-cited strength, and it scores about 8.6 on eas..."
   },
   {
    "url": "https://www.helpdesk.com/blog/freshdesk-vs-zendesk/",
    "title": "Freshdesk vs. Zendesk (2026): Pricing, Features & Verdict",
-   "cited_text": "It costs more, and there is no free tier. "
+   "cited_text": "Quick verdict: Pick Freshdesk if you want value, transparent pricing, a free plan, and a fast setup. "
   },
   {
-   "url": "https://hiverhq.com/blog/freshdesk-vs-zendesk",
-   "title": "Freshdesk vs Zendesk : The 2026 Comparison Guide",
-   "cited_text": "Product Ecosystem: Freshdesk splits key features across multiple apps — Freshchat, Freshcaller, Freshconnect— while Zendesk includes most channels nat..."
+   "url": "https://www.helpdesk.com/blog/freshdesk-vs-zendesk/",
+   "title": "Freshdesk vs. Zendesk (2026): Pricing, Features & Verdict",
+   "cited_text": "Pick Zendesk if you need heavy omnichannel customization and enterprise-grade scaling, and you can absorb the higher price. \n\n"
   },
   {
-   "url": "https://hiverhq.com/blog/freshdesk-vs-zendesk",
-   "title": "Freshdesk vs Zendesk : The 2026 Comparison Guide",
-   "cited_text": "AI and Automation: Freshdesk’s Freddy AI focuses on agent productivity (reply suggestions, tone edits, auto-triage). \n\nZendesk’s AI goes deeper into a..."
+   "url": "https://www.getmacha.com/blog/zendesk-vs-freshdesk",
+   "title": "Zendesk vs. Freshdesk (2026): Pricing, Features & AI Compared",
+   "cited_text": "Zendesk — weaknesses: expensive and add-on-heavy (the $50/agent AI add-on plus per-resolution billing stack up); steeper learning curve and longer imp..."
   },
   {
-   "url": "https://hiverhq.com/blog/freshdesk-vs-zendesk",
-   "title": "Freshdesk vs Zendesk : The 2026 Comparison Guide",
-   "cited_text": "Analytics: Zendesk’s ‘’Explore’’ offers enterprise-grade reporting and customizable dashboards; Freshdesk’s reports are easier to use but less granula..."
-  },
-  {
-   "url": "https://hiverhq.com/blog/freshdesk-vs-zendesk",
-   "title": "Freshdesk vs Zendesk : The 2026 Comparison Guide",
-   "cited_text": "Reporting and analytics: Both come with pre-built dashboards and report templates for tracking key metrics such as ticket volume, response times, CSAT..."
-  },
-  {
-   "url": "https://www.kustomer.com/resources/blog/freshdesk-vs-zendesk/",
-   "title": "Freshdesk vs. Zendesk: 2026 Comparison & Better Options | Kustomer",
-   "cited_text": "Freshdesk typically prioritizes user-friendliness and a quicker, more intuitive onboarding experience, which might mean some trade-offs in the sheer d..."
-  },
-  {
-   "url": "https://www.getmacha.com/blog/freshdesk-vs-zendesk-comparison",
-   "title": "Freshdesk vs Zendesk (2026): The Honest Breakdown of Pricing, AI & Admin",
-   "cited_text": "Zendesk's ecosystem is the larger and more established: a bigger app marketplace, a deep partner network, extensive developer APIs, and a maturity tha..."
-  },
-  {
-   "url": "https://www.getmacha.com/blog/freshdesk-vs-zendesk-comparison",
-   "title": "Freshdesk vs Zendesk (2026): The Honest Breakdown of Pricing, AI & Admin",
-   "cited_text": "Freshdesk tends to win on price, speed to launch, and how quickly a non-specialist can administer it; Zendesk tends to win on depth, extensibility, na..."
-  },
-  {
-   "url": "https://www.getmacha.com/blog/freshdesk-vs-zendesk-comparison",
-   "title": "Freshdesk vs Zendesk (2026): The Honest Breakdown of Pricing, AI & Admin",
-   "cited_text": "So the honest framing is not \"one is better\" — it is that Freshdesk optimises for a small team self-serving quickly, and Zendesk optimises for a large..."
+   "url": "https://www.getmacha.com/blog/zendesk-vs-freshdesk",
+   "title": "Zendesk vs. Freshdesk (2026): Pricing, Features & AI Compared",
+   "cited_text": "Freshdesk — weaknesses: shallower automation and analytics at scale; per-session Freddy billing (no rollover) can be costly and hard to predict, and C..."
   }
  ],
  "cited_hosts": [
-  "kustomer.com",
-  "kustomer.com",
-  "kustomer.com",
+  "gurusup.com",
+  "gurusup.com",
   "hiverhq.com",
+  "desk365.io",
+  "lorikeetcx.ai",
+  "bolddesk.com",
+  "gurusup.com",
+  "bolddesk.com",
   "helpdesk.com",
-  "helpdesk.com",
-  "hiverhq.com",
-  "hiverhq.com",
-  "hiverhq.com",
-  "hiverhq.com",
-  "kustomer.com",
+  "lorikeetcx.ai",
+  "lorikeetcx.ai",
   "getmacha.com",
+  "lorikeetcx.ai",
+  "gurusup.com",
+  "lorikeetcx.ai",
+  "goworkwize.com",
+  "lorikeetcx.ai",
+  "getmacha.com",
+  "helpdesk.com",
+  "helpdesk.com",
   "getmacha.com",
   "getmacha.com"
  ],
- "answer": "# Zendesk vs Freshdesk: Quick Comparison\n\nBoth are mature, well-regarded help desk platforms — the \"right\" choice depends more on your team's size and trajectory than any single feature.\n\n## Overview\nZendesk is known in the industry as a heavyweight customer service solution, recognized for its extensive feature set and its capacity to adapt to complex, enterprise-level demands, engineered to centralize customer interactions from email, live chat, phone, or social media into a cohesive operational hub. Freshdesk leans towards a more integrated, all-in-one platform feel, aiming to provide a comprehensive suite of tools within a more unified structure from the get-go.\n\n## Ease of Use & Setup\nZendesk is often seen as the more powerful and deeply customizable option, which inherently comes with a steeper learning curve, while Freshdesk typically prioritizes user-friendliness and a quicker, more intuitive onboarding experience. In practical terms, Freshdesk gets teams running in a week or two, while Zendesk often takes a month or more to configure and train around.\n\n## Pricing\nFreshdesk is the cheaper option, it onboards faster, and it comes with a free starter plan, while Zendesk is the deeper, more customizable omnichannel support platform built for larger teams. Notably, Zendesk costs more, and there is no free tier.\n\n## Product Architecture\nOne key structural difference: Freshdesk splits key features across multiple apps — Freshchat, Freshcaller, Freshconnect — while Zendesk includes most channels natively in one unified suite.\n\n## AI & Automation\nFreshdesk's Freddy AI focuses on agent productivity (reply suggestions, tone edits, auto-triage), while Zendesk's AI goes deeper into automation, intent detection, and workforce optimization, which is great for scale but heavier to manage.\n\n## Analytics & Reporting\nZendesk's \"Explore\" offers enterprise-grade reporting and customizable dashboards; Freshdesk's reports are easier to use but less granular. That said, both come with pre-built dashboards and report templates for tracking key metrics such as ticket volume, response times, CSAT scores, and agent performance.\n\n## Customization Depth\nZendesk generally offers more profound customization possibilities, allowing businesses to build highly bespoke workflows and integrate deeply with other systems, while Freshdesk provides solid customization options for branding, workflows, and ticket fields, but might not offer the same level of granular, code-level control as Zendesk for very unique requirements.\n\n## Ecosystem\nZendesk's ecosystem is the larger and more established: a bigger app marketplace, a deep partner network, extensive developer APIs, and a maturity that enterprise buyers value, while Freshworks' ecosystem is smaller but growing, with its all-in-one Freshworks suite attractive if you want one vendor across functions.\n\n## Bottom Line\n\nFreshdesk tends to win on price, speed to launch, and how quickly a non-specialist can administer it; Zendesk tends to win on depth, extensibility, native voice, and the kind of enterprise scale that justifies hiring someone whose whole job is the help desk.\n\n**Choose Freshdesk if:** You're a small-to-mid team wanting fast setup, lower cost, and an easy admin experience without a dedicated specialist.\n\n**Choose Zendesk if:** You're scaling toward enterprise needs and want deep customization, native omnichannel (voice included), and robust analytics — and are willing to invest more time/budget upfront.\n\nAs one comparison summarized it: Freshdesk optimises for a small team self-serving quickly, and Zendesk optimises for a larger team willing to invest in configuration to get more headroom.",
+ "answer": "## Zendesk vs Freshdesk: Quick Comparison\n\n**Overall positioning:** Freshdesk (by Freshworks) launched in 2010 as a budget-friendly Zendesk alternative, while Zendesk, founded in 2007, positioned itself as the enterprise standard for customer service. The core difference: Zendesk is built for scale and complexity, while Freshdesk prioritizes simplicity and affordability.\n\n### 💰 Pricing\n- **Zendesk:** Support Team at $19/agent/month is a basic ticketing system that lacks omnichannel capabilities, making Suite Team ($55/agent/month) the more realistic entry point for most teams. Higher tiers go up to Suite Professional at $115/agent/month.\n- **Freshdesk:** Offers a free plan for up to 10 agents with basic email/social support, and a Growth plan at $15/agent/month with collision detection, marketplace access, and advanced analytics.\n- **Bottom line:** A 20-agent team pays roughly $3,600/year on Freshdesk Growth versus $13,200/year on Zendesk Suite Team — a $9,600 annual difference before AI add-ons.\n\n### 🤖 AI Add-Ons\n- **Zendesk:** Zendesk's Copilot costs $50/agent/month, offering intent detection, AI-generated replies, and intelligent triage — powerful but pricey.\n- **Freshdesk:** Freddy AI Copilot is $29 per agent/month, and per one source, Freddy AI drives chatbots, AI agents, and productivity tools, with features included in standard plans rather than sold as separate add-ons (though this varies by tier — Copilot itself is often gated to higher plans).\n- **Reality check:** Neither platform autonomously resolves tickets through backend systems — both primarily route issues to human agents, with AI that suggests responses rather than executes actions.\n\n### 🛠️ Features & Ecosystem\n- **Zendesk wins on:** enterprise features, marketplace breadth, and workflow customization depth — if your team runs complex multi-brand, multi-language support with intricate routing rules, Zendesk's maturity shows. It also offers side conversations that let an agent loop in a teammate, supplier, or department on a side thread attached to the ticket without forwarding chaos.\n- **Freshdesk wins on:** price-to-value ratio, setup simplicity, and time to productivity for small and mid-sized teams, plus parent-child ticketing and simpler workflow automation.\n- **Marketplace:** Zendesk has a larger app ecosystem — estimates range from 1,500+ integrations to over 2,000 integrations, versus Freshdesk's roughly 1,000+.\n\n### ⚡ Ease of Use\nFreshdesk's interface requires less training — most agents are productive within a day versus 3-5 days on Zendesk. On review sites, Freshdesk carries a 4.4/5 rating on G2 across roughly 3,738 reviews with \"Ease of Use\" its most-cited strength, scoring about 8.6 on ease of setup versus Zendesk's 8.0.\n\n### 🎯 Who Should Pick What\n- **Choose Freshdesk if:** you want value, transparent pricing, a free plan, and a fast setup.\n- **Choose Zendesk if:** you need heavy omnichannel customization and enterprise-grade scaling, and you can absorb the higher price.\n\n### ⚠️ Watch Out For\n- **Zendesk:** Expensive and add-on-heavy — the $50/agent AI add-on plus per-resolution billing stack up; steeper learning curve and longer implementation; pricing is opaque (Enterprise is sales-only).\n- **Freshdesk:** Shallower automation and analytics at scale; per-session Freddy billing (no rollover) can be costly and hard to predict, and Copilot is locked out of the Growth tier.\n\n**Verdict:** If you're a small-to-midsize team wanting fast setup and lower cost, Freshdesk is the safer bet. If you're scaling fast with complex multi-channel, multi-brand needs and can absorb higher costs, Zendesk's depth pays off.",
  "usage": {
-  "input": 12549,
-  "output": 1718,
-  "searches": 1,
-  "cost_usd": 0.0311
+  "input": 19182,
+  "output": 2076,
+  "searches": 2
  }
 }

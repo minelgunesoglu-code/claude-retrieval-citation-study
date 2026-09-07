@@ -4,36 +4,36 @@
  "intent": "recommendation",
  "query": "best accounting software for freelancers",
  "model": "claude-sonnet-5",
- "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "batch": "msgbatch_01DVQwRjR1x9U5Dv1mgauUWL",
  "searched": [
   "best accounting software for freelancers 2026",
-  "top accounting software freelancers comparison"
+  "top freelancer bookkeeping apps comparison"
  ],
  "retrieved": [
-  {
-   "url": "https://www.plutio.com/freelancer-magazine/best-accounting-software-for-freelancers",
-   "title": "8 Best Accounting Software for Freelancers (2026)",
-   "page_age": "February 23, 2026"
-  },
   {
    "url": "https://sourceforge.net/software/accounting/for-freelance/",
    "title": "Best Accounting Software for Freelancers of 2026 - Reviews & Comparison",
    "page_age": null
   },
   {
-   "url": "https://www.nerdwallet.com/business/software/best/freelancer-accounting-software",
-   "title": "Best Freelance and Self-Employed Accounting Software - NerdWallet",
-   "page_age": "April 14, 2026"
+   "url": "https://www.business.org/finance/accounting/best-accounting-software-for-freelancers/",
+   "title": "The 7 Best Accounting Software for Freelancers in 2026 | Business.org",
+   "page_age": "December 18, 2025"
   },
   {
-   "url": "https://1800accountant.com/blog/top-accounting-services-freelancers",
-   "title": "Top 7 Accounting Services for Freelancers in 2026",
-   "page_age": "May 5, 2026"
+   "url": "https://www.techjockey.com/us/blog/accounting-software-for-freelancers",
+   "title": "Top 6 Accounting Software for Freelancers in 2026 (Free & Paid Tools)",
+   "page_age": "May 15, 2026"
   },
   {
-   "url": "https://www.bench.co/blog/bookkeeping/7-bookkeeping-software-picks-for-freelancers-in-2026",
-   "title": "7 Bookkeeping Software Picks for Freelancers in 2026 | Bench Accounting",
-   "page_age": "May 25, 2026"
+   "url": "https://www.plutio.com/freelancer-magazine/best-accounting-software-for-freelancers",
+   "title": "8 Best Accounting Software for Freelancers (2026)",
+   "page_age": "February 23, 2026"
+  },
+  {
+   "url": "https://technologyadvice.com/blog/accounting/best-self-employed-accounting-software/",
+   "title": "5 Best Self-Employed Accounting Software for 2026 | TechnologyAdvice",
+   "page_age": "June 24, 2026"
   },
   {
    "url": "https://jupid.com/blog/best-accounting-software-freelancers-2026",
@@ -49,105 +49,135 @@
    "url": "https://www.booktechusa.com/post/best-accounting-software-for-freelancers",
    "title": "10 Best Accounting Software for Freelancers (2026) - Book Tech",
    "page_age": "April 16, 2026"
-  }
- ],
- "retrieved_hosts": [
-  "plutio.com",
-  "sourceforge.net",
-  "nerdwallet.com",
-  "1800accountant.com",
-  "bench.co",
-  "jupid.com",
-  "cashflowy.ai",
-  "booktechusa.com"
- ],
- "cited": [
-  {
-   "url": "https://www.plutio.com/freelancer-magazine/best-accounting-software-for-freelancers",
-   "title": "8 Best Accounting Software for Freelancers (2026)",
-   "cited_text": "QuickBooks Solopreneur ($20/month) manages Schedule C prep, quarterly estimates, and automatic bank categorization. "
   },
   {
-   "url": "https://www.nerdwallet.com/business/software/best/freelancer-accounting-software",
-   "title": "Best Freelance and Self-Employed Accounting Software - NerdWallet",
-   "cited_text": "FreshBooks is among our top freelance accounting software picks for several reasons. But it really stands out for its client communication tools. All ..."
+   "url": "https://fueler.io/blog/best-bookkeeping-and-tax-apps-for-freelancers",
+   "title": "5 Best Bookkeeping and Tax Apps for Freelancers",
+   "page_age": "June 16, 2026"
+  },
+  {
+   "url": "https://getholdings.com/resources/guides/best-bookkeeping-software-freelancers",
+   "title": "Best Bookkeeping Software for Freelancers (2026)",
+   "page_age": null
+  },
+  {
+   "url": "https://blog.kenworthybookkeeping.com/top-bookkeeping-apps-for-freelancers-7/",
+   "title": "Top 7 Bookkeeping Apps for Freelancers 2026",
+   "page_age": "April 2, 2026"
+  },
+  {
+   "url": "https://stephsbooks.com/blog/freelancer-bookkeeping-software",
+   "title": "Best Bookkeeping Software for Freelancers (2026) | Steph's Books",
+   "page_age": "April 10, 2026"
+  },
+  {
+   "url": "https://www.voiceaccountant.com/blog/best-bookkeeping-receipt-apps-freelancers-2026/",
+   "title": "7 Best Bookkeeping & Receipt Apps for Freelancers 2026",
+   "page_age": "June 23, 2026"
+  },
+  {
+   "url": "https://pro-ledger.com/best-bookkeeping-app-freelancers/",
+   "title": "7 Best Bookkeeping Apps for Freelancers | Bookkeeping Software",
+   "page_age": "July 1, 2026"
   },
   {
    "url": "https://cashflowy.ai/blog/freelance-accounting-software",
    "title": "Best Accounting Software for Freelancers in 2026: 7 Options Compared",
-   "cited_text": "FreshBooks suits time-based client work, QuickBooks Solopreneur includes mileage and Schedule C organization, while Wave and ZipBooks have useful free..."
+   "page_age": "1 month ago"
+  }
+ ],
+ "retrieved_hosts": [
+  "sourceforge.net",
+  "business.org",
+  "techjockey.com",
+  "plutio.com",
+  "technologyadvice.com",
+  "jupid.com",
+  "cashflowy.ai",
+  "booktechusa.com",
+  "fueler.io",
+  "getholdings.com",
+  "blog.kenworthybookkeeping.com",
+  "stephsbooks.com",
+  "voiceaccountant.com",
+  "pro-ledger.com",
+  "cashflowy.ai"
+ ],
+ "search_errors": [],
+ "cited": [
+  {
+   "url": "https://stephsbooks.com/blog/freelancer-bookkeeping-software",
+   "title": "Best Bookkeeping Software for Freelancers (2026) | Steph's Books",
+   "cited_text": "Wave is the only genuinely free bookkeeping software left standing in 2026. They make money on payment processing and payroll — the core accounting fe..."
   },
   {
-   "url": "https://www.plutio.com/freelancer-magazine/best-accounting-software-for-freelancers",
-   "title": "8 Best Accounting Software for Freelancers (2026)",
-   "cited_text": "Wave&#x27;s free plan includes unlimited invoicing and full double-entry bookkeeping. "
+   "url": "https://getholdings.com/resources/guides/best-bookkeeping-software-freelancers",
+   "title": "Best Bookkeeping Software for Freelancers (2026)",
+   "cited_text": "You get unlimited invoicing, expense tracking, bank connections, receipt scanning, and financial reporting at $0/month. "
+  },
+  {
+   "url": "https://www.techjockey.com/us/blog/accounting-software-for-freelancers",
+   "title": "Top 6 Accounting Software for Freelancers in 2026 (Free & Paid Tools)",
+   "cited_text": "QuickBooks for solopreneurs is the gold standard for self-employed accounting software. It’s built to take the stress out of tax season by automatical..."
   },
   {
    "url": "https://www.booktechusa.com/post/best-accounting-software-for-freelancers",
    "title": "10 Best Accounting Software for Freelancers (2026) - Book Tech",
-   "cited_text": "That low-cost entry point is its primary attraction. It gets freelancers out of spreadsheets and into a system with invoicing, expense tracking, and b..."
+   "cited_text": "In practice, the bigger advantage is familiarity. Many accountants, tax preparers, and outsourced bookkeeping firms already work inside QuickBooks, wh..."
   },
   {
-   "url": "https://www.booktechusa.com/post/best-accounting-software-for-freelancers",
-   "title": "10 Best Accounting Software for Freelancers (2026) - Book Tech",
-   "cited_text": "Wave makes the most sense if your business is still straightforward: ... TechnologyAdvice in its Wave vs. \n\nQuickBooks comparison describe Wave as a b..."
+   "url": "https://www.business.org/finance/accounting/best-accounting-software-for-freelancers/",
+   "title": "The 7 Best Accounting Software for Freelancers in 2026 | Business.org",
+   "cited_text": "The bottom line: Zoho Books is easily the best accounting software for freelancers, especially for freelancers and contractors with an annual revenue ..."
   },
   {
-   "url": "https://www.plutio.com/freelancer-magazine/best-accounting-software-for-freelancers",
-   "title": "8 Best Accounting Software for Freelancers (2026)",
-   "cited_text": "Xero ($29/month) includes bank reconciliation for freelancers who share data with an accountant, though the $29/month starting price and initial learn..."
-  },
-  {
-   "url": "https://www.plutio.com/freelancer-magazine/best-accounting-software-for-freelancers",
-   "title": "8 Best Accounting Software for Freelancers (2026)",
-   "cited_text": "Zoho Books is free under $50K annual revenue. "
+   "url": "https://www.voiceaccountant.com/blog/best-bookkeeping-receipt-apps-freelancers-2026/",
+   "title": "7 Best Bookkeeping & Receipt Apps for Freelancers 2026",
+   "cited_text": "FreshBooks started life as invoicing software and it shows, billing clients, tracking time, and chasing payments is where it shines. It&#x27;s friendl..."
   },
   {
    "url": "https://www.plutio.com/freelancer-magazine/best-accounting-software-for-freelancers",
    "title": "8 Best Accounting Software for Freelancers (2026)",
-   "cited_text": "Hurdlr&#x27;s free tier tracks expenses and mileage. "
+   "cited_text": "The trade-off: proposals require Plus, project management lacks depth compared to dedicated platforms, and the 5-client cap on Lite, which the FreshBo..."
   },
   {
-   "url": "https://jupid.com/blog/best-accounting-software-freelancers-2026",
-   "title": "Best Accounting Software for Freelancers and LLCs (2026) | Jupid",
-   "cited_text": "Five things: invoicing, automatic expense categorization, quarterly tax estimates, Schedule C mapping, and mileage capture. "
+   "url": "https://getholdings.com/resources/guides/best-bookkeeping-software-freelancers",
+   "title": "Best Bookkeeping Software for Freelancers (2026)",
+   "cited_text": "Xero is the bookkeeping tool accountants love, and for good reason — its bank reconciliation is the smoothest of any tool here, and the reporting is g..."
   },
   {
-   "url": "https://jupid.com/blog/best-accounting-software-freelancers-2026",
-   "title": "Best Accounting Software for Freelancers and LLCs (2026) | Jupid",
-   "cited_text": "Invoicing. You send a bill, the client pays, the payment records itself against the invoice. \n\nLook for automatic payment reminders and a way to accep..."
+   "url": "https://getholdings.com/resources/guides/best-bookkeeping-software-freelancers",
+   "title": "Best Bookkeeping Software for Freelancers (2026)",
+   "cited_text": "Where Xero really shines is its integration ecosystem — over 1,000 apps connect to it, and if you work with an accountant, they almost certainly know ..."
   },
   {
-   "url": "https://www.plutio.com/freelancer-magazine/best-accounting-software-for-freelancers",
-   "title": "8 Best Accounting Software for Freelancers (2026)",
-   "cited_text": "Standalone accounting software handles the ledger but doesn't know what project the expense belongs to, which proposal the invoice originated from, or..."
+   "url": "https://getholdings.com/resources/guides/best-bookkeeping-software-freelancers",
+   "title": "Best Bookkeeping Software for Freelancers (2026)",
+   "cited_text": "The biggest downside for US freelancers: Xero's tax features are weaker stateside compared to Australia/UK where it dominates. No Schedule C mapping, ..."
   },
   {
-   "url": "https://www.bench.co/blog/bookkeeping/7-bookkeeping-software-picks-for-freelancers-in-2026",
-   "title": "7 Bookkeeping Software Picks for Freelancers in 2026 | Bench Accounting",
-   "cited_text": "Our top pick. Bench is the only option on this list that combines bookkeeping software with a team of real human bookkeepers included in the price.\n\n"
+   "url": "https://blog.kenworthybookkeeping.com/top-bookkeeping-apps-for-freelancers-7/",
+   "title": "Top 7 Bookkeeping Apps for Freelancers 2026",
+   "cited_text": "Bench stands out by offering a managed bookkeeping experience where technology handles data entry and a human team reviews results.\n\n\n\n"
   }
  ],
  "cited_hosts": [
-  "plutio.com",
-  "nerdwallet.com",
-  "cashflowy.ai",
-  "plutio.com",
+  "stephsbooks.com",
+  "getholdings.com",
+  "techjockey.com",
   "booktechusa.com",
-  "booktechusa.com",
+  "business.org",
+  "voiceaccountant.com",
   "plutio.com",
-  "plutio.com",
-  "plutio.com",
-  "jupid.com",
-  "jupid.com",
-  "plutio.com",
-  "bench.co"
+  "getholdings.com",
+  "getholdings.com",
+  "getholdings.com",
+  "blog.kenworthybookkeeping.com"
  ],
- "answer": "Based on current reviews, here are the top accounting software options for freelancers, depending on your specific needs:\n\n## Best Overall Picks\n\n**QuickBooks Solopreneur** ($20/month) – QuickBooks Solopreneur manages Schedule C prep, quarterly estimates, and automatic bank categorization. It's ideal if you file your own taxes and want tax-focused automation.\n\n**FreshBooks** ($23/month) – Best for invoice-heavy, client-based work. FreshBooks stands out for its client communication tools, with all plans coming with a client portal that lets your customers comment on invoices and view due dates. FreshBooks suits time-based client work.\n\n**Wave** (Free) – Best for tight budgets. Wave's free plan includes unlimited invoicing and full double-entry bookkeeping. Its low-cost entry point is its primary attraction, getting freelancers out of spreadsheets and into a system with invoicing, expense tracking, and basic bookkeeping structure. Note that TechnologyAdvice describes Wave as a budget-friendly option for basic accounting, while also pointing out that it gives up depth, integrations, and support as business needs grow.\n\n**Xero** ($29/month) – Xero includes bank reconciliation for freelancers who share data with an accountant, though the $29/month starting price and initial learning curve add friction.\n\n## Other Notable Options\n\n- **Zoho Books** – Free under $50K annual revenue.\n- **Hurdlr** – Its free tier tracks expenses and mileage.\n- **Found** – Free banking app with automatic tax set-aside features, useful if you want banking + bookkeeping combined.\n\n## How to Choose\n\nAccording to one analysis, picking the right tool means focusing on five essentials: invoicing, automatic expense categorization, quarterly tax estimates, Schedule C mapping, and mileage capture. Invoicing means you send a bill, the client pays, and the payment records itself against the invoice—plus automatic payment reminders and a way to accept card or bank payments.\n\nA key consideration: standalone accounting software handles the ledger but doesn't know what project an expense belongs to, which proposal the invoice originated from, or how many hours went into the work—platforms that connect billing to project management, proposals, and contracts close that gap.\n\n**Quick recommendation summary:**\n- **Simple invoicing + tight budget** → Wave\n- **Client-heavy freelance work with time tracking** → FreshBooks\n- **DIY tax filing (Schedule C)** → QuickBooks Solopreneur\n- **Work closely with an accountant** → Xero or QuickBooks Online\n- **Want bookkeeping done for you, not DIY** → Bench or similar services with human bookkeepers which combine bookkeeping software with a team of real human bookkeepers included in the price.\n\nYour best choice really depends on whether you want a full DIY dashboard or prefer software that automates tax prep and expense categorization for you.",
+ "answer": "Based on current reviews and comparisons, here are the top accounting software options for freelancers, each suited to different needs:\n\n## Top Picks\n\n**Wave Accounting — Best Free Option**\nWave is the only genuinely free bookkeeping software left standing in 2026, making money on payment processing and payroll while core accounting features cost nothing. You get unlimited invoicing, expense tracking, bank connections, receipt scanning, and financial reporting at $0/month. It's ideal if you're just starting out or earning under $50K annually.\n\n**QuickBooks (Solopreneur/Online) — Best for Growth & Tax Prep**\nQuickBooks for solopreneurs is the gold standard for self-employed accounting software, built to take the stress out of tax season by automatically sorting business expenses from personal ones. It's also the most widely recognized by accountants, so many accountants, tax preparers, and outsourced bookkeeping firms already work inside QuickBooks, which lowers handoff friction once you stop doing everything yourself.\n\n**Zoho Books — Best Value/Feature-Rich Free Tier**\nZoho Books is considered the best accounting software for freelancers, especially for those with annual revenue beneath $50K USD, since its free plan has at least as many (if not more) features as basic paid plans from QuickBooks and FreshBooks.\n\n**FreshBooks — Best for Invoicing & Time-Based Billing**\nFreshBooks started life as invoicing software and it shows — billing clients, tracking time, and chasing payments is where it shines, and it's friendlier than QuickBooks for non-accountants. The trade-off: the 5-client cap on Lite forces early upgrades for freelancers with growing client lists.\n\n**Xero — Best for App Integrations & Working with an Accountant**\nXero is the bookkeeping tool accountants love, with the smoothest bank reconciliation of any tool and genuinely powerful reporting. Its integration ecosystem stands out — over 1,000 apps connect to it, and if you work with an accountant, they almost certainly know Xero. Note: the biggest downside for US freelancers is that Xero's tax features are weaker stateside compared to Australia/UK, with no Schedule C mapping or quarterly estimate tracking.\n\n## Quick Decision Guide\n\n| If you want... | Choose |\n|---|---|\n| $0 cost, simple invoicing | **Wave** |\n| Tax automation (Schedule C, quarterly estimates) | **QuickBooks Solopreneur** |\n| Best free features / scalability | **Zoho Books** |\n| Heavy client invoicing + time tracking | **FreshBooks** |\n| Deep integrations, work with an accountant | **Xero** |\n| Fully hands-off bookkeeping (human-managed) | **Bench** — offers a managed bookkeeping experience where technology handles data entry and a human team reviews results |\n\nThe right choice ultimately depends on your revenue level, whether you want DIY software or managed bookkeeping, and how complex your invoicing/tax needs are. If you tell me more about your situation (income level, number of clients, whether you want to file taxes yourself), I can narrow this down further.",
  "usage": {
-  "input": 12815,
-  "output": 1438,
-  "searches": 1,
-  "cost_usd": 0.03
+  "input": 19062,
+  "output": 1467,
+  "searches": 2
  }
 }

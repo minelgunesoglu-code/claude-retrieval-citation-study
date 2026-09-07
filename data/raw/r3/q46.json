@@ -225,7 +225,7 @@
  "usage": {
   "input": 22135,
   "output": 1841,
-  "searches": 2,
-  "cost_usd": 0.0513
- }
+  "searches": 2
+ },
+ "search_errors": []
 }

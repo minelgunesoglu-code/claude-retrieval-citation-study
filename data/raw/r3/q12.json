@@ -4,7 +4,7 @@
  "intent": "recommendation",
  "query": "best free project management tools",
  "model": "claude-sonnet-5",
- "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "batch": "msgbatch_01DRJdf4SeXLe1fYv5pH1hrk",
  "searched": [
   "best free project management tools 2026",
   "top free project management software comparison"
@@ -31,11 +31,6 @@
    "page_age": "May 7, 2026"
   },
   {
-   "url": "https://clickup.com/blog/free-project-management-software/",
-   "title": "Best Free Project Management Software in 2026",
-   "page_age": "July 20, 2026"
-  },
-  {
    "url": "https://zapier.com/blog/free-project-management-software/",
    "title": "The best free project management software in 2026 | Zapier",
    "page_age": "December 8, 2025"
@@ -43,7 +38,52 @@
   {
    "url": "https://www.larksuite.com/en_us/blog/project-management-tool",
    "title": "20 Best Project Management Tools in 2026: Free and Paid Picks",
-   "page_age": "1 week ago"
+   "page_age": "4 days ago"
+  },
+  {
+   "url": "https://toolradar.com/blog/best-free-project-management-tools",
+   "title": "10 Best Free Project Management Tools in 2026 | Toolradar Blog",
+   "page_age": "16 hours ago"
+  },
+  {
+   "url": "https://www.atlassian.com/agile/project-management/free-project-management-software",
+   "title": "7 Best Free Project Management Software [2026]",
+   "page_age": "February 26, 2026"
+  },
+  {
+   "url": "https://project-management.com/free-project-management-software-tools/",
+   "title": "Best Free Project Management Tools in 2026: My Top 10 Picks",
+   "page_age": "4 days ago"
+  },
+  {
+   "url": "https://project-management.com/top-10-project-management-software/",
+   "title": "Top 10 Project Management Software I Tested & Recommend for 2026",
+   "page_age": "4 days ago"
+  },
+  {
+   "url": "https://www.celoxis.com/article/free-project-management-software",
+   "title": "11+ Best Free Project Management Software 2026 - Celoxis®",
+   "page_age": null
+  },
+  {
+   "url": "https://clickup.com/blog/free-project-management-software/",
+   "title": "Best Free Project Management Software in 2026",
+   "page_age": "July 20, 2026"
+  },
+  {
+   "url": "https://www.cloudwards.net/best-free-project-management-software/",
+   "title": "12 Best Free Project Management Software Providers in 2026",
+   "page_age": "May 22, 2026"
+  },
+  {
+   "url": "https://www.emailvendorselection.com/best-project-management-software/",
+   "title": "17 Best Free Project Management Software for 2026",
+   "page_age": "1 month ago"
+  },
+  {
+   "url": "https://www.proprofsproject.com/blog/free-project-management-software/",
+   "title": "12 Free Project Management Software in 2026 (Reviewed & Ranked)",
+   "page_age": "July 17, 2026"
   }
  ],
  "retrieved_hosts": [
@@ -51,70 +91,64 @@
   "celoxis.com",
   "project-management.com",
   "airtable.com",
-  "clickup.com",
   "zapier.com",
-  "larksuite.com"
+  "larksuite.com",
+  "toolradar.com",
+  "atlassian.com",
+  "project-management.com",
+  "project-management.com",
+  "celoxis.com",
+  "clickup.com",
+  "cloudwards.net",
+  "emailvendorselection.com",
+  "proprofsproject.com"
  ],
+ "search_errors": [],
  "cited": [
   {
-   "url": "https://www.airtable.com/articles/free-project-management-software",
-   "title": "Best Free Project Management Software in 2026 | Airtable",
-   "cited_text": "Trello, by Atlassian, offers a simple Kanban board interface, with cards, lists, and drag-and-drop organization. This makes it easy for new users to g..."
+   "url": "https://clickup.com/blog/free-project-management-software/",
+   "title": "Best Free Project Management Software in 2026",
+   "cited_text": "Simplest free tier: Trello within 10 boards and 10 collaborators.\n\n"
   },
   {
-   "url": "https://www.airtable.com/articles/free-project-management-software",
-   "title": "Best Free Project Management Software in 2026 | Airtable",
-   "cited_text": "The free plan allows for 10 collaborators and up to 10 boards per workspace, with unlimited cards, Power-Ups, and storage (up to 10MB/file). "
+   "url": "https://www.cloudwards.net/best-free-project-management-software/",
+   "title": "12 Best Free Project Management Software Providers in 2026",
+   "cited_text": "Trello: One of the best project management tools for visual teams that love using kanban boards. Try Trello’s free option now. "
   },
   {
    "url": "https://clickup.com/blog/free-project-management-software/",
    "title": "Best Free Project Management Software in 2026",
-   "cited_text": "Why it’s #3: Clients can understand Trello quickly. They can see what is planned, in progress, waiting on feedback, and done without learning a comple..."
+   "cited_text": "Most flexible free workspace with unlimited users: ClickUp. \n\nTasks, Docs, chat, basic time tracking, forms, multiple views, and automation in one wor..."
   },
   {
-   "url": "https://clickup.com/blog/free-project-management-software/",
-   "title": "Best Free Project Management Software in 2026",
-   "cited_text": "Honest take: Trello does not have built-in time tracking, billing, or client portals.\n\n"
+   "url": "https://www.celoxis.com/article/free-project-management-software",
+   "title": "11+ Best Free Project Management Software 2026 - Celoxis®",
+   "cited_text": "Few free tools give you as much flexibility as ClickUp. Its “unlimited users and tasks” policy makes it especially appealing to growing teams. But wit..."
   },
   {
-   "url": "https://www.larksuite.com/en_us/blog/project-management-tool",
-   "title": "20 Best Project Management Tools in 2026: Free and Paid Picks",
-   "cited_text": "ClickUp provides a feature-rich free plan for unlimited users, including Kanban boards and collaborative docs.​ ·\n\nRobust mobile applications for iOS ..."
+   "url": "https://www.celoxis.com/article/free-project-management-software",
+   "title": "11+ Best Free Project Management Software 2026 - Celoxis®",
+   "cited_text": "For software development teams, Jira is one of the most popular project management tools in the world. Built by Atlassian, Jira was designed with Agil..."
   },
   {
-   "url": "https://clickup.com/blog/free-project-management-software/",
-   "title": "Best Free Project Management Software in 2026",
-   "cited_text": "Why it’s #1: Wrike’s January 2026 free plan update included Gantt charts and unlimited users. It is one of only two cloud PM tools that include Gantt-..."
-  },
-  {
-   "url": "https://clickup.com/blog/free-project-management-software/",
-   "title": "Best Free Project Management Software in 2026",
-   "cited_text": "Free plan limits: Unlimited users (after January 2026 update), 200 active tasks, 2 GB storage. "
-  },
-  {
-   "url": "https://clickup.com/blog/free-project-management-software/",
-   "title": "Best Free Project Management Software in 2026",
-   "cited_text": "Custom workflows, time tracking, and proofing require Business at $25 per user per month with a 5-user minimum. "
+   "url": "https://www.cloudwards.net/best-free-project-management-software/",
+   "title": "12 Best Free Project Management Software Providers in 2026",
+   "cited_text": "Asana: Great tool for structured workflows to collaborate, build and work with manageable tasks. "
   },
   {
    "url": "https://www.airtable.com/articles/free-project-management-software",
    "title": "Best Free Project Management Software in 2026 | Airtable",
-   "cited_text": "The platform works well for cross-functional teams coordinating work, hand-offs, and the dependencies that impact project milestones. Its free plan al..."
+   "cited_text": "Airtable offers a generous free plan that includes unlimited bases (or projects), 1,000 records per base, up to 5 editors, 1 GB of attachments per bas..."
   },
   {
-   "url": "https://www.larksuite.com/en_us/blog/project-management-tool",
-   "title": "20 Best Project Management Tools in 2026: Free and Paid Picks",
-   "cited_text": "For simplicity, Trello will be the best, while Asana and Jira are both great for agile project management. "
+   "url": "https://toolradar.com/blog/best-free-project-management-tools",
+   "title": "10 Best Free Project Management Tools in 2026 | Toolradar Blog",
+   "cited_text": "Best for: Solo users who want a flexible workspace combining notes, tasks, databases, and docs. If you're a freelancer or solopreneur, Notion Free can..."
   },
   {
-   "url": "https://clickup.com/blog/free-project-management-software/",
-   "title": "Best Free Project Management Software in 2026",
-   "cited_text": "Best for: Solo project managers or planners on a zero budget who can work in desktop software. Why it’s #2: GanttProject gives you real Gantt planning..."
-  },
-  {
-   "url": "https://clickup.com/blog/free-project-management-software/",
-   "title": "Best Free Project Management Software in 2026",
-   "cited_text": "Honest take: Desktop-only. No real-time collaboration, no mobile app, no modern workspace layer. Not suitable for distributed teams. "
+   "url": "https://toolradar.com/blog/best-free-project-management-tools",
+   "title": "10 Best Free Project Management Tools in 2026 | Toolradar Blog",
+   "cited_text": "Compared to dedicated PM tools: Notion can handle project management, but it requires setup. Unlike Asana or ClickUp, there are no built-in Sprint vie..."
   },
   {
    "url": "https://www.larksuite.com/en_us/blog/project-management-tool",
@@ -125,29 +159,37 @@
    "url": "https://zapier.com/blog/free-project-management-software/",
    "title": "The best free project management software in 2026 | Zapier",
    "cited_text": "If you're interested in free, self-hosted project management software, I'd recommend checking out Taiga, Lavagna, and Redmine. "
+  },
+  {
+   "url": "https://clickup.com/blog/free-project-management-software/",
+   "title": "Best Free Project Management Software in 2026",
+   "cited_text": "There is no single winner for every team. The best free project management software is the one whose limits do not block your actual workflow. "
+  },
+  {
+   "url": "https://project-management.com/free-project-management-software-tools/",
+   "title": "Best Free Project Management Tools in 2026: My Top 10 Picks",
+   "cited_text": "However, these plans usually restrict features, storage, automation usage, project views, or the number of users. Review the free-plan limits before c..."
   }
  ],
  "cited_hosts": [
+  "clickup.com",
+  "cloudwards.net",
+  "clickup.com",
+  "celoxis.com",
+  "celoxis.com",
+  "cloudwards.net",
   "airtable.com",
-  "airtable.com",
-  "clickup.com",
-  "clickup.com",
+  "toolradar.com",
+  "toolradar.com",
   "larksuite.com",
+  "zapier.com",
   "clickup.com",
-  "clickup.com",
-  "clickup.com",
-  "airtable.com",
-  "larksuite.com",
-  "clickup.com",
-  "clickup.com",
-  "larksuite.com",
-  "zapier.com"
+  "project-management.com"
  ],
- "answer": "## Best Free Project Management Tools (2026)\n\nBased on current comparisons, here are the top free project management tools, each with distinct strengths:\n\n### 1. **Trello**\nTrello, by Atlassian, offers a simple Kanban board interface, with cards, lists, and drag-and-drop organization, making it easy for new users to get started without any training. The free plan allows for 10 collaborators and up to 10 boards per workspace, with unlimited cards, Power-Ups, and storage (up to 10MB/file). It's ideal for simple task tracking and client-facing work — clients can understand Trello quickly since they can see what is planned, in progress, waiting on feedback, and done without learning a complex workspace. The main downside: Trello does not have built-in time tracking, billing, or client portals.\n\n### 2. **ClickUp**\nClickUp provides a feature-rich free plan for unlimited users, including Kanban boards and collaborative docs. It's frequently listed among the top all-around choices for small teams.\n\n### 3. **Wrike**\nWrike stands out for including advanced planning features at no cost. Wrike's January 2026 free plan update included Gantt charts and unlimited users, making it one of only two cloud PM tools that include Gantt-style planning for free. However, the free plan limits are 200 active tasks and 2 GB storage, and custom workflows, time tracking, and proofing require the Business tier at $25 per user per month with a 5-user minimum.\n\n### 4. **Asana**\nAsana works well for cross-functional teams coordinating work, hand-offs, and dependencies that impact project milestones. Its free plan allows for only 2 team members, offers unlimited tasks and projects, unlimited storage for up to 100MB per file, and access to list, board, and calendar views. Timeline and Gantt views require upgrading.\n\n### 5. **Jira**\nPopular for agile/software development teams — Asana and Jira are both great for agile project management.\n\n### 6. **GanttProject** (best for solo/desktop use)\nBest for solo project managers or planners on a zero budget who can work in desktop software — GanttProject gives you real Gantt planning without a subscription, making it the most full-featured free Gantt option for desktop work. The tradeoff: it's desktop-only, with no real-time collaboration, no mobile app, and no modern workspace layer — not suitable for distributed teams.\n\n### 7. **Lark**\nA strong option if you want generous limits: Lark offers a highly generous free tier that includes 100GB of storage and core tools for up to 20 users.\n\n### Self-Hosted/Open Source Alternatives\nIf you prefer full control over your data, free, self-hosted project management software options include Taiga, Lavagna, and Redmine.\n\n---\n\n### Quick Recommendation Guide\n- **Simplest to start with:** Trello\n- **Best all-around free feature set:** ClickUp\n- **Best free Gantt charts (cloud):** Wrike\n- **Best for solo Gantt planning (desktop):** GanttProject\n- **Most generous team size/storage:** Lark\n- **Best for agile/dev teams:** Jira\n\nKeep in mind that most \"free\" tiers cap users, storage, or key features (like Gantt charts and time tracking) — so the right choice really depends on your team size and specific workflow needs.",
+ "answer": "Based on current reviews and comparisons, here are the best free project management tools, each with different strengths:\n\n## Top Picks\n\n**Trello** – Best for simplicity and visual task tracking. Its free tier supports 10 boards and 10 collaborators, making it ideal for small teams that love Kanban-style boards. It's one of the best project management tools for visual teams that love using kanban boards, with a free option available now.\n\n**ClickUp** – Best all-in-one workspace with unlimited users. It's the most flexible free workspace with unlimited users, offering tasks, docs, chat, basic time tracking, forms, multiple views, and automation in one workspace — though the learning curve, 60 MB storage, and 60-use time tracking cap are trade-offs. Few free tools give you as much flexibility as ClickUp, and its \"unlimited users and tasks\" policy makes it especially appealing to growing teams, though it can feel like too much too soon without disciplined setup.\n\n**Jira** – Best for software/agile teams. For software development teams, Jira is one of the most popular project management tools in the world, designed with Agile practices in mind for running sprints, tracking issues, and managing backlogs — its free plan has limitations but is powerful enough for small dev teams and startups.\n\n**Asana** – Best for structured workflows. It's great for structured workflows to collaborate, build and work with manageable tasks.\n\n**Airtable** – Best for flexible, database-style project tracking. It offers a generous free plan that includes unlimited bases (projects), 1,000 records per base, up to 5 editors, 1 GB of attachments per base, 100 automation runs, and pre-built templates — with six different views (Kanban, Gantt, calendar, grid, timeline, and gallery).\n\n**Notion** – Best for solo users/freelancers wanting an all-in-one workspace. It's best for solo users who want a flexible workspace combining notes, tasks, databases, and docs — for freelancers or solopreneurs, Notion Free can genuinely replace a task manager, wiki, and note-taking app. However, compared to dedicated PM tools, Notion can handle project management but requires setup — unlike Asana or ClickUp, there are no built-in Sprint views, Gantt charts, or time tracking; you build these from database templates.\n\n**Wrike** – Best for complex scheduling needs. Wrike handles complex, multi-phase scheduling, strict task dependencies, resource allocation, and Gantt charts needed by back-office project managers, though it has a steeper learning curve.\n\n## Open-Source/Self-Hosted Options\nIf you prefer self-hosted tools, Taiga, Lavagna, and Redmine are solid free, self-hosted alternatives worth checking out.\n\n## Which Should You Choose?\nAs one review puts it: there is no single winner for every team — the best free project management software is the one whose limits do not block your actual workflow. Before committing, it's worth reviewing free-plan limits, since these plans usually restrict features, storage, automation usage, project views, or the number of users — check for enough user access, task management features, and whether important features like dependencies or reporting require a paid plan.\n\n**Quick recommendations by need:**\n- **Visual simplicity** → Trello\n- **All-in-one flexibility** → ClickUp\n- **Software/dev teams** → Jira\n- **Solo/freelancer** → Notion\n- **Database-driven tracking** → Airtable\n- **Complex scheduling** → Wrike",
  "usage": {
-  "input": 12674,
-  "output": 1562,
-  "searches": 1,
-  "cost_usd": 0.0305
+  "input": 20257,
+  "output": 1604,
+  "searches": 2
  }
 }

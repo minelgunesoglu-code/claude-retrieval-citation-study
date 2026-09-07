@@ -8,7 +8,7 @@
 | **Repository** | https://github.com/minelgunesoglu-code/claude-retrieval-citation-study |
 | **Collected** | 7 September 2026 |
 | **Runs** | 50 queries x 3 runs = 150 requests, `claude-sonnet-5`, 0 failed requests |
-| **Headline** | When a query names a brand, that brand's own site is in what the search returns only **28.7%** of the time. Twelve of twenty-five named brands were never retrieved in any run, and the list is led by the largest: Salesforce 0/9, HubSpot 0/6, Notion 0/6, Zoom 0/6. |
+| **Headline** | When a query names a brand, that brand's own site is in what the search returns only **33.3%** of the time. Twelve of twenty-five named brands were never retrieved in any run, and the list is led by the largest: Salesforce 0/9, HubSpot 0/6, Asana 0/6, Zoom 0/6. |
 | **Licence** | CC BY 4.0 (`LICENSE`); see `LICENCE-NOTES.md` for what it does and does not cover |
 
 Each request records two lists separately: every URL the search tool returned,
@@ -36,21 +36,25 @@ search returned?
 
 | Intent | run-brand pairs | brand's own site retrieved |
 |---|---|---|
-| comparison | 78 | 28 (36%) |
+| comparison | 78 | 33 (42.3%) |
 | alternatives | 30 | 3 (10%) |
-| **All** | **108** | **31 (28.7%)** |
+| **All** | **108** | **36 (33.3%)** |
 
 **Twelve of the twenty-five brands were never retrieved in any run**, and the
-list is led by the largest names: Salesforce 0/9, HubSpot 0/6, Notion 0/6,
-Asana 0/6, Zoom 0/6, Microsoft Teams 0/6, and Xero, Shopify, WooCommerce, PayPal,
-Google Sheets and DocuSign at 0/3 each.
+list is led by the largest names: Salesforce 0/9, Asana 0/6, HubSpot 0/6,
+Microsoft Teams 0/6, Zendesk 0/6, Zoom 0/6, and DocuSign, Google Sheets, PayPal,
+Shopify, WooCommerce and Xero at 0/3 each.
 
-**Five were retrieved in every run**, and they are mid-market: Dropbox Sign,
-Freshdesk, Gusto, Klaviyo, Monday.
+**Seven were retrieved in every run**, and they are mid-market: ClickUp, Dropbox
+Sign, Gusto, Klaviyo, Monday and Rippling at 3/3, QuickBooks at 6/6.
 
-Recomputing with every brand's full set of known domains rather than one gives
-the identical 28.7%, so the result is not an artefact of the domain mapping. The
-per-pair data is in `data/brand-retrieval.csv`.
+The matching rule moves this figure more than the sample does. The published
+33.3% counts a brand as retrieved when a retrieved host is one of its known
+domains or a subdomain of one, which is the rule stated in `notes/protocol.md`
+before the study ran, and it is the most generous of the four defensible rules.
+Dropping subdomains gives 27.8%. Restricting to one primary domain gives 30.6%
+with subdomains and 25.0% without. An 8.3 point band, and the direction holds at
+every point in it. The per-pair data is in `data/brand-retrieval.csv`.
 
 A plausible mechanism is that a vendor's own page does not answer a "X vs Y"
 question and comparison articles do. That was not tested here.
@@ -59,9 +63,9 @@ question and comparison articles do. That was not tested here.
 
 | | mean | median | range |
 |---|---|---|---|
-| Domains retrieved per run | 10.55 | 11 | 5-21 |
-| Domains cited per run | 6.88 | 7 | 4-12 |
-| Share of retrieved that got cited | 68.3% | 66.7% | 35%-100% |
+| Domains retrieved per run | 11.98 | 12 | 6-21 |
+| Domains cited per run | 7.31 | 7 | 4-12 |
+| Share of retrieved that got cited | 62.7% | 62.5% | 35%-100% |
 
 The unit is the **domain**, not the page. Retrieval-to-citation rates published
 elsewhere are often measured per page or per URL and are not comparable to this
@@ -69,7 +73,7 @@ figure without conversion.
 
 Note on how the tool works, which is not a finding: a web search citation is a
 pointer into the search results, so the cited set is a subset of the retrieved
-set by construction. All 2,090 citations in this dataset match a retrieved URL
+set by construction. All 2,138 citations in this dataset match a retrieved URL
 exactly. That is a property of the API's citation format, not a behaviour, and
 nothing in this study should be read as having discovered it.
 
@@ -85,26 +89,27 @@ nothing in this study should be read as having discovered it.
 Seven of the eight how-to queries did not search in any of their three runs. The
 exception, `how to pick an email marketing platform`, searched in run 2 only.
 
-### Repeat the query and half the cited list changes
+### Repeat the query and about a third of the cited list changes
 
 Jaccard similarity between the cited-domain sets of two runs of the same query,
 over the 42 queries with at least two searching runs:
 
 | Intent | n | mean Jaccard |
 |---|---|---|
-| recommendation | 19 | 0.571 |
-| alternatives | 10 | 0.561 |
-| comparison | 13 | 0.370 |
-| **All** | **42** | **0.506** (median 0.500) |
+| recommendation | 19 | 0.620 |
+| alternatives | 10 | 0.587 |
+| comparison | 13 | 0.435 |
+| **All** | **42** | **0.555** (median 0.531) |
 
-Least stable: `Slack vs Microsoft Teams` at 0.030, `Shopify vs WooCommerce` at
-0.151. Most stable: `best email marketing platform` and `best form builder for
-lead generation`, both 0.889.
+Least stable: `Airtable vs Google Sheets for teams` at 0.203, `HubSpot vs
+Salesforce` at 0.239, `Stripe vs PayPal for business` at 0.262. Most stable:
+`best social media management tools` at 0.917, `best password manager for teams`
+at 0.905, `best email marketing platform` at 0.889.
 
 ### A long tail
 
-441 unique domains were retrieved and 332 were cited at least once. Of those 332,
-**125 (38%)** appeared in exactly one run out of 150.
+458 unique domains were retrieved and 333 were cited at least once. Of those 333,
+**107 (32%)** appeared in exactly one run out of 150.
 
 ---
 
@@ -147,11 +152,11 @@ python3 code/run.py status
 python3 code/run.py fetch
 ```
 
-Batches carrying web search should be split into groups of about 50; see
+Batches carrying web search should be split into small groups; 14 worked, 20 worked, 120 and 140 did not. See
 `notes/defect-record.md` for why.
 
 Your figures will not match these exactly. The same query run twice already
-overlaps at 0.506, so a later run against a moved index will differ more. What
+overlaps at 0.555, so a later run against a moved index will differ more. What
 should reproduce is the shape: the closed retrieval gate, the intent split on
 searching, and comparison queries being the least stable.
 
@@ -174,7 +179,7 @@ An earlier version of this analysis led with the observation that no cited domai
 ever fell outside the retrieved set, across 127 searching runs. An adversarial
 review before publication established that this is a property of the API rather
 than a behaviour: a web search citation carries an `encrypted_index` back into
-the search results, so citing an unretrieved URL is not possible. All 2,090
+the search results, so citing an unretrieved URL is not possible. All 2,138
 citations match a retrieved URL exactly, which is what that structure implies.
 
 The claim was removed. It is recorded here rather than deleted quietly, for the

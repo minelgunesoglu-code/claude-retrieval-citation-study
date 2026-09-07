@@ -4,168 +4,240 @@
  "intent": "comparison",
  "query": "Slack vs Microsoft Teams",
  "model": "claude-sonnet-5",
- "batch": "msgbatch_017cNA8667Ym9geCc8WQZAuP",
+ "batch": "msgbatch_01DRJdf4SeXLe1fYv5pH1hrk",
  "searched": [
-  "Slack vs Microsoft Teams 2026 comparison features pricing",
-  "Slack vs Teams market share users 2025"
+  "Slack vs Microsoft Teams comparison 2026",
+  "Slack vs Microsoft Teams features pricing differences"
  ],
  "retrieved": [
   {
-   "url": "https://sqmagazine.co.uk/slack-vs-microsoft-teams-statistics/",
-   "title": "Slack vs. Microsoft Teams Statistics 2026: Who Leads Team Chat Growth?",
-   "page_age": "November 7, 2025"
+   "url": "https://www.siit.io/tools/comparison/slack-vs-teams",
+   "title": "Slack vs. Microsoft Teams Comparison Guide 2026",
+   "page_age": null
+  },
+  {
+   "url": "https://www.rock.so/blog/slack-vs-microsoft-teams",
+   "title": "Slack vs Microsoft Teams: How to Pick in 2026 - Rock",
+   "page_age": "April 27, 2026"
+  },
+  {
+   "url": "https://flat.social/guides/slack-vs-teams",
+   "title": "Slack vs Microsoft Teams: Which Collaboration Tool Wins in 2026?",
+   "page_age": "March 30, 2026"
   },
   {
    "url": "https://tech-insider.org/slack-vs-microsoft-teams-2026/",
-   "title": "Slack vs Teams: 1 Clear Winner in 2026 (7 Key Tests)",
+   "title": "Slack vs Microsoft Teams 2026 - Tech Insider",
    "page_age": "2 weeks ago"
   },
   {
-   "url": "https://cushion.so/blog/slack-vs-microsoft-teams-2025-business-comparison/",
-   "title": "Slack vs Microsoft Teams 2025: Which is better? | Cushion Blog",
-   "page_age": "September 20, 2025"
+   "url": "https://www.ciotech.us/slack-vs-microsoft-teams-2026-smbs/",
+   "title": "Slack vs Microsoft Teams in 2026: Best Choice for SMBs?",
+   "page_age": "July 16, 2026"
   },
   {
-   "url": "https://www.merlin.computer/blog/microsoft-teams-vs-slack-2025-pros-cons-and-what-s-best",
-   "title": "Microsoft Teams vs Slack (2025): Pros, cons, and what's best",
-   "page_age": "May 13, 2025"
+   "url": "https://www.trulycritic.com/blog/slack-vs-microsoft-teams-2026",
+   "title": "Slack vs Microsoft Teams 2026: Honest Winner Revealed",
+   "page_age": "March 15, 2026"
   },
   {
-   "url": "https://www.sci-tech-today.com/stats/slack-vs-microsoft-teams-statistics/",
-   "title": "Slack vs Microsoft Teams Statistics By Market Share, Users, Customer And Website Traffic (2025)",
-   "page_age": "January 6, 2026"
+   "url": "https://axis-intelligence.com/slack-vs-microsoft-teams-tested-guide/",
+   "title": "Slack vs. Microsoft Teams 2026: Honest Comparison After 60 Days Testing",
+   "page_age": "May 21, 2026"
   },
   {
-   "url": "https://electroiq.com/stats/slack-vs-microsoft-teams-statistics/",
-   "title": "Slack vs Microsoft Teams Statistics By Revenue, Users And Demographics (2025)",
-   "page_age": "April 30, 2026"
+   "url": "https://techsifted.com/comparisons/slack-vs-microsoft-teams-2026/",
+   "title": "Slack vs Microsoft Teams 2026: Which Team Chat Tool Wins? | TechSifted",
+   "page_age": "July 9, 2026"
   },
   {
-   "url": "https://whop.com/blog/slack-vs-teams/",
-   "title": "Slack vs Teams: Which is best for your business in 2026?",
-   "page_age": "January 8, 2026"
+   "url": "https://slack.com/compare/slack-vs-teams",
+   "title": "Slack vs Microsoft Teams: Compare Features, Pricing & Security | Slack",
+   "page_age": null
+  },
+  {
+   "url": "https://www.cloudfuze.com/slack-vs-teams-which-is-best-for-your-business-collaboration/",
+   "title": "Slack vs Teams: Which is Better for Your Business in 2026?",
+   "page_age": "July 13, 2026"
+  },
+  {
+   "url": "https://slack.com/blog/compare/slack-vs-microsoft-teams",
+   "title": "Slack vs. Microsoft Teams: Key Differences, Features, and More | Slack",
+   "page_age": null
+  },
+  {
+   "url": "https://zapier.com/blog/slack-vs-microsoft-teams/",
+   "title": "Slack vs. Teams: Which should your business use? [2026]",
+   "page_age": "April 27, 2026"
+  },
+  {
+   "url": "https://www.chanty.com/blog/slack-vs-microsoft-teams/",
+   "title": "Slack vs Microsoft Teams - The Ultimate Comparison | Chanty",
+   "page_age": "June 22, 2026"
+  },
+  {
+   "url": "https://toolradar.com/blog/slack-vs-microsoft-teams",
+   "title": "Slack vs Microsoft Teams (2026): Pricing, AI & Feature Comparison | Toolradar Blog",
+   "page_age": "2 weeks ago"
+  },
+  {
+   "url": "https://softwarepricingguide.com/slack-vs-microsoft-teams-pricing-2025-the-real-cost-of-each-when-you-factor-in-whats-already-included/",
+   "title": "Slack vs Microsoft Teams Pricing 2025: The Real Cost of Each When You Factor in What’s Already Included - Software Pricing Guide",
+   "page_age": "April 5, 2026"
+  },
+  {
+   "url": "https://www.artisangrowthstrategies.com/compare/microsoft-teams-vs-slack",
+   "title": "Microsoft Teams vs Slack: Complete Comparison (2026) | Artisan Strategies",
+   "page_age": "August 6, 2026"
+  },
+  {
+   "url": "https://www.getpricepulse.com/companies/slack-vs-microsoft-teams-pricing.html",
+   "title": "Slack vs Microsoft Teams Pricing 2026 — Full Comparison & Cost Analysis | PricePulse",
+   "page_age": "May 13, 2026"
   }
  ],
  "retrieved_hosts": [
-  "sqmagazine.co.uk",
+  "siit.io",
+  "rock.so",
+  "flat.social",
   "tech-insider.org",
-  "cushion.so",
-  "merlin.computer",
-  "sci-tech-today.com",
-  "electroiq.com",
-  "whop.com"
+  "ciotech.us",
+  "trulycritic.com",
+  "axis-intelligence.com",
+  "techsifted.com",
+  "slack.com",
+  "cloudfuze.com",
+  "slack.com",
+  "zapier.com",
+  "chanty.com",
+  "toolradar.com",
+  "softwarepricingguide.com",
+  "artisangrowthstrategies.com",
+  "getpricepulse.com"
  ],
+ "search_errors": [],
  "cited": [
   {
+   "url": "https://axis-intelligence.com/slack-vs-microsoft-teams-tested-guide/",
+   "title": "Slack vs. Microsoft Teams 2026: Honest Comparison After 60 Days Testing",
+   "cited_text": "Here’s what changed: Microsoft rebundled Teams back into Microsoft 365 in November 2025 (reversing a brief global unbundling), Slack absorbed its AI a..."
+  },
+  {
+   "url": "https://softwarepricingguide.com/slack-vs-microsoft-teams-pricing-2025-the-real-cost-of-each-when-you-factor-in-whats-already-included/",
+   "title": "Slack vs Microsoft Teams Pricing 2025: The Real Cost of Each When You Factor in What’s Already Included - Software Pricing Guide",
+   "cited_text": "It’s included in the following Microsoft 365 plans, among others: Microsoft 365 Business Basic ($6/user/month): Teams included · Microsoft 365 Busines..."
+  },
+  {
+   "url": "https://toolradar.com/blog/slack-vs-microsoft-teams",
+   "title": "Slack vs Microsoft Teams (2026): Pricing, AI & Feature Comparison | Toolradar Blog",
+   "cited_text": "Meanwhile, Microsoft announced M365 price increases effective July 1, 2026. Business Basic jumps from $6 to $7/user/mo, and Business Standard from $12..."
+  },
+  {
+   "url": "https://zapier.com/blog/slack-vs-microsoft-teams/",
+   "title": "Slack vs. Teams: Which should your business use? [2026]",
+   "cited_text": "The cheapest Slack plan is called Slack Pro, which costs $7.25/person/month, billed annually.\n\n"
+  },
+  {
+   "url": "https://softwarepricingguide.com/slack-vs-microsoft-teams-pricing-2025-the-real-cost-of-each-when-you-factor-in-whats-already-included/",
+   "title": "Slack vs Microsoft Teams Pricing 2025: The Real Cost of Each When You Factor in What’s Already Included - Software Pricing Guide",
+   "cited_text": "The marginal cost of Teams for a Microsoft 365 subscriber is zero. The marginal cost of Slack for the same organization is $8.75–$15.00 per user per m..."
+  },
+  {
+   "url": "https://slack.com/blog/compare/slack-vs-microsoft-teams",
+   "title": "Slack vs. Microsoft Teams: Key Differences, Features, and More | Slack",
+   "cited_text": "Slack bundles AI features into all of its paid tiers, while Teams requires separate licensing for AI and advanced capabilities. "
+  },
+  {
+   "url": "https://zapier.com/blog/slack-vs-microsoft-teams/",
+   "title": "Slack vs. Teams: Which should your business use? [2026]",
+   "cited_text": "If you want comparable AI features with Teams, you'll need to pay $21/person/month on top of your other subscription for Microsoft 365 Copilot Busines..."
+  },
+  {
+   "url": "https://zapier.com/blog/slack-vs-microsoft-teams/",
+   "title": "Slack vs. Teams: Which should your business use? [2026]",
+   "cited_text": "Put simply: Slack offers AI features at a lower price than Microsoft. "
+  },
+  {
+   "url": "https://www.cloudfuze.com/slack-vs-teams-which-is-best-for-your-business-collaboration/",
+   "title": "Slack vs Teams: Which is Better for Your Business in 2026?",
+   "cited_text": "The major difference is that you can access the full Microsoft Office productivity suite and phone support with Microsoft Teams. Slack is a communicat..."
+  },
+  {
+   "url": "https://axis-intelligence.com/slack-vs-microsoft-teams-tested-guide/",
+   "title": "Slack vs. Microsoft Teams 2026: Honest Comparison After 60 Days Testing",
+   "cited_text": "Slack Connect is Slack’s external collaboration feature — it lets you create shared channels between different Slack organizations, so you can communi..."
+  },
+  {
+   "url": "https://axis-intelligence.com/slack-vs-microsoft-teams-tested-guide/",
+   "title": "Slack vs. Microsoft Teams 2026: Honest Comparison After 60 Days Testing",
+   "cited_text": "The key difference: Slack Connect isolates external users to specific channels; Teams Guest Access gives external users access to the Teams environmen..."
+  },
+  {
+   "url": "https://slack.com/compare/slack-vs-teams",
+   "title": "Slack vs Microsoft Teams: Compare Features, Pricing & Security | Slack",
+   "cited_text": "Teams has deep calendaring capabilities with Microsoft Outlook and can make email based work much easier. Its full video conferencing suite — includin..."
+  },
+  {
+   "url": "https://softwarepricingguide.com/slack-vs-microsoft-teams-pricing-2025-the-real-cost-of-each-when-you-factor-in-whats-already-included/",
+   "title": "Slack vs Microsoft Teams Pricing 2025: The Real Cost of Each When You Factor in What’s Already Included - Software Pricing Guide",
+   "cited_text": "... Free: 90-day message history limit (changed from the previous 10,000-message cap in 2023), 10 app integrations, 1:1 audio and video calls only. "
+  },
+  {
    "url": "https://tech-insider.org/slack-vs-microsoft-teams-2026/",
-   "title": "Slack vs Teams: 1 Clear Winner in 2026 (7 Key Tests)",
+   "title": "Slack vs Microsoft Teams 2026 - Tech Insider",
    "cited_text": "Microsoft Teams now commands 360 million monthly active users to Slack’s 79 million, per Tech Insider’s June 2025 tally, and the gap has widened even ..."
   },
   {
-   "url": "https://sqmagazine.co.uk/slack-vs-microsoft-teams-statistics/",
-   "title": "Slack vs. Microsoft Teams Statistics 2026: Who Leads Team Chat Growth?",
-   "cited_text": "... Microsoft Teams held approximately 37% of the global collaboration-platform market in 2025. Slack held around 13% of the global collaboration plat..."
+   "url": "https://www.artisangrowthstrategies.com/compare/microsoft-teams-vs-slack",
+   "title": "Microsoft Teams vs Slack: Complete Comparison (2026) | Artisan Strategies",
+   "cited_text": "Slack holds the higher average review score (4.5/5 vs 4.3/5), but Microsoft Teams is best for Microsoft 365 users while Slack is best for Tech compani..."
   },
   {
-   "url": "https://sqmagazine.co.uk/slack-vs-microsoft-teams-statistics/",
-   "title": "Slack vs. Microsoft Teams Statistics 2026: Who Leads Team Chat Growth?",
-   "cited_text": "Slack usage in developer and engineering teams is 54% higher than Teams. "
+   "url": "https://www.ciotech.us/slack-vs-microsoft-teams-2026-smbs/",
+   "title": "Slack vs Microsoft Teams in 2026: Best Choice for SMBs?",
+   "cited_text": "For most small and midsize businesses in 2026, Microsoft Teams is the better choice if the business already runs on Microsoft 365 and wants stronger b..."
   },
   {
-   "url": "https://sqmagazine.co.uk/slack-vs-microsoft-teams-statistics/",
-   "title": "Slack vs. Microsoft Teams Statistics 2026: Who Leads Team Chat Growth?",
-   "cited_text": "77% of Fortune 100 companies reportedly use Slack for collaboration.\n\n"
+   "url": "https://www.ciotech.us/slack-vs-microsoft-teams-2026-smbs/",
+   "title": "Slack vs Microsoft Teams in 2026: Best Choice for SMBs?",
+   "cited_text": "Slack is often the better choice for mixed-tool environments, heavier external collaboration, and teams that want broader third-party integrations and..."
   },
   {
-   "url": "https://sqmagazine.co.uk/slack-vs-microsoft-teams-statistics/",
-   "title": "Slack vs. Microsoft Teams Statistics 2026: Who Leads Team Chat Growth?",
-   "cited_text": "Microsoft Teams is used by over 90% of Fortune 500 companies in 2025. "
+   "url": "https://techsifted.com/comparisons/slack-vs-microsoft-teams-2026/",
+   "title": "Slack vs Microsoft Teams 2026: Which Team Chat Tool Wins? | TechSifted",
+   "cited_text": "... For developer teams, startups, and organizations with complex tool stacks, yes — Slack’s integrations and developer experience are significantly b..."
   },
   {
-   "url": "https://tech-insider.org/slack-vs-microsoft-teams-2026/",
-   "title": "Slack vs Teams: 1 Clear Winner in 2026 (7 Key Tests)",
-   "cited_text": "Slack, originally an acronym for Searchable Log of All Conversation and Knowledge, launched in 2013 and quickly became the darling of tech companies, ..."
-  },
-  {
-   "url": "https://tech-insider.org/slack-vs-microsoft-teams-2026/",
-   "title": "Slack vs Teams: 1 Clear Winner in 2026 (7 Key Tests)",
-   "cited_text": "After going public in 2019, Slack was acquired by Salesforce for $27.7 billion in 2021, a deal that fundamentally reshaped its strategic direction. "
-  },
-  {
-   "url": "https://tech-insider.org/slack-vs-microsoft-teams-2026/",
-   "title": "Slack vs Teams: 1 Clear Winner in 2026 (7 Key Tests)",
-   "cited_text": "Slack now serves as the collaboration layer for the broader Salesforce ecosystem, integrating natively with Salesforce CRM, Marketing Cloud, and the E..."
-  },
-  {
-   "url": "https://www.merlin.computer/blog/microsoft-teams-vs-slack-2025-pros-cons-and-what-s-best",
-   "title": "Microsoft Teams vs Slack (2025): Pros, cons, and what's best",
-   "cited_text": "Microsoft Teams (part of Microsoft 365) emerged from Skype for Business in 2017, aiming at large enterprises and schools. It’s deeply tied into the Mi..."
-  },
-  {
-   "url": "https://sqmagazine.co.uk/slack-vs-microsoft-teams-statistics/",
-   "title": "Slack vs. Microsoft Teams Statistics 2026: Who Leads Team Chat Growth?",
-   "cited_text": "Slack dominates in tech startups with a 52% market share in organizations under 500 employees. "
-  },
-  {
-   "url": "https://cushion.so/blog/slack-vs-microsoft-teams-2025-business-comparison/",
-   "title": "Slack vs Microsoft Teams 2025: Which is better? | Cushion Blog",
-   "cited_text": "Large enterprises pick Teams for Microsoft ecosystem integration and cost efficiency. Startups and creative agencies prefer Slack for better team mess..."
-  },
-  {
-   "url": "https://cushion.so/blog/slack-vs-microsoft-teams-2025-business-comparison/",
-   "title": "Slack vs Microsoft Teams 2025: Which is better? | Cushion Blog",
-   "cited_text": "Large enterprises pick Teams for Microsoft ecosystem integration and cost efficiency. "
-  },
-  {
-   "url": "https://tech-insider.org/slack-vs-microsoft-teams-2026/",
-   "title": "Slack vs Teams: 1 Clear Winner in 2026 (7 Key Tests)",
-   "cited_text": "Teams remains a central hub for industries ranging from healthcare and financial services to education and government, and holds a 32.29 percent share..."
-  },
-  {
-   "url": "https://sqmagazine.co.uk/slack-vs-microsoft-teams-statistics/",
-   "title": "Slack vs. Microsoft Teams Statistics 2026: Who Leads Team Chat Growth?",
-   "cited_text": "Among users, 65% of Slack users say they feel empowered to make strategic decisions versus 46% of Teams users. "
-  },
-  {
-   "url": "https://cushion.so/blog/slack-vs-microsoft-teams-2025-business-comparison/",
-   "title": "Slack vs Microsoft Teams 2025: Which is better? | Cushion Blog",
-   "cited_text": "Teams costs less but Slack delivers superior collaboration software flexibility. "
-  },
-  {
-   "url": "https://cushion.so/blog/slack-vs-microsoft-teams-2025-business-comparison/",
-   "title": "Slack vs Microsoft Teams 2025: Which is better? | Cushion Blog",
-   "cited_text": "Both Teams and Slack compromise. Teams overwhelms small teams with enterprise complexity, while Slack’s pricing hurts growing businesses. "
-  },
-  {
-   "url": "https://electroiq.com/stats/slack-vs-microsoft-teams-statistics/",
-   "title": "Slack vs Microsoft Teams Statistics By Revenue, Users And Demographics (2025)",
-   "cited_text": "Microsoft Teams leads in revenue, generating over $8 billion in 2023, up from $6.8 billion in 2020. In contrast, Slack is projected to reach $4.22 bil..."
+   "url": "https://www.ciotech.us/slack-vs-microsoft-teams-2026-smbs/",
+   "title": "Slack vs Microsoft Teams in 2026: Best Choice for SMBs?",
+   "cited_text": "This is the short version worth remembering: Slack usually wins on flexibility. Teams usually wins on standardization. "
   }
  ],
  "cited_hosts": [
+  "axis-intelligence.com",
+  "softwarepricingguide.com",
+  "toolradar.com",
+  "zapier.com",
+  "softwarepricingguide.com",
+  "slack.com",
+  "zapier.com",
+  "zapier.com",
+  "cloudfuze.com",
+  "axis-intelligence.com",
+  "axis-intelligence.com",
+  "slack.com",
+  "softwarepricingguide.com",
   "tech-insider.org",
-  "sqmagazine.co.uk",
-  "sqmagazine.co.uk",
-  "sqmagazine.co.uk",
-  "sqmagazine.co.uk",
-  "tech-insider.org",
-  "tech-insider.org",
-  "tech-insider.org",
-  "merlin.computer",
-  "sqmagazine.co.uk",
-  "cushion.so",
-  "cushion.so",
-  "tech-insider.org",
-  "sqmagazine.co.uk",
-  "cushion.so",
-  "cushion.so",
-  "electroiq.com"
+  "artisangrowthstrategies.com",
+  "ciotech.us",
+  "ciotech.us",
+  "techsifted.com",
+  "ciotech.us"
  ],
- "answer": "# Slack vs. Microsoft Teams: Key Differences\n\n## Market Position & Scale\nMicrosoft Teams has a significant scale advantage. Microsoft Teams commands 360 million monthly active users to Slack's 79 million, and the gap has widened even further at the daily level—Statista clocked Teams at 320 million daily active users in March 2026, more than six times Slack's 47 million. In terms of overall market share, Microsoft Teams held approximately 37% of the global collaboration-platform market in 2025, while Slack held around 13%.\n\nHowever, Slack punches above its weight in specific segments. Slack usage in developer and engineering teams is 54% higher than Teams. Notably, 77% of Fortune 100 companies reportedly use Slack for collaboration, while Microsoft Teams is used by over 90% of Fortune 500 companies. This suggests they often coexist within the same large organizations rather than being strictly either/or.\n\n## Company Origins & Ecosystem\nSlack, originally an acronym for Searchable Log of All Conversation and Knowledge, launched in 2013 and quickly became the darling of tech companies, startups, and developer-centric organizations. After going public in 2019, Slack was acquired by Salesforce for $27.7 billion in 2021, a deal that fundamentally reshaped its strategic direction. Slack now serves as the collaboration layer for the broader Salesforce ecosystem, integrating natively with Salesforce CRM, Marketing Cloud, and the Einstein AI platform.\n\nMicrosoft Teams, by contrast, emerged from Skype for Business in 2017, aiming at large enterprises and schools. It's deeply tied into the Microsoft ecosystem (Outlook, SharePoint, Office apps) so it often comes \"baked in\" to companies using those tools.\n\n## Who Uses What\nThere's a clear pattern in adoption by company size and industry:\n- Slack dominates in tech startups with a 52% market share in organizations under 500 employees.\n- Large enterprises pick Teams for Microsoft ecosystem integration and cost efficiency, while startups and creative agencies prefer Slack for better team messaging flexibility and ease of use.\n\n## Strengths & Weaknesses\n**Teams' advantages:** Large enterprises pick Teams for Microsoft ecosystem integration and cost efficiency. It also has strong video capabilities — Teams holds a 32.29 percent share of the video conferencing market, trailing only Zoom in that specific category but leading in overall unified communications.\n\n**Slack's advantages:** User sentiment data suggests better empowerment: 65% of Slack users say they feel empowered to make strategic decisions versus 46% of Teams users. One comparison summarized it well: Teams costs less but Slack delivers superior collaboration software flexibility.\n\n**Trade-offs:** Both Teams and Slack compromise—Teams overwhelms small teams with enterprise complexity, while Slack's pricing hurts growing businesses.\n\n## Revenue\nMicrosoft Teams leads in revenue, generating over $8 billion in 2023, up from $6.8 billion in 2020. In contrast, Slack is projected to reach $4.22 billion in global revenue by 2025, showing steady but slower growth.\n\n## Bottom Line\n**Choose Microsoft Teams if:** You're already on Microsoft 365, need deep integration with Outlook/SharePoint/Office apps, run a large enterprise, or need strong video conferencing built in.\n\n**Choose Slack if:** You're a startup or tech-forward team, prioritize a highly customizable and flexible chat experience, or are already invested in the Salesforce ecosystem.\n\nMany large organizations actually use **both** — Teams for company-wide communication and Microsoft 365 workflows, and Slack for specific teams (especially engineering) that prefer its interface and integrations.",
+ "answer": "# Slack vs Microsoft Teams (2026)\n\nHere's how the two platforms stack up across the factors that matter most:\n\n## Pricing (a significant shift in late 2025)\n\nThis comparison changed dramatically recently: Microsoft rebundled Teams back into Microsoft 365 in November 2025 (reversing a brief global unbundling), Slack absorbed its AI add-on into paid plans while quietly adding a 9% mandatory renewal escalation, and Microsoft announced across-the-board M365 price increases effective July 1, 2026.\n\n- **Teams**: It's included in Microsoft 365 plans: Business Basic ($6/user/month), Business Standard ($12.50/user/month), and Business Premium ($22/user/month). However, prices are rising — M365 price increases take effect July 1, 2026: Business Basic jumps from $6 to $7/user/mo, and Business Standard from $12.50 to $14/user/mo.\n- **Slack**: The cheapest Slack plan is Slack Pro, which costs $7.25/person/month, billed annually.\n- **For Microsoft 365 subscribers**: The marginal cost of Teams for a Microsoft 365 subscriber is zero, while the marginal cost of Slack for the same organization is $8.75–$15.00 per user per month.\n\n## AI Features — Slack has the cost edge\n\nThis is one of the biggest differentiators right now: Slack bundles AI features into all of its paid tiers, while Teams requires separate licensing for AI and advanced capabilities. Specifically, if you want comparable AI features with Teams, you'll need to pay $21/person/month on top of your other subscription for Microsoft 365 Copilot Business. As one source summarizes: Slack offers AI features at a lower price than Microsoft.\n\n## Core Feature Differences\n\n**Office/Document Integration** — Teams wins decisively:\nThe major difference is that you can access the full Microsoft Office productivity suite and phone support with Microsoft Teams. Slack is a communication-first platform and does not provide direct phone support or native Office document editing.\n\n**External Collaboration** — Slack wins:\nSlack Connect lets you create shared channels between different Slack organizations, so you can communicate with clients, vendors, or partners as if they were in the same workspace while controlling exactly what they see. Teams has Guest Access, which invites external users into your Teams tenant. The key distinction: Slack Connect isolates external users to specific channels; Teams Guest Access gives external users access to the Teams environment broadly, with admin-controlled restrictions applied on top.\n\n**Video/Meetings** — Teams wins for structured meetings:\nTeams has deep calendaring capabilities with Microsoft Outlook and can make email based work much easier. Its full video conferencing suite — including breakout rooms and in-meeting transcription — is also more feature-rich than Slack Huddles for organizations that rely heavily on structured video meetings.\n\n**Message History (Free Plans)**:\nSlack's free plan has a 90-day message history limit, 10 app integrations, and 1:1 audio and video calls only. Teams' free/basic tiers generally don't impose this kind of history cap.\n\n## Market Share\n\nTeams has a massive scale advantage, largely due to bundling: Microsoft Teams now commands 360 million monthly active users to Slack's 79 million, and the gap has widened even further at the daily level — Statista clocked Teams at 320 million daily active users in March 2026, more than six times Slack's 47 million.\n\n## User Satisfaction\n\nInterestingly, despite Teams' scale, Slack edges out on user ratings: Slack holds the higher average review score (4.5/5 vs 4.3/5), but Microsoft Teams is best for Microsoft 365 users while Slack is best for Tech companies.\n\n## Bottom Line — Which Should You Choose?\n\n**Choose Microsoft Teams if:**\n- Your business already runs on Microsoft 365 and wants stronger built-in governance, simpler SSO, lower incremental cost, and tighter alignment between chat, meetings, files, and identity\n- You rely heavily on scheduled meetings and Office document collaboration\n\n**Choose Slack if:**\n- You need mixed-tool environments, heavier external collaboration, and want broader third-party integrations and more flexible AI workflows\n- You're a developer team, startup, or have complex tool stacks — Slack's integrations and developer experience are significantly better\n\nThe simplest framing: Slack usually wins on flexibility. Teams usually wins on standardization. The right choice ultimately depends on your existing tech ecosystem, budget, and whether AI features or Office integration matter more to your team's daily workflow.",
  "usage": {
-  "input": 13308,
-  "output": 1878,
-  "searches": 1,
-  "cost_usd": 0.0327
+  "input": 20779,
+  "output": 2070,
+  "searches": 2
  }
 }

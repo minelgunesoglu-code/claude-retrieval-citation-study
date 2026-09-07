@@ -6,6 +6,7 @@
 |---|---|
 | **Article** | https://ismybrandinai.com/claude-retrieval-and-citation-study |
 | **Repository** | https://github.com/minelgunesoglu-code/claude-retrieval-citation-study |
+| **Archive** | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22651233.svg)](https://doi.org/10.5281/zenodo.22651233) concept DOI, resolves to the latest version |
 | **Collected** | 7 September 2026 |
 | **Runs** | 50 queries x 3 runs = 150 requests, `claude-sonnet-5`, 0 failed requests |
 | **Headline** | When a query names a brand, that brand's own site is in what the search returns only **33.3%** of the time. Twelve of twenty-five named brands were never retrieved in any run, and the list is led by the largest: Salesforce 0/9, HubSpot 0/6, Asana 0/6, Zoom 0/6. |

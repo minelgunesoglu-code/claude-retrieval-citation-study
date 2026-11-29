@@ -199,3 +199,11 @@ same reason the failed runs in `notes/defect-record.md` are recorded.
 - J. Schulte, M. Bleeker and P. Kaufmann (University of St. Gallen), *Don't
   Measure Once: Measuring Visibility in AI Search*, arXiv 2604.07585, 8 April
   2026. https://arxiv.org/abs/2604.07585
+
+## Further counts (November 2026)
+
+`analysis/further-analysis-2026-11.py` reproduces, from the 150 raw runs above, the counts in the further-analysis section of the study page. Run it from the repository root:
+
+```
+python3 -I analysis/further-analysis-2026-11.py .
+```
